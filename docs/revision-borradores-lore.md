@@ -92,6 +92,13 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 
 ---
 
+### Pandas en Chengdu (`src/pages/diario/pandas-chengdu.md`, rama `borrador/pandas-chengdu`)
+
+- [ ] Fotos con epígrafe y portada (`main_image`): el borrador no tiene ninguna. Sugeridas: pandas en los recintos nuevos vistos desde arriba (puerta oeste), guardería de cachorros, museo, bus interno.
+- [ ] Al publicar, sumar este artículo a "Más guías de China" de Kunming y Furongzhen (ES y EN).
+- [ ] Recuadro hacia la guía pilar de China cuando exista.
+- [x] Alojamientos: Smiley's Long Time No See Hostel (donde nos quedamos) no se recomienda. Resuelto el 4/12: Lore eligió POSHPACKER, Xiyue · Guanyu y Atour Kuanzhai Alley.
+
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
 1. **Voseo con tilde.** "Podés", "tenés", "te quedás", "llegás". "Podes" sin tilde y "te quedas" son errores. El subjuntivo con forma de tú ("acuerdes", "debas") está bien y no se corrige.
