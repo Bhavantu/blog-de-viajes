@@ -2,7 +2,7 @@
 
 Generado automáticamente por `scripts/indice-articulos.mjs` antes de cada build (o con `npm run indice`). No se edita a mano. Los artículos completos están en `src/pages/diario/` (español) y `src/pages/en/journal/` (inglés).
 
-Publicados: 22 en español y 21 en inglés.
+Publicados: 22 en español y 22 en inglés.
 
 ## Nueva Zelanda (9)
 
@@ -34,7 +34,7 @@ Publicados: 22 en español y 21 en inglés.
 
 | Título | URL | Categoría | Fecha | Inglés |
 |---|---|---|---|---|
-| Qué ver en Zhangjiajie: cuántos días, entradas y rutas | /diario/zhangjiajie-que-ver/ | guia de viaje | 2026-12-08 | falta |
+| Qué ver en Zhangjiajie: cuántos días, entradas y rutas | /diario/zhangjiajie-que-ver/ | guia de viaje | 2026-12-08 | /en/journal/what-to-see-zhangjiajie/ |
 | Furongzhen: qué ver, cómo llegar y shows 2026 | /diario/furongzhen-que-ver/ | guia de viaje | 2026-11-11 | /en/journal/what-to-see-furongzhen/ |
 | Qué hacer en Kunming: 3 días en la Ciudad de la Eterna Primavera | /diario/que-hacer-kunming-3-dias/ | guia de viaje | 2026-11-02 | /en/journal/what-to-do-kunming-3-days/ |
 
