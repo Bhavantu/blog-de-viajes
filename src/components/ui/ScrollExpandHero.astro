@@ -132,7 +132,7 @@ const { bgImageSrc, mediaSrc } = Astro.props;
           window.addEventListener('wheel', (e) => {
               if (Math.abs(e.deltaY) < 1) return;
               if (gesto(e.deltaY)) e.preventDefault();
-          }, { passive: false });
+          }, { passive: false, capture: true }); // capture: corre antes que el scroll suave del Layout
 
           let touchY = 0;
           window.addEventListener('touchstart', (e) => { touchY = e.touches[0].clientY; }, { passive: true });
