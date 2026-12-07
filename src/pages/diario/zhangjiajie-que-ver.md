@@ -5,7 +5,7 @@ slug_url: zhangjiajie-que-ver
 date: 2026-11-21T00:30:00.000+13:00
 tag: guia de viaje
 pais: China
-main_image: /img/diario/zhangjiajie-pilares-dia-despejado.webp
+main_image: /img/diario/zhangjiajie-portada-pilares.webp
 description: "¿Cuántos días necesitás en Zhangjiajie? Te contamos entradas, rutas de 2 y 3 días y lo que haríamos distinto tras 3 días en octubre de 2026."
 ---
 La icónica imagen de los pilares de Zhangjiajie lleva años dando la vuelta al mundo, sobre todo después de que el parque se consagrara como inspiración de la película Avatar, estrenada en diciembre de 2009. Incluso en enero de 2010 le cambiaron el nombre a un pilar, que pasó a llamarse «Montaña Aleluya de Avatar».
