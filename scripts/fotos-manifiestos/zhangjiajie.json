@@ -1,0 +1,187 @@
+{
+  "carpeta": "zhangjiajie",
+  "fotos": [
+    {
+      "original": "DSC_0391.jpg",
+      "sha1": "2bda740ffc2d710dec0b27442dd4c90f01e58094",
+      "dhash": "6c4d4d65055e2dad",
+      "archivo": "zhangjiajie-mono-macaco.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0433.jpg",
+      "sha1": "d4763f6229f1156b416bf643dd7bff7ad51f1a9e",
+      "dhash": "8e8fcc5b7b73e393",
+      "archivo": "zhangjiajie-wulingyuan-puesto-frutas.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0447.jpg",
+      "sha1": "59af588e44ac1fae46ce3885a8a8ac40d6c33ad4",
+      "dhash": "d5976cec8e96b40e",
+      "archivo": "zhangjiajie-03.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0549.JPG",
+      "sha1": "8ada25a4d9f6d78bb33cc93a47fd5026471df43c",
+      "dhash": "0f2f1d2e2f67e7e7",
+      "archivo": "zhangjiajie-mirador-niebla.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0557.JPG",
+      "sha1": "86513376e9de4479c301e0181739a454c79f6909",
+      "dhash": "3c34b47878d85a9a",
+      "archivo": "zhangjiajie-sendero-niebla.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0559.JPG",
+      "sha1": "5ad0f745ba222fcc73a31ed01b3b28afa5767181",
+      "dhash": "1e1e1b1b1b090b47",
+      "archivo": "zhangjiajie-06.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0565.JPG",
+      "sha1": "86f971928430114b746245a104199e208906a6e2",
+      "dhash": "df5edfdae7efc9f9",
+      "archivo": "zhangjiajie-wulongzhai-niebla.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0567.JPG",
+      "sha1": "52033c793711f01a0301c787ef8f4ab552a82380",
+      "dhash": "6f6f63aaaaaaaa2a",
+      "archivo": "zhangjiajie-poncho-lluvia.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0574.JPG",
+      "sha1": "007033bcefbee24bb91b22f87199d47bff562e18",
+      "dhash": "c145072a02203202",
+      "archivo": "zhangjiajie-09.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0579.JPG",
+      "sha1": "e2f23a2aded2774578dd21be339f58cab7cc5be2",
+      "dhash": "011b191838263639",
+      "archivo": "zhangjiajie-picos-entre-nubes.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0588.JPG",
+      "sha1": "b9005ab54ae8347e8adea143da49e45b844faa7b",
+      "dhash": "63b03c38f1c24344",
+      "archivo": "zhangjiajie-11.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0590.JPG",
+      "sha1": "78a2683dd9f45b4d23153fe05bfd2e67bd4019d0",
+      "dhash": "a3b030797933a705",
+      "archivo": "zhangjiajie-12.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0592.JPG",
+      "sha1": "44108b12b5fc9d05e55aa585b2e04b346d9f0cdd",
+      "dhash": "c3c3d068b1e3c705",
+      "archivo": "zhangjiajie-lore-picos-bruma.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_0593.JPG",
+      "sha1": "12ff409d00c444a5d754ea0560b2c636cb338dce",
+      "dhash": "8781e97193c58181",
+      "archivo": "zhangjiajie-14.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1307.JPG",
+      "sha1": "6581d1ea03f30574636d8992408ca3989a2289c9",
+      "dhash": "89484d8959915101",
+      "archivo": "zhangjiajie-15.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1313.JPG",
+      "sha1": "f65fd362f8438695d6d17f26cee9568affa51f23",
+      "dhash": "0107072636377f3e",
+      "archivo": "zhangjiajie-16.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1315.JPG",
+      "sha1": "f329eb28cd7b65780c30354be4932c8d4240569b",
+      "dhash": "0327637363777767",
+      "archivo": "zhangjiajie-teleferico-dia-despejado.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1325.JPG",
+      "sha1": "b1f2042c85b5a9815c2b76e5e60fe73fffe28d97",
+      "dhash": "faf7d7f3685dddcd",
+      "archivo": "zhangjiajie-pilar-arenisca-pino.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1331.JPG",
+      "sha1": "08903216672b87d83daadefb90d2fc1db50779eb",
+      "dhash": "f9f3eefddc7cefe7",
+      "archivo": "zhangjiajie-19.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1346.JPG",
+      "sha1": "48b7311175cfe209b1358b21f9474322b4882b92",
+      "dhash": "dffefffffffbdf9c",
+      "archivo": "zhangjiajie-pilares-bruma-sol.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1359.JPG",
+      "sha1": "b8f6a69f1f0184647876ab968d88393fb8845334",
+      "dhash": "1a7b47b5376ba5b7",
+      "archivo": "zhangjiajie-parte-alta-buen-clima.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1368.JPG",
+      "sha1": "21931e1dc0074857806204420fc4058c67815596",
+      "dhash": "000082363633bd1d",
+      "archivo": "zhangjiajie-mirador-dia-despejado.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1389.JPG",
+      "sha1": "e2d2eec575ce092eb9f816d46e39a3d3681eb0c4",
+      "dhash": "9c65d7d94d555d5d",
+      "archivo": "zhangjiajie-pilares-dia-despejado.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1408.JPG",
+      "sha1": "2c6375d4c75b1f0320be0a0e6dd5169e51836491",
+      "dhash": "bf3d3f3f5e7d3d3f",
+      "archivo": "zhangjiajie-24.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1415.JPG",
+      "sha1": "eb90ebaf8924a972c7f76e3838fc1e73b10e0ae7",
+      "dhash": "1c0f0fc512620e1e",
+      "archivo": "zhangjiajie-25.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "DSC_1416.JPG",
+      "sha1": "53c8a60e9a0c26ebf6f91fb2a3bb866f2b77cc9c",
+      "dhash": "4b474149210d0c5c",
+      "archivo": "zhangjiajie-26.webp",
+      "fecha": "2026-12-07"
+    }
+  ]
+}

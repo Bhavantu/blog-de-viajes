@@ -5,6 +5,7 @@ slug_url: zhangjiajie-que-ver
 date: 2026-11-21T00:30:00.000+13:00
 tag: guia de viaje
 pais: China
+main_image: /img/diario/zhangjiajie-pilares-dia-despejado.webp
 description: "¿Cuántos días necesitás en Zhangjiajie? Te contamos entradas, rutas de 2 y 3 días y lo que haríamos distinto tras 3 días en octubre de 2026."
 ---
 La icónica imagen de los pilares de Zhangjiajie lleva años dando la vuelta al mundo, sobre todo después de que el parque se consagrara como inspiración de la película Avatar, estrenada en diciembre de 2009. Incluso en enero de 2010 le cambiaron el nombre a un pilar, que pasó a llamarse «Montaña Aleluya de Avatar».
@@ -12,6 +13,8 @@ La icónica imagen de los pilares de Zhangjiajie lleva años dando la vuelta al 
 El Parque Nacional Forestal de Zhangjiajie es el primero de China y forma parte de Wulingyuan, declarado Patrimonio de la Humanidad por la UNESCO en 1992, con más de 3.000 pilares de arenisca, muchos de más de 200 metros de altura, que salen de un bosque verde y convierten la escena en una postal única en el mundo.
 
 Estos pilares no son de roca caliza como los de Guilin, sino de arenisca de cuarzo que se formó hace unos 380 millones de años, cuando la zona estaba bajo el mar. Después el terreno se elevó y la erosión física hizo el resto. El hielo que se expande en invierno, las raíces de las plantas y la lluvia fueron tallando las agujas que se ven hoy.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-pilar-arenisca-pino.webp" alt="Pilar de arenisca de cuarzo con pinos en la cima, en la parte alta de Zhangjiajie" width="1920" height="1280" loading="lazy"><span class="img-caption">Pilar de arenisca de cuarzo con pinos en la cima, en la parte alta de Zhangjiajie</span></div>
 
 Visitamos el parque en octubre de 2026 y nos quedamos 3 días y 3 noches en Wulingyuan, el pueblo base del parque, a unos 40 minutos de la estación de Zhangjiajie West, donde llega el tren de alta velocidad. El pueblo nos sorprendió con su encanto.
 
@@ -55,6 +58,8 @@ En esta guía te contamos cómo llegar, cómo sacar la entrada, cuántos días s
 
 Con 2 días ves lo esencial si el clima acompaña; con 3 vas sin apuro y tenés un plan B para la lluvia. Como la entrada vale 4 días, quedarte más tiempo no sube el costo del parque.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-pilares-bruma-sol.webp" alt="Pilares de Zhangjiajie entre la bruma de la tarde" width="1920" height="1280" loading="lazy"><span class="img-caption">Pilares de Zhangjiajie entre la bruma de la tarde</span></div>
+
 
 ## Entradas a Zhangjiajie: cuánto cuestan y cómo comprarlas
 
@@ -96,6 +101,14 @@ Es la parte más famosa del parque.
 
 **Mejor hora:** temprano, o entre 1 y 3 horas después de que pare la lluvia.
 
+**Con sol y con niebla:** Santi ya había estado en Zhangjiajie en un viaje anterior y le tocó un día despejado. Las fotos de esta sección son de esa vez; las del día 2 de nuestro itinerario, más abajo, muestran cómo se ve la parte alta con niebla.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-pilares-dia-despejado.webp" alt="Pilares de arenisca de la parte alta de Zhangjiajie en un día despejado" width="1920" height="1280" loading="lazy"><span class="img-caption">Pilares de arenisca de la parte alta de Zhangjiajie en un día despejado</span></div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-mirador-dia-despejado.webp" alt="Mirador de la parte alta de Zhangjiajie con buen clima, en el primer viaje de Santi" width="1920" height="1280" loading="lazy"><span class="img-caption">Mirador de la parte alta de Zhangjiajie con buen clima, en el primer viaje de Santi</span></div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-teleferico-dia-despejado.webp" alt="Teleférico subiendo entre los pilares de Zhangjiajie en un día despejado" width="1920" height="1280" loading="lazy"><span class="img-caption">Teleférico subiendo entre los pilares de Zhangjiajie en un día despejado</span></div>
+
 ### 3. Ascensor Bailong (mejor para bajar)
 
 Sube unos 326 metros en menos de 2 minutos.
@@ -112,6 +125,8 @@ Un sendero plano de cemento junto a un trencito, con los picos vistos desde abaj
 - **Largo y duración:** unos 2 km por tramo; de 1,5 a 2 horas ida y vuelta.
 - **Dato:** si querés hacerlo en tren, se paga aparte.
 - **Consejo para un día de lluvia:** pasar por Sexy Tea (茶颜悦色) al salir.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-mono-macaco.webp" alt="Un macaco en el parque de Zhangjiajie" width="1920" height="1282" loading="lazy"><span class="img-caption">Un macaco en el parque de Zhangjiajie</span></div>
 
 ### 5. Wulingyuan de noche
 
@@ -142,11 +157,21 @@ Al llegar, el pueblo estaba muy activo y vimos un show de luces y agua sobre el 
 
 Marcamos el acceso en las máquinas otra vez y, justo al llegar, empezó una lluvia tremenda. El pronóstico no mejoraba y la niebla se veía desde abajo. Compramos un poncho y calzado antideslizante en la entrada y fuimos igual. Spoiler alert: no fue tan buena idea.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-poncho-lluvia.webp" alt="Santi con poncho en un mirador de la parte alta de Zhangjiajie, el día de lluvia" width="1920" height="1280" loading="lazy"><span class="img-caption">Santi con poncho en un mirador de la parte alta de Zhangjiajie, el día de lluvia</span></div>
+
 Subimos en teleférico, un viaje corto y, según comentan, con vistas espectaculares. Íbamos solos en la cabina y no vimos NADA, solo nubes. Arrancamos en Tianzi Mountain con la esperanza de que se despejara y no pasó. Después recorrimos casi toda la parte alta, con varios trayectos en bus, hasta Yuanjiajie, la zona de la Montaña Aleluya de Avatar y de la parte alta del ascensor Bailong. Ahí pasamos por una gran roca que hace de entrada y unas construcciones de la etnia tujia, y subimos por escaleras hasta varios miradores entre rocas gigantes: fue nuestra última parada antes del ascensor, pero la visibilidad fue cero.
 
 > ⚠️ No recomendamos subir con niebla. Mirá el pronóstico y, si podés, mové la parte alta a un día despejado.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-mirador-niebla.webp" alt="Lore en un mirador de la parte alta de Zhangjiajie, sin visibilidad por la niebla" width="1920" height="1280" loading="lazy"><span class="img-caption">Lore en un mirador de la parte alta de Zhangjiajie, sin visibilidad por la niebla</span></div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-wulongzhai-niebla.webp" alt="Entrada de Wulongzhai (乌龙寨), en la parte alta de Zhangjiajie, con niebla" width="1920" height="1280" loading="lazy"><span class="img-caption">Entrada de Wulongzhai (乌龙寨), en la parte alta de Zhangjiajie, con niebla</span></div>
+
 Terminamos bastante tarde, porque arriba hay mucho para recorrer, y bajamos en el ascensor Bailong con los últimos destellos de luz. La estación queda a una altura intermedia y la buena noticia es que alcanzamos a ver algunos picos entre la bruma: ahí entendimos por qué inspiraron Avatar y pensamos «wow, esto realmente es único». Aunque ya pasaban las 6 de la tarde, todavía salían varios buses hacia la puerta por la que habíamos entrado. Salimos con una llovizna y cenamos en el pueblo, agotados.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-picos-entre-nubes.webp" alt="Picos de Zhangjiajie entre las nubes, al bajar a la altura del ascensor Bailong" width="1920" height="1280" loading="lazy"><span class="img-caption">Picos de Zhangjiajie entre las nubes, al bajar a la altura del ascensor Bailong</span></div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-lore-picos-bruma.webp" alt="Lore con los picos de Zhangjiajie entre la bruma, al final del día de lluvia" width="1280" height="1920" loading="lazy"><span class="img-caption">Lore con los picos de Zhangjiajie entre la bruma, al final del día de lluvia</span></div>
 
 ### Día 3: lluvia, el valle de abajo y un té
 
@@ -168,6 +193,8 @@ Es una propuesta armada con lo que recorrimos, aunque no la hicimos en este orde
 ## Dónde dormir: ¿Wulingyuan o la ciudad de Zhangjiajie?
 
 Nuestro consejo es dormir en Wulingyuan: está a minutos de la puerta este y es donde empieza casi todo. El [Xinghe Qingmeng Folklore Inn](https://www.trip.com/hotels/detail/?hotelId=99828320), donde nos quedamos, queda a unos 5 minutos en auto (3 km) de esa puerta. La ciudad de Zhangjiajie está a unos 40 minutos del parque y sirve más para Tianmen Mountain o para un vuelo temprano.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-wulingyuan-puesto-frutas.webp" alt="Puesto de frutas en una calle de Wulingyuan, el pueblo base del parque" width="1920" height="1230" loading="lazy"><span class="img-caption">Puesto de frutas en una calle de Wulingyuan, el pueblo base del parque</span></div>
 
 
 ## Cómo llegar a Zhangjiajie
@@ -204,6 +231,8 @@ Lo que no: las paradas del bus ecológico, que no fueron tan claras.
 
 ¿Vale la pena? Sí, si podés elegir un día despejado para la parte alta. Si amanece cerrado y con lluvia fuerte, nuestro consejo es saltearla y moverla a otro día. Ese día es mejor para el valle de abajo, que se disfruta igual. También recomendamos visitar el Puente de Cristal, en el Gran Cañón de Zhangjiajie.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-parte-alta-buen-clima.webp" alt="Así se ve la parte alta de Zhangjiajie en un día despejado" width="1920" height="1280" loading="lazy"><span class="img-caption">Así se ve la parte alta de Zhangjiajie en un día despejado</span></div>
+
 
 ## Lo que investigamos y no hicimos
 
@@ -229,6 +258,8 @@ Arriba hay pasarelas de vidrio pegadas al acantilado. Todo esto lo investigamos,
 - **Internet:** en China es fundamental tener internet en todo momento, tanto para buscar información, comunicarse o pagar. Te recomendamos el [plan ilimitado de Airalo](https://airalo.pxf.io/c/7468102/1268485/15608?partnerpropertyid=8600748) para estar siempre cubierto y configurarlo antes de viajar.
 - **Pagos:** en China pagamos siempre con Alipay. Dejá configurada la app antes de viajar.
 - **Lluvia:** recomendamos llevar un impermeable liviano o podés comprar uno en la entrada.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-sendero-niebla.webp" alt="Sendero de la parte alta de Zhangjiajie en un día de niebla y lluvia" width="1920" height="1280" loading="lazy"><span class="img-caption">Sendero de la parte alta de Zhangjiajie en un día de niebla y lluvia</span></div>
 
 
 ## Preguntas frecuentes
