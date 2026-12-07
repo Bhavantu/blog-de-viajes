@@ -182,6 +182,20 @@
       "dhash": "4b474149210d0c5c",
       "archivo": "zhangjiajie-26.webp",
       "fecha": "2026-12-07"
+    },
+    {
+      "original": "wulingyuan2.JPG",
+      "sha1": "9b1a5c6c2ae665574a17693175a42ad04d9c9db7",
+      "dhash": "a86a6b6969aa33e9",
+      "archivo": "zhangjiajie-wulingyuan-faroles.webp",
+      "fecha": "2026-12-07"
+    },
+    {
+      "original": "wulingyuan-denoche.JPG",
+      "sha1": "b3be968b19b8341a6b36d8212c6f7b1403e73dc4",
+      "dhash": "9c4b4f47472f39e4",
+      "archivo": "zhangjiajie-wulingyuan-pagoda-noche.webp",
+      "fecha": "2026-12-07"
     }
   ]
 }
