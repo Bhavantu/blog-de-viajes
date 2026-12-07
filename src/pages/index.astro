@@ -955,22 +955,25 @@ if (featuredPosts.length < 6) {
     /* ============================================================
        FUSIÓN DEL FOOTER (Solo en la página de inicio)
        ============================================================ */
-    footer {
+    /* "body footer" tiene más especificidad que "footer" del Layout, que se carga después y le ganaba */
+    body footer {
         background-color: #111111 !important;
         color: rgba(255,255,255,0.6) !important;
+        border-top: none !important;
         padding-top: 2rem !important; /* Lo acercamos un poco más a la sección de arriba */
     }
-    
+
     /* Forzamos el color del texto para sobreescribir los estilos en línea de Layout.astro */
-    footer p {
+    body footer p,
+    body footer div {
         color: rgba(255,255,255,0.6) !important;
     }
-    
-    footer a {
+
+    body footer a {
         color: rgba(255,255,255,0.8) !important;
     }
-    
-    footer a:hover {
+
+    body footer a:hover {
         color: #ffffff !important;
     }
 

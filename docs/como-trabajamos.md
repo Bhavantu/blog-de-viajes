@@ -19,7 +19,7 @@ Si una regla del repo no coincide con un documento de Drive, gana el repo. En es
 
 1. Lore abre un chat en Redacción con el nombre del artículo. Redacción arma el brief en ese chat y el borrador en el canvas, y Lore corrige ahí.
 2. Cuando está listo, Redacción guarda el canvas final, una sola vez, como Google Doc en `contenido/borradores`.
-3. Santi le pide a Claude Code "pasá el borrador X al repo". Claude Code lo pasa a .md en una rama nueva, revisa datos, links, afiliados, voseo y fotos, convierte las imágenes a webp y abre un PR en borrador con la deploy preview.
+3. Santi le pide a Claude Code "pasá el borrador X al repo". Claude Code lo pasa a .md en una rama nueva, revisa datos, links, afiliados, voseo y fotos, convierte las imágenes a webp, regenera el índice de artículos (`npm run indice`) y abre un PR en borrador con la deploy preview.
 4. Lore y Santi miran la preview. Claude Code corrige en la misma rama lo que haga falta y suma a `docs/revision-borradores-lore.md` el error para que no se repita.
 5. Santi pide el merge. La traducción al inglés va después, en otro PR, desde el original en español.
 6. Redacción o Dirección anotan en su cierre que el artículo se publicó, y Clusters propone actualizar el mapa.

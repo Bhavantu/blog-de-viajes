@@ -904,10 +904,11 @@ if (featuredPosts.length < 6) {
     .bc-finale-bg img { width: 100% !important; height: 100% !important; object-fit: cover !important; display: block !important; opacity: 0.6 !important; }
     .bc-finale-scrim { position: absolute !important; inset: 0 !important; background: linear-gradient(to top, #111111 0%, rgba(17,17,17,0.2) 100%) !important; }
 
-    footer { background-color: #111111 !important; color: rgba(255,255,255,0.6) !important; padding-top: 2rem !important; }
-    footer p { color: rgba(255,255,255,0.6) !important; }
-    footer a { color: rgba(255,255,255,0.8) !important; }
-    footer a:hover { color: #ffffff !important; }
+    /* "body footer" tiene más especificidad que "footer" del Layout, que se carga después y le ganaba */
+    body footer { background-color: #111111 !important; color: rgba(255,255,255,0.6) !important; border-top: none !important; padding-top: 2rem !important; }
+    body footer p, body footer div { color: rgba(255,255,255,0.6) !important; }
+    body footer a { color: rgba(255,255,255,0.8) !important; }
+    body footer a:hover { color: #ffffff !important; }
 
     .bc-finale-content { position: relative !important; z-index: 10 !important; width: 100% !important; max-width: 800px !important; text-align: center !important; }
     .bc-finale-title { font-family: var(--font-display, 'Georgia', serif) !important; font-size: clamp(3rem, 5vw, 4.5rem) !important; color: #ffffff !important; margin-bottom: 1rem !important; font-weight: normal !important; text-shadow: 0 4px 20px rgba(0,0,0,0.5) !important; }
