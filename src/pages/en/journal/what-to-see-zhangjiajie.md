@@ -24,18 +24,22 @@ In this guide we tell you how to get there, how to buy the ticket, how many days
 <div style="background: #fbf9f4; border: 2px solid #006d77; border-radius: 14px; padding: 1.1rem 1.2rem 0.8rem; margin: 2rem 0; font-family: var(--font-main, sans-serif);">
 <h3 style="margin: 0 0 0.4rem 0; font-family: var(--font-display, Georgia, serif); font-size: 1.2rem; color: #1c2d37; font-weight: 600;">If you're short on time: where to stay</h3>
 <div style="padding: 0.55rem 0;">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem 0.75rem; flex-wrap: wrap;">
+<div style="flex: 1 1 15rem; min-width: 0;">
 <div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/detail/?hotelId=99828320" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Xinghe Qingmeng Folklore Inn</a><span style="background: #e6f4f1; color: #006d77; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">We stayed here</span></div>
-<a href="https://www.trip.com/hotels/detail/?hotelId=99828320" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">See accommodation &rarr;</a>
-</div>
 <p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">Budget.</strong> 94 CNY (USD 14.01 / EUR 12.21) per night. A nice room with a long window that joins a glass roof; they let us drop our bags early. It's simple, but pleasant.</p>
 </div>
+<a href="https://www.trip.com/hotels/detail/?hotelId=99828320" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">See accommodation &rarr;</a>
+</div>
+</div>
 <div style="padding: 0.55rem 0; border-top: 1px solid #e7e2d8;">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem 0.75rem; flex-wrap: wrap;">
+<div style="flex: 1 1 15rem; min-width: 0;">
 <div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Yingke Shanju Homestay</a><span style="background: #ede9fe; color: #5b21b6; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Views from the room</span></div>
+<p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">Mid-range.</strong> 261 CNY (USD 38.90 / EUR 33.90) per night. We recommend it mainly for the amazing views from the room. It has breakfast and a restaurant; the location and the rooms are very good.</p>
+</div>
 <a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">See accommodation &rarr;</a>
 </div>
-<p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">Mid-range.</strong> 261 CNY (USD 38.90 / EUR 33.90) per night. We recommend it mainly for the amazing views from the room. It has breakfast and a restaurant; the location and the rooms are very good.</p>
 </div>
 </div>
 

@@ -78,7 +78,7 @@ Solo cuando quien llega al artículo probablemente esté eligiendo dónde dormir
 - Solo alojamientos de los que podamos decir algo concreto (ubicación, para quién es, qué nos pasó).
 - Va después de la introducción y antes del primer H2.
 - Hasta tres alojamientos, idealmente económico, medio y alto.
-- Formato compacto: cada alojamiento es una fila con el nombre (enlazado), una etiqueta corta y el botón "Ver alojamiento" en la misma línea, y debajo una sola línea con la categoría y el precio. Sin títulos por grupo ni espacios grandes. El modelo es el bloque de furongzhen-que-ver.
+- Formato compacto: cada alojamiento es una fila con el nombre (enlazado), una etiqueta corta y el botón "Ver alojamiento" en la misma línea, y debajo del nombre una línea corta con la categoría y el precio. La descripción va en la columna del nombre y nunca pasa por debajo del botón (en celular el botón baja debajo del texto). Sin títulos por grupo ni espacios grandes. El modelo es el bloque de furongzhen-que-ver.
 - Si aplica, el tour o actividad que más recomendamos.
 - Marcar con "Nos quedamos acá" lo que probamos. En los demás no hace falta aclarar que no nos quedamos.
 
