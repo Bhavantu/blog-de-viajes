@@ -14,7 +14,7 @@ El Parque Nacional Forestal de Zhangjiajie es el primero de China y forma parte 
 
 Estos pilares no son de roca caliza como los de Guilin, sino de arenisca de cuarzo que se formó hace unos 380 millones de años, cuando la zona estaba bajo el mar. Después el terreno se elevó y la erosión física hizo el resto. El hielo que se expande en invierno, las raíces de las plantas y la lluvia fueron tallando las agujas que se ven hoy.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-pilar-arenisca-pino.webp" alt="Pilar de arenisca de cuarzo con pinos en la cima, en la parte alta de Zhangjiajie" width="1920" height="1280" loading="lazy"><span class="img-caption">Pilar de arenisca de cuarzo con pinos en la cima, en la parte alta de Zhangjiajie</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-pilar-arenisca-pino.webp" alt="Pilar de arenisca de cuarzo con pinos en la cima, en la parte alta de Zhangjiajie" width="1600" height="1067" loading="lazy"><span class="img-caption">Pilar de arenisca de cuarzo con pinos en la cima, en la parte alta de Zhangjiajie</span></div>
 
 Visitamos el parque en octubre de 2026 y nos quedamos 3 días y 3 noches en Wulingyuan, el pueblo base del parque, a unos 40 minutos de la estación de Zhangjiajie West, donde llega el tren de alta velocidad. El pueblo nos sorprendió con su encanto.
 
@@ -90,6 +90,8 @@ Cómo llegar: bus ecológico desde la puerta este hasta Shuiraosimen; desde ahí
 - **Largo y duración:** unos 7,5 km sin subidas, unas 2 horas. A mitad de camino sale una subida por escalera a Huangshizhai (Yellow Stone Village) que te permite llegar a la parte superior: casi 4.000 escalones y unas 2 horas de subida.
 - **Recorrido:** empieza en Shuiraosimen y termina en la puerta sur; al salir del parque podés tomar un bus externo a Wulingyuan por 8 CNY (USD 1,19 / EUR 1,04).
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-golden-whip-sendero.webp" alt="El valle del Golden Whip Stream, con los picos de Zhangjiajie asomando entre los árboles" width="1920" height="1282" loading="lazy"><span class="img-caption">El valle del Golden Whip Stream, con los picos de Zhangjiajie asomando entre los árboles</span></div>
+
 ### 2. Las montañas de Avatar: Yuanjiajie y Tianzi Mountain
 
 Es la parte más famosa del parque.
@@ -103,9 +105,9 @@ Es la parte más famosa del parque.
 
 **Con sol y con niebla:** Santi ya había estado en Zhangjiajie en un viaje anterior y le tocó un día despejado. Las fotos de esta sección son de esa vez; las del día 2 de nuestro itinerario, más abajo, muestran cómo se ve la parte alta con niebla.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-pilares-dia-despejado.webp" alt="Pilares de arenisca de la parte alta de Zhangjiajie en un día despejado" width="1920" height="1280" loading="lazy"><span class="img-caption">Pilares de arenisca de la parte alta de Zhangjiajie en un día despejado</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-pilares-dia-despejado.webp" alt="Pilares de arenisca de la parte alta de Zhangjiajie en un día despejado" width="1600" height="1067" loading="lazy"><span class="img-caption">Pilares de arenisca de la parte alta de Zhangjiajie en un día despejado</span></div>
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-mirador-dia-despejado.webp" alt="Mirador de la parte alta de Zhangjiajie con buen clima, en el primer viaje de Santi" width="1920" height="1280" loading="lazy"><span class="img-caption">Mirador de la parte alta de Zhangjiajie con buen clima, en el primer viaje de Santi</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-primer-puente-bajo-el-cielo.webp" alt="El Primer Puente bajo el Cielo, un arco natural de piedra en la parte alta de Zhangjiajie" width="1600" height="1067" loading="lazy"><span class="img-caption">El Primer Puente bajo el Cielo, un arco natural de piedra en la parte alta de Zhangjiajie</span></div>
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-teleferico-dia-despejado.webp" alt="Teleférico subiendo entre los pilares de Zhangjiajie en un día despejado" width="1920" height="1280" loading="lazy"><span class="img-caption">Teleférico subiendo entre los pilares de Zhangjiajie en un día despejado</span></div>
 
@@ -126,7 +128,7 @@ Un sendero plano de cemento junto a un trencito, con los picos vistos desde abaj
 - **Dato:** si querés hacerlo en tren, se paga aparte.
 - **Consejo para un día de lluvia:** pasar por Sexy Tea (茶颜悦色) al salir.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-mono-macaco.webp" alt="Un macaco en el parque de Zhangjiajie" width="1920" height="1282" loading="lazy"><span class="img-caption">Un macaco en el parque de Zhangjiajie</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-monito.webp" alt="Un mono macaco sobre las rocas mojadas del parque de Zhangjiajie" width="1600" height="1068" loading="lazy"><span class="img-caption">Un mono macaco sobre las rocas mojadas del parque de Zhangjiajie</span></div>
 
 ### 5. Wulingyuan de noche
 
@@ -151,6 +153,10 @@ Compartimos el bus con un grupo grande de personas mayores que iba con su guía 
 
 Bajamos en Shuiraosimen y caminamos el Golden Whip Stream (el camino del Látigo Dorado). Nos encantó el camino, sobre todo en los valles donde la vista se abre y aparecen los picos altos a lo lejos: da una sensación de inmensidad, es bellísimo. El tramo final también es bastante espectacular. Salimos por la puerta sur, que tiene hermosas vistas, y ahí mismo tomamos el bus de vuelta a Wulingyuan: tardó unos 5 minutos en salir, el viaje dura entre 20 y 40 minutos y cuesta 8 yuanes (USD 1,19 / EUR 1,04).
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-golden-whip-camino.webp" alt="Pasarela de madera del Golden Whip Stream, en el valle de Zhangjiajie" width="1920" height="1282" loading="lazy"><span class="img-caption">Pasarela de madera del Golden Whip Stream, en el valle de Zhangjiajie</span></div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-lore-sendero.webp" alt="Lore en el sendero del Golden Whip Stream, con los pilares de Zhangjiajie entre la bruma" width="900" height="1600" loading="lazy"><span class="img-caption">Lore en el sendero del Golden Whip Stream, con los pilares de Zhangjiajie entre la bruma</span></div>
+
 Al llegar, el pueblo estaba muy activo y vimos un show de luces y agua sobre el río Suoxi que, literalmente, se mueve al ritmo de la música. También vimos, desde afuera, un palacio con tiendas de artesanías. Pasamos por un supermercado muy completo a comprar frutos secos y agua para el día siguiente.
 
 ### Día 2: la parte alta bajo la lluvia
@@ -160,6 +166,8 @@ Marcamos el acceso en las máquinas otra vez y, justo al llegar, empezó una llu
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-poncho-lluvia.webp" alt="Santi con poncho en un mirador de la parte alta de Zhangjiajie, el día de lluvia" width="1920" height="1280" loading="lazy"><span class="img-caption">Santi con poncho en un mirador de la parte alta de Zhangjiajie, el día de lluvia</span></div>
 
 Subimos en teleférico, un viaje corto y, según comentan, con vistas espectaculares. Íbamos solos en la cabina y no vimos NADA, solo nubes. Arrancamos en Tianzi Mountain con la esperanza de que se despejara y no pasó. Después recorrimos casi toda la parte alta, con varios trayectos en bus, hasta Yuanjiajie, la zona de la Montaña Aleluya de Avatar y de la parte alta del ascensor Bailong. Ahí pasamos por una gran roca que hace de entrada y unas construcciones de la etnia tujia, y subimos por escaleras hasta varios miradores entre rocas gigantes: fue nuestra última parada antes del ascensor, pero la visibilidad fue cero.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-pasaje-entre-rocas.webp" alt="Escalera angosta entre rocas gigantes, camino a los miradores de la parte alta de Zhangjiajie" width="1080" height="1920" loading="lazy"><span class="img-caption">Escalera angosta entre rocas gigantes, camino a los miradores de la parte alta de Zhangjiajie</span></div>
 
 > ⚠️ No recomendamos subir con niebla. Mirá el pronóstico y, si podés, mové la parte alta a un día despejado.
 
@@ -171,7 +179,7 @@ Terminamos bastante tarde, porque arriba hay mucho para recorrer, y bajamos en e
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-picos-entre-nubes.webp" alt="Picos de Zhangjiajie entre las nubes, al bajar a la altura del ascensor Bailong" width="1920" height="1280" loading="lazy"><span class="img-caption">Picos de Zhangjiajie entre las nubes, al bajar a la altura del ascensor Bailong</span></div>
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-lore-picos-bruma.webp" alt="Lore con los picos de Zhangjiajie entre la bruma, al final del día de lluvia" width="1280" height="1920" loading="lazy"><span class="img-caption">Lore con los picos de Zhangjiajie entre la bruma, al final del día de lluvia</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-lore-capucha-picos.webp" alt="Lore riéndose bajo la lluvia, con los picos de Zhangjiajie entre la niebla" width="1280" height="1920" loading="lazy"><span class="img-caption">Lore riéndose bajo la lluvia, con los picos de Zhangjiajie entre la niebla</span></div>
 
 ### Día 3: lluvia, el valle de abajo y un té
 
@@ -231,7 +239,7 @@ Lo que no: las paradas del bus ecológico, que no fueron tan claras.
 
 ¿Vale la pena? Sí, si podés elegir un día despejado para la parte alta. Si amanece cerrado y con lluvia fuerte, nuestro consejo es saltearla y moverla a otro día. Ese día es mejor para el valle de abajo, que se disfruta igual. También recomendamos visitar el Puente de Cristal, en el Gran Cañón de Zhangjiajie.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-parte-alta-buen-clima.webp" alt="Así se ve la parte alta de Zhangjiajie en un día despejado" width="1920" height="1280" loading="lazy"><span class="img-caption">Así se ve la parte alta de Zhangjiajie en un día despejado</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-parte-alta-buen-clima.webp" alt="Así se ve la parte alta de Zhangjiajie en un día despejado" width="1600" height="1067" loading="lazy"><span class="img-caption">Así se ve la parte alta de Zhangjiajie en un día despejado</span></div>
 
 
 ## Lo que investigamos y no hicimos
@@ -259,7 +267,7 @@ Arriba hay pasarelas de vidrio pegadas al acantilado. Todo esto lo investigamos,
 - **Pagos:** en China pagamos siempre con Alipay. Dejá configurada la app antes de viajar.
 - **Lluvia:** recomendamos llevar un impermeable liviano o podés comprar uno en la entrada.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-sendero-niebla.webp" alt="Sendero de la parte alta de Zhangjiajie en un día de niebla y lluvia" width="1920" height="1280" loading="lazy"><span class="img-caption">Sendero de la parte alta de Zhangjiajie en un día de niebla y lluvia</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-escaleras-niebla.webp" alt="Escalones de piedra en un sendero de Zhangjiajie, con niebla y lluvia" width="1600" height="1067" loading="lazy"><span class="img-caption">Escalones de piedra en un sendero de Zhangjiajie, con niebla y lluvia</span></div>
 
 
 ## Preguntas frecuentes
