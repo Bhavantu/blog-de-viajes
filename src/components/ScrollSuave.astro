@@ -1,0 +1,65 @@
+---
+// Scroll suave con inercia para rueda y trackpad, sin librerías.
+// El scroll táctil y el del teclado quedan nativos. Se apaga con "reducir movimiento".
+---
+
+<script>
+  const reducir = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const SUAVIDAD = 0.09; // fracción del camino que recorre por cuadro (más bajo = más suave)
+
+  let objetivo = window.scrollY;
+  let actual = window.scrollY;
+  let raf = 0;
+  let ultimo = 0;
+
+  const maximo = () => document.documentElement.scrollHeight - window.innerHeight;
+
+  // ¿El gesto lo tiene que scrollear un elemento propio (un carrusel, un menú)?
+  const scrolleaOtro = (el: Element | null, dy: number) => {
+    while (el && el !== document.body && el !== document.documentElement) {
+      const s = getComputedStyle(el);
+      if (/(auto|scroll)/.test(s.overflowY) && el.scrollHeight > el.clientHeight) {
+        if (dy > 0 && el.scrollTop + el.clientHeight < el.scrollHeight - 1) return true;
+        if (dy < 0 && el.scrollTop > 0) return true;
+      }
+      el = el.parentElement;
+    }
+    return false;
+  };
+
+  const paso = (ahora: number) => {
+    const dt = Math.min(64, ahora - ultimo);
+    ultimo = ahora;
+    const f = 1 - Math.pow(1 - SUAVIDAD, dt / 16.67);
+    actual += (objetivo - actual) * f;
+    if (Math.abs(objetivo - actual) < 0.5) actual = objetivo;
+    window.scrollTo({ top: actual, behavior: 'instant' as ScrollBehavior });
+    raf = actual !== objetivo ? requestAnimationFrame(paso) : 0;
+  };
+
+  window.addEventListener('wheel', (e) => {
+    // Lo usó otro (por ejemplo, la transición del hero), es zoom o es scroll horizontal
+    if (e.defaultPrevented || e.ctrlKey || reducir.matches) return;
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    let dy = e.deltaY;
+    if (e.deltaMode === 1) dy *= 16;
+    else if (e.deltaMode === 2) dy *= window.innerHeight;
+    if (scrolleaOtro(e.target as Element, dy)) return;
+
+    e.preventDefault();
+    if (!raf) { actual = window.scrollY; objetivo = actual; }
+    objetivo = Math.max(0, Math.min(maximo(), objetivo + dy));
+    if (!raf) { ultimo = performance.now(); raf = requestAnimationFrame(paso); }
+  }, { passive: false });
+
+  // Si el scroll cambia por otro medio (barra, teclado, ancla, dedo), lo seguimos
+  window.addEventListener('scroll', () => {
+    if (!raf) { actual = objetivo = window.scrollY; }
+  }, { passive: true });
+
+  // Con teclado, ancla o dedo durante la animación, cortamos la inercia
+  const cortar = () => { if (raf) { cancelAnimationFrame(raf); raf = 0; actual = objetivo = window.scrollY; } };
+  window.addEventListener('keydown', cortar);
+  window.addEventListener('touchstart', cortar, { passive: true });
+  window.addEventListener('mousedown', cortar);
+</script>
