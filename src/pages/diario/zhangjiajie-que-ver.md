@@ -53,12 +53,13 @@ En esta guía te contamos cómo llegar, cómo sacar la entrada, cuántos días s
 
 [Llegamos en tren desde Chongqing](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chongqing&arrivalStationName=Zhangjiajie&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&arrivalCityId=27&departureCityId=4&departureStationCode=CN500000&arrivalStationCode=CN430800) y después seguimos a [Furongzhen](/diario/furongzhen-que-ver/). La entrada es válida por 4 días y nosotros visitamos el parque durante 3. Nos pareció increíble. Tiene una vibra de película por su inmensidad, independientemente del clima. Eso sí, con mucha lluvia y nubes es mejor no subir; nosotros lo hicimos y no logramos ver nada. Para esos días hay dos opciones de camino por la parte inferior, bastante planas y pavimentadas, para disfrutar de una caminata (el Golden Whip Stream y la Ten-Mile Gallery). Si lo repitiéramos, dejaríamos la parte alta para un día despejado.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-lore-y-santi.webp" alt="Lore y Santi en Zhangjiajie, con los pilares de fondo" width="900" height="1600" loading="lazy"><span class="img-caption">Lore y Santi en Zhangjiajie, con los pilares de fondo</span></div>
 
 
 ## ¿Cuántos días hacen falta en Zhangjiajie?
 
 Con 2 días ves lo esencial si el clima acompaña; con 3 vas sin apuro y tenés un plan B para la lluvia. Como la entrada vale 4 días, quedarte más tiempo no sube el costo del parque.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-pilares-bruma.webp" alt="Pilares de Zhangjiajie entre la bruma" width="1600" height="1068" loading="lazy"><span class="img-caption">Pilares de Zhangjiajie entre la bruma</span></div>
 
 
 
@@ -137,6 +138,8 @@ El pueblo se vuelve muy interesante cuando oscurece: hay un show de luces, agua 
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-wulingyuan-pagoda-noche.webp" alt="Una pagoda iluminada en Wulingyuan de noche" width="1067" height="1600" loading="lazy"><span class="img-caption">Una pagoda iluminada en Wulingyuan de noche</span></div>
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-wulingyuan-faroles.webp" alt="Faroles rojos y amarillos en Wulingyuan de noche" width="1600" height="1067" loading="lazy"><span class="img-caption">Faroles rojos y amarillos en Wulingyuan de noche</span></div>
+
 
 ## Itinerario de 3 días en Zhangjiajie (el que hicimos)
 
@@ -156,11 +159,11 @@ Compartimos el bus con un grupo grande de personas mayores que iba con su guía 
 
 Bajamos en Shuiraosimen y caminamos el Golden Whip Stream (el camino del Látigo Dorado). Nos encantó el camino, sobre todo en los valles donde la vista se abre y aparecen los picos altos a lo lejos: da una sensación de inmensidad, es bellísimo. El tramo final también es bastante espectacular. Salimos por la puerta sur, que tiene hermosas vistas, y ahí mismo tomamos el bus de vuelta a Wulingyuan: tardó unos 5 minutos en salir, el viaje dura entre 20 y 40 minutos y cuesta 8 yuanes (USD 1,19 / EUR 1,04).
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-lore-golden-whip.webp" alt="Lore en el sendero del Golden Whip Stream, en el valle de Zhangjiajie" width="1600" height="1068" loading="lazy"><span class="img-caption">Lore en el sendero del Golden Whip Stream, en el valle de Zhangjiajie</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-wulingyuan-calle.webp" alt="Una calle de Wulingyuan, el pueblo base del parque, con las montañas entre la niebla" width="1068" height="1600" loading="lazy"><span class="img-caption">Una calle de Wulingyuan, el pueblo base del parque, con las montañas entre la niebla</span></div>
 
 Al llegar, el pueblo estaba muy activo y vimos un show de luces y agua sobre el río Suoxi que, literalmente, se mueve al ritmo de la música. También vimos, desde afuera, un palacio con tiendas de artesanías. Pasamos por un supermercado muy completo a comprar frutos secos y agua para el día siguiente.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-wulingyuan-faroles.webp" alt="Faroles rojos y amarillos en Wulingyuan de noche" width="1600" height="1067" loading="lazy"><span class="img-caption">Faroles rojos y amarillos en Wulingyuan de noche</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-farolitos-sombrillas.webp" alt="Farolitos y sombrillas de papel a la salida del parque, camino a Wulingyuan" width="1600" height="1068" loading="lazy"><span class="img-caption">Farolitos y sombrillas de papel a la salida del parque, camino a Wulingyuan</span></div>
 
 ### Día 2: la parte alta bajo la lluvia
 
@@ -213,7 +216,6 @@ Es una propuesta armada con lo que recorrimos, aunque no la hicimos en este orde
 
 Nuestro consejo es dormir en Wulingyuan: está a minutos de la puerta este y es donde empieza casi todo. El [Xinghe Qingmeng Folklore Inn](https://www.trip.com/hotels/detail/?hotelId=99828320), donde nos quedamos, queda a unos 5 minutos en auto (3 km) de esa puerta. La ciudad de Zhangjiajie está a unos 40 minutos del parque y sirve más para Tianmen Mountain o para un vuelo temprano.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-wulingyuan-calle.webp" alt="Una calle de Wulingyuan, el pueblo base del parque, con las montañas entre la niebla" width="1068" height="1600" loading="lazy"><span class="img-caption">Una calle de Wulingyuan, el pueblo base del parque, con las montañas entre la niebla</span></div>
 
 
 ## Cómo llegar a Zhangjiajie
