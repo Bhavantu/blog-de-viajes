@@ -5,7 +5,7 @@ slug_url: zhangjiajie-que-ver
 date: 2026-11-21T00:30:00.000+13:00
 tag: guia de viaje
 pais: China
-main_image: /img/diario/zhangjiajie-portada-pilares.webp
+main_image: /img/diario/zhangjiajie-portada-parte-alta.webp
 description: "¿Cuántos días necesitás en Zhangjiajie? Te contamos entradas, rutas de 2 y 3 días y lo que haríamos distinto tras 3 días en octubre de 2026."
 ---
 La icónica imagen de los pilares de Zhangjiajie lleva años dando la vuelta al mundo, sobre todo después de que el parque se consagrara como inspiración de la película Avatar, estrenada en diciembre de 2009. Incluso en enero de 2010 le cambiaron el nombre a un pilar, que pasó a llamarse «Montaña Aleluya de Avatar».
@@ -153,10 +153,6 @@ Compartimos el bus con un grupo grande de personas mayores que iba con su guía 
 
 Bajamos en Shuiraosimen y caminamos el Golden Whip Stream (el camino del Látigo Dorado). Nos encantó el camino, sobre todo en los valles donde la vista se abre y aparecen los picos altos a lo lejos: da una sensación de inmensidad, es bellísimo. El tramo final también es bastante espectacular. Salimos por la puerta sur, que tiene hermosas vistas, y ahí mismo tomamos el bus de vuelta a Wulingyuan: tardó unos 5 minutos en salir, el viaje dura entre 20 y 40 minutos y cuesta 8 yuanes (USD 1,19 / EUR 1,04).
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-golden-whip-camino.webp" alt="Pasarela de madera del Golden Whip Stream, en el valle de Zhangjiajie" width="1920" height="1282" loading="lazy"><span class="img-caption">Pasarela de madera del Golden Whip Stream, en el valle de Zhangjiajie</span></div>
-
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-lore-sendero.webp" alt="Lore en el sendero del Golden Whip Stream, con los pilares de Zhangjiajie entre la bruma" width="900" height="1600" loading="lazy"><span class="img-caption">Lore en el sendero del Golden Whip Stream, con los pilares de Zhangjiajie entre la bruma</span></div>
-
 Al llegar, el pueblo estaba muy activo y vimos un show de luces y agua sobre el río Suoxi que, literalmente, se mueve al ritmo de la música. También vimos, desde afuera, un palacio con tiendas de artesanías. Pasamos por un supermercado muy completo a comprar frutos secos y agua para el día siguiente.
 
 ### Día 2: la parte alta bajo la lluvia
@@ -184,6 +180,10 @@ Terminamos bastante tarde, porque arriba hay mucho para recorrer, y bajamos en e
 ### Día 3: lluvia, el valle de abajo y un té
 
 Nos despertamos con una gran lluvia, así que aprovechamos la mañana para descansar y disfrutar la vista. Luego fuimos al último recorrido que queríamos conocer: Ten-Mile Gallery, una caminata sencilla y plana junto al trencito, con los picos entre la bruma. Es corto y disfrutable. Si tenés poco tiempo, de hecho, es un día que podés cambiar o combinar con el Puente de Cristal.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-ten-mile-gallery-pasarela.webp" alt="Pasarela de la Ten-Mile Gallery junto a las vías del trencito, en Zhangjiajie" width="1920" height="1282" loading="lazy"><span class="img-caption">Pasarela de la Ten-Mile Gallery junto a las vías del trencito, en Zhangjiajie</span></div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/zhangjiajie-lore-ten-mile-gallery.webp" alt="Lore en la Ten-Mile Gallery, con los pilares de Zhangjiajie entre la bruma" width="900" height="1600" loading="lazy"><span class="img-caption">Lore en la Ten-Mile Gallery, con los pilares de Zhangjiajie entre la bruma</span></div>
 
 Al salir volvió la lluvia y nos refugiamos en Sexy Tea (茶颜悦色), una cadena de tés que nació en Changsha. Es uno de nuestros tés favoritos: totalmente recomendado el Youlan Latte (幽兰拿铁): té de Sri Lanka con espuma y nueces pecan por arriba, bastante icónico. Después descansamos, cenamos y preparamos todo para salir al día siguiente hacia Furongzhen.
 
