@@ -6,7 +6,7 @@ Basado en el documento "CHINA" (ruta de 20 días en octubre de 2026: Nanning, Ku
 
 **Sin "por libre"** en slugs, títulos ni keywords: es una expresión de España y no la usamos (decisión de Lore). El slug es el nombre SEO definitivo: keyword al principio, sin tildes. Los datos del viaje (hoteles, horarios, precios) mandan sobre lo que dice este mapa. Todas las URLs van como blogcito.com/diario/[slug]/.
 
-**Estado al 12/11:** publicados 2 de 26 (Kunming y Furongzhen, este último el 12/11 con el merge del PR #126). Volúmenes de búsqueda: sin medir; los valida el rol Competencia.
+**Estado al 8/12:** publicados 3 de 26 (Kunming; Furongzhen, el 12/11 con el PR #126; Zhangjiajie, el 8/12 con el PR #142). Volúmenes de búsqueda: sin medir; los valida el rol Competencia.
 
 ## Para escribir sobre China
 
@@ -43,7 +43,7 @@ Enlaza a todos los satélites, incluidos Kunming y Furongzhen. Se publica primer
 
 | # | Título | Keyword principal | Slug | Une titulares originales | Estado / prioridad |
 |---|---|---|---|---|---|
-| 10 | Qué ver en Zhangjiajie: cuántos días, entradas y rutas | qué ver en Zhangjiajie / cómo visitar Zhangjiajie | zhangjiajie-que-ver | 15 y 16 | Pendiente · 1 |
+| 10 | Qué ver en Zhangjiajie: cuántos días, entradas y rutas | qué ver en Zhangjiajie / cómo visitar Zhangjiajie | zhangjiajie-que-ver | 15 y 16 | **Publicado** el 8/12 (PR #142). Falta la traducción al inglés |
 | 11 | Pandas en Chengdu: entradas, horarios y errores a evitar | pandas en Chengdu | pandas-chengdu | 11 | Pendiente · 1 |
 | 12 | Qué hacer en Kunming en 3 días | qué ver en Kunming | que-hacer-kunming-3-dias | 4 y 5 | **Publicado** · revisar que enlace al pilar y a Bosque de Piedra cuando existan |
 | 13 | Qué ver en Chengdu en 2 o 3 días: itinerario y vida local | qué ver en Chengdu | que-ver-chengdu | 8 y 9 | Pendiente · 2 |
@@ -90,7 +90,7 @@ Confirmado por Lore el 11/11 (registro "2026-11-11 · Dirección · cierre-2"), 
 
 Después, según el mapa: Cómo pagar en China (#2), Internet en China (#3), Presupuesto (#4) y Qué ver en Chengdu (#13). El orden lo decide Dirección con Lore y se registra en Drive; cuando cambia, se actualiza acá.
 
-Solo se enlazan artículos ya publicados (hoy, Kunming y Furongzhen), para no generar errores 404.
+Solo se enlazan artículos ya publicados (hoy, Kunming, Furongzhen y Zhangjiajie), para no generar errores 404.
 
 Enlazado: en el cuerpo, cada satélite enlaza al pilar (cuando esté publicado) y a 2 o 3 satélites cercanos donde el texto lo pida (por ejemplo, Zhangjiajie ↔ Tianmen ↔ Furongzhen ↔ Fenghuang; pagos ↔ internet ↔ sin hablar chino; Kunming ↔ Bosque de Piedra ↔ Nanning). Al cierre, el bloque "Más guías de China" sigue la regla de la guía de estilo: mientras China tenga hasta 8 artículos publicados van todos; después, los 5 más cercanos al tema más la pilar.
 

@@ -2,7 +2,7 @@
 
 Generado automáticamente por `scripts/indice-articulos.mjs` antes de cada build (o con `npm run indice`). No se edita a mano. Los artículos completos están en `src/pages/diario/` (español) y `src/pages/en/journal/` (inglés).
 
-Publicados: 21 en español y 21 en inglés.
+Publicados: 22 en español y 21 en inglés.
 
 ## Nueva Zelanda (9)
 
@@ -30,6 +30,14 @@ Publicados: 21 en español y 21 en inglés.
 | Qué hacer en Ubud, Bali: qué ver, zonas y consejos. Guía 2026 | /diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/ | guia de viaje | 2026-07-22 | /en/journal/what-to-do-ubud-bali-tips-and-guide/ |
 | Qué hacer en Amed, Bali: snorkel, qué ver y presupuesto (15 días) 2026 | /diario/que-hacer-amed-que-ver-guia-presupuesto/ | guia de viaje | 2026-07-21 | /en/journal/what-to-do-amed-bali-real-guide-budget/ |
 
+## China (3)
+
+| Título | URL | Categoría | Fecha | Inglés |
+|---|---|---|---|---|
+| Qué ver en Zhangjiajie: cuántos días, entradas y rutas | /diario/zhangjiajie-que-ver/ | guia de viaje | 2026-12-08 | falta |
+| Furongzhen: qué ver, cómo llegar y shows 2026 | /diario/furongzhen-que-ver/ | guia de viaje | 2026-11-11 | /en/journal/what-to-see-furongzhen/ |
+| Qué hacer en Kunming: 3 días en la Ciudad de la Eterna Primavera | /diario/que-hacer-kunming-3-dias/ | guia de viaje | 2026-11-02 | /en/journal/what-to-do-kunming-3-days/ |
+
 ## Vietnam (3)
 
 | Título | URL | Categoría | Fecha | Inglés |
@@ -37,10 +45,3 @@ Publicados: 21 en español y 21 en inglés.
 | Qué hacer en Da Nang en 3 días: Itinerario, playa y consejos de viaje | /diario/que-hacer-da-nang-vietnam-itinerario-3-dias/ | guia de viaje | 2026-09-21 | /en/journal/what-to-do-da-nang-hoi-an-3-days-itinerary/ |
 | El Triángulo Sagrado que protege a la ciudad Da Nang: Leyenda, historia y visita a las 3 Pagodas Linh Ung | /diario/triangulo-sagrado-da-nang-vietnam-pagodas-linh-ung/ | contexto y cultura | 2026-09-09 | /en/journal/sacred-triangle-da-nang-linh-ung-pagodas/ |
 | ¿Cómo es vivir como nómada digital en Vietnam? y costo de vida en Da Nang | /diario/nomada-digital-vietnam-da-nang-costo-de-vida-alquiler/ | vida local | 2026-08-31 | /en/journal/digital-nomad-da-nang-cost-of-living/ |
-
-## China (2)
-
-| Título | URL | Categoría | Fecha | Inglés |
-|---|---|---|---|---|
-| Furongzhen: qué ver, cómo llegar y shows 2026 | /diario/furongzhen-que-ver/ | guia de viaje | 2026-11-11 | /en/journal/what-to-see-furongzhen/ |
-| Qué hacer en Kunming: 3 días en la Ciudad de la Eterna Primavera | /diario/que-hacer-kunming-3-dias/ | guia de viaje | 2026-11-02 | /en/journal/what-to-do-kunming-3-days/ |
