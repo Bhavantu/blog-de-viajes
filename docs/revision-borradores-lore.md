@@ -95,7 +95,17 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 ### Pandas en Chengdu (`src/pages/diario/pandas-chengdu.md`, rama `borrador/pandas-chengdu`)
 
 - [ ] Fotos con epígrafe y portada (`main_image`): el borrador no tiene ninguna. Sugeridas: pandas en los recintos nuevos vistos desde arriba (puerta oeste), guardería de cachorros, museo, bus interno.
-- [ ] Al publicar, sumar este artículo a "Más guías de China" de Kunming y Furongzhen (ES y EN).
+- [ ] Al publicar, sumar este artículo a "Más guías de China" de Kunming, Furongzhen y Zhangjiajie (ES y EN).
+- [ ] Fotos: la carpeta `fotos/Chengdu-pandas` de Drive está vacía (revisado el 8/12).
+- [ ] El título promete "errores a evitar" y no hay ninguna sección con errores (error 8). Opciones: una sección corta con los errores que ya están en el texto (llegar tarde, ir un lunes a ver a Hua Hua, olvidarse el pasaporte, entrar por la sur si se quiere evitar gente), o cambiar el título. Lo decide Lore.
+- [ ] "Lo que nos gustó, lo que no y ¿vale la pena?" no tiene "lo que no". En el texto ya aparecen la falta de sombra, la gente en la guardería y la fila de Hua Hua sin verla: Lore confirma si van ahí o se cambia el título de la sección.
+- [ ] "Si tenés poco tiempo" es un H2 con un resumen y la tarjeta va aparte con su propio título; en Zhangjiajie el bloque es la tarjeta ("Si tenés poco tiempo: dónde quedarte") y el resumen va como "Resumen rápido". Unificar.
+- [ ] Coherencia: "nos quedamos unas 6 y vimos todo" contra "casi todos los recintos" y "casi todo" (error 2).
+- [ ] "Vive en la Villa n.º 6, cerca de la puerta sur, que cierra los lunes": no queda claro si cierra la villa o la puerta.
+- [ ] Hua Hua: la oración del robot peluche va pegada con coma ("…oficina de turismo, de hecho antes de llegar…"); separar con punto (error 11).
+- [ ] Preguntas frecuentes: las cinco repiten lo que ya responde el cuerpo (hora, precio, puerta, cachorros, zoológico). La guía pide solo preguntas que el cuerpo no responde de forma directa: dejar las que haya buscado la gente o sacarlas.
+- [ ] Falta "Antes de ir" con seguro de viaje y eSIM (error 10), si Lore quiere sumarlo.
+- [x] Al pasar la rama a `main` (8/12): tarjetas con el formato nuevo (la descripción no pasa por debajo del botón), Zhangjiajie en "Más guías de China", total de la tabla en USD 12,68 (8,21 + 4,47) y precios de la tarjeta con el formato "USD 16 / EUR 14".
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
 - [x] Alojamientos: Smiley's Long Time No See Hostel (donde nos quedamos) no se recomienda. Resuelto el 4/12: Lore eligió POSHPACKER, Xiyue · Guanyu y Atour Kuanzhai Alley.
 
@@ -113,5 +123,5 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 10. **Estructura según la plantilla.** Índice, "Nuestra experiencia", seguro de viaje en "Antes de ir", "Más guías de [destino]" y recuadro hacia la guía pilar. Las piezas "si aplica" ("Qué saltearíamos", "Lo que nos gustó, lo que no y ¿vale la pena?", preguntas frecuentes, "¿Para quién es?") van solo si aportan algo; si van, las preguntas frecuentes llevan cada pregunta como H3 (regla cambiada el 12/11/2026).
 11. **Frases cortas y con puntuación.** Releer los párrafos de experiencia: ahí suelen quedar frases pegadas sin punto o sin coma.
 12. **Lista final en el PR.** En la descripción del PR, listar lo que quedó como [VERIFICAR] y lo que falta (por ejemplo, fotos).
-13. **Bloque "Si tenés poco tiempo" solo cuando el lector está eligiendo dónde dormir** (dónde quedarse, guía pilar, "qué hacer" de un lugar donde se hace noche, itinerarios) y en formato compacto: cada alojamiento en una fila con nombre, etiqueta y botón "Ver alojamiento" en la misma línea, y debajo una línea con categoría y precio. Sin títulos por grupo ni espacios grandes. Modelo: el bloque de Furongzhen.
+13. **Bloque "Si tenés poco tiempo" solo cuando el lector está eligiendo dónde dormir** (dónde quedarse, guía pilar, "qué hacer" de un lugar donde se hace noche, itinerarios) y en formato compacto: cada alojamiento en una fila con nombre, etiqueta y botón "Ver alojamiento" en la misma línea, y debajo del nombre una línea con categoría y precio que nunca pasa por debajo del botón (formato cambiado el 8/12/2026). Sin títulos por grupo ni espacios grandes. Modelo: el bloque de Furongzhen.
 14. **Tablas.** Observaciones de pocas palabras (el detalle va en el texto) y los conceptos con link natural (entrada, tren, alojamiento, sección del artículo) enlazados.
