@@ -2,7 +2,7 @@
 layout: ../../layouts/BlogPostLayout.astro
 title: "Qué ver en Zhangjiajie: cuántos días, entradas y rutas"
 slug_url: zhangjiajie-que-ver
-date: 2026-11-21T00:30:00.000+13:00
+date: 2026-12-08T00:50:00.000+08:00
 tag: guia de viaje
 pais: China
 main_image: /img/diario/zhangjiajie-portada-parte-alta.webp
