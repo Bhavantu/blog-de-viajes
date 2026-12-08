@@ -96,15 +96,16 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 
 - [ ] Fotos con epígrafe y portada (`main_image`): el borrador no tiene ninguna. Sugeridas: pandas en los recintos nuevos vistos desde arriba (puerta oeste), guardería de cachorros, museo, bus interno.
 - [ ] Al publicar, sumar este artículo a "Más guías de China" de Kunming, Furongzhen y Zhangjiajie (ES y EN).
-- [ ] Fotos: la carpeta `fotos/Chengdu-pandas` de Drive está vacía (revisado el 8/12).
-- [ ] El título promete "errores a evitar" y no hay ninguna sección con errores (error 8). Opciones: una sección corta con los errores que ya están en el texto (llegar tarde, ir un lunes a ver a Hua Hua, olvidarse el pasaporte, entrar por la sur si se quiere evitar gente), o cambiar el título. Lo decide Lore.
-- [ ] "Lo que nos gustó, lo que no y ¿vale la pena?" no tiene "lo que no". En el texto ya aparecen la falta de sombra, la gente en la guardería y la fila de Hua Hua sin verla: Lore confirma si van ahí o se cambia el título de la sección.
+- [ ] Fotos: la carpeta `fotos/Chengdu-pandas` de Drive está vacía (revisado el 8/12 y el 9/12).
+- [x] Fecha actualizada al 9/12 (se vuelve a ajustar si se publica otro día).
+- [x] Título: sin "errores a evitar" (9/12, decisión de Lore: son consejos para disfrutar la visita). Queda "Pandas en Chengdu: entradas, horarios y consejos para la visita".
+- [x] La sección pasa a "Lo que nos gustó y ¿vale la pena?" (9/12): la fila de Hua Hua no fue algo malo ("nos parece bien que la panda salga cuando quiera"). Si Lore quiere sumar un "lo que no", se agrega.
 - [ ] "Si tenés poco tiempo" es un H2 con un resumen y la tarjeta va aparte con su propio título; en Zhangjiajie el bloque es la tarjeta ("Si tenés poco tiempo: dónde quedarte") y el resumen va como "Resumen rápido". Unificar.
-- [ ] Coherencia: "nos quedamos unas 6 y vimos todo" contra "casi todos los recintos" y "casi todo" (error 2).
+- [x] "Vimos casi todo" en todo el artículo (9/12).
 - [ ] "Vive en la Villa n.º 6, cerca de la puerta sur, que cierra los lunes": no queda claro si cierra la villa o la puerta.
-- [ ] Hua Hua: la oración del robot peluche va pegada con coma ("…oficina de turismo, de hecho antes de llegar…"); separar con punto (error 11).
-- [ ] Preguntas frecuentes: las cinco repiten lo que ya responde el cuerpo (hora, precio, puerta, cachorros, zoológico). La guía pide solo preguntas que el cuerpo no responde de forma directa: dejar las que haya buscado la gente o sacarlas.
-- [ ] Falta "Antes de ir" con seguro de viaje y eSIM (error 10), si Lore quiere sumarlo.
+- [x] Oración del robot peluche separada con punto (9/12).
+- [x] Preguntas frecuentes: quedan la de la puerta y la de los cachorros; salen hora, precio y zoológico, que repetían el cuerpo (9/12).
+- [x] "Antes de ir" con Airalo (lo usamos en el viaje), Alipay y sol y agua (9/12). Seguro de viaje: todavía no tenemos programa.
 - [x] Al pasar la rama a `main` (8/12): tarjetas con el formato nuevo (la descripción no pasa por debajo del botón), Zhangjiajie en "Más guías de China", total de la tabla en USD 12,68 (8,21 + 4,47) y precios de la tarjeta con el formato "USD 16 / EUR 14".
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
 - [x] Alojamientos: Smiley's Long Time No See Hostel (donde nos quedamos) no se recomienda. Resuelto el 4/12: Lore eligió POSHPACKER, Xiyue · Guanyu y Atour Kuanzhai Alley.

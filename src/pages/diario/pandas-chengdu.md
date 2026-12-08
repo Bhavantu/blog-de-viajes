@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
-title: "Pandas en Chengdu: entradas, horarios y errores a evitar"
+title: "Pandas en Chengdu: entradas, horarios y consejos para la visita"
 slug_url: pandas-chengdu
-date: 2026-12-04T12:00:00.000+08:00
+date: 2026-12-09T03:00:00.000+08:00
 tag: guia de viaje
 pais: China
 description: "Cómo visitar la base de pandas de Chengdu: entradas, horarios, qué puerta elegir, cómo llegar y cuándo ver cachorros, según nuestra visita de octubre de 2026."
@@ -15,7 +15,7 @@ Fuimos en octubre de 2026, llegamos a las 8:00 de la mañana y entramos por la p
 ## Si tenés poco tiempo
 
 - **Lo que más recomendamos:** llegar a la apertura y entrar por la puerta oeste. A primera hora los pandas están más activos y hay menos gente.
-- **Cuánto tiempo:** entre 3 y 4 horas para lo principal; nosotros nos quedamos unas 6 y vimos todo.
+- **Cuánto tiempo:** entre 3 y 4 horas para lo principal; nosotros nos quedamos unas 6 y vimos casi todo.
 - **Bus interno:** el predio es grande y vale la pena aprovechar las horas en que los pandas están activos, así que sumamos el carrito eléctrico que recorre el parque. Cuesta 30 CNY (USD 4,47 / EUR 3,90) y lo podés tomar todas las veces que quieras durante el día.
 - **Entrada:** 55 CNY; nosotros pagamos USD 8,21 por persona [online](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342).
 
@@ -123,25 +123,23 @@ Como los pandas nacen sobre todo entre julio y septiembre, la mejor época para 
 
 La experiencia más loca fue entrar, sin saberlo, al recinto donde vive la panda más famosa de la base: no entendimos nada, hicimos una fila enorme y no la vimos.
 
-Se llama Hua Hua (花花), la panda más seguida en redes de China, nació el 4 de julio de 2020 en la guardería de la Luna, junto a su hermano mellizo He Ye. Es más chiquita que los pandas de su edad, redonda, casi sin cuello, con patas cortas y el pelo blanco muy blanco; sentada parece un triángulo, y sus fans le dicen "bolita de arroz", por los onigiris, las bolitas de arroz japonesas con forma de triángulo. Nació con la pata trasera derecha girada hacia afuera, por eso camina despacio y es de los pocos pandas de la base que no trepa árboles. Como además come lento, sus compañeros le roban los brotes de bambú y por eso en 2023 sus videos se volvieron virales perdiendo su bambú con otros pandas y con su cuidador, Tan Jintao, al que los fans llaman "abuelo Tan". Desde entonces la fila para verla puede llevar horas, y en 2024 Chengdu la nombró directora honoraria de su oficina de turismo, de hecho antes de llegar vimos que hicieron un robot peluche en su honor.
+Se llama Hua Hua (花花), la panda más seguida en redes de China, nació el 4 de julio de 2020 en la guardería de la Luna, junto a su hermano mellizo He Ye. Es más chiquita que los pandas de su edad, redonda, casi sin cuello, con patas cortas y el pelo blanco muy blanco; sentada parece un triángulo, y sus fans le dicen "bolita de arroz", por los onigiris, las bolitas de arroz japonesas con forma de triángulo. Nació con la pata trasera derecha girada hacia afuera, por eso camina despacio y es de los pocos pandas de la base que no trepa árboles. Como además come lento, sus compañeros le roban los brotes de bambú y por eso en 2023 sus videos se volvieron virales perdiendo su bambú con otros pandas y con su cuidador, Tan Jintao, al que los fans llaman "abuelo Tan". Desde entonces la fila para verla puede llevar horas, y en 2024 Chengdu la nombró directora honoraria de su oficina de turismo. De hecho, antes de llegar vimos que hicieron un robot peluche en su honor.
 
 Vive en la Villa n.º 6, cerca de la puerta sur, que cierra los lunes (salvo feriados nacionales). En su recinto cada grupo tiene un tiempo de visita limitado a un par de minutos.
 
-## Lo que nos gustó, lo que no y ¿vale la pena?
+## Antes de ir a la base de pandas
+
+- **Internet:** en China necesitás datos todo el tiempo, para pagar, pedir el DiDi y ubicarte. En este viaje usamos el [plan ilimitado de Airalo](https://airalo.pxf.io/c/7468102/1268485/15608?partnerpropertyid=8600748); configuralo antes de viajar.
+- **Pagos:** en China pagamos siempre con Alipay. Dejá la app configurada antes de entrar al país.
+- **Sol y agua:** el predio casi no tiene sombra, así que llevá agua y algo para cubrirte del sol.
+
+## Lo que nos gustó y ¿vale la pena?
 
 **Lo que nos gustó:** que los pandas se ven muy cuidados, el museo, aprender cómo es el trabajo de la base y a dónde van los fondos, los recintos nuevos vistos desde arriba y la guardería de cachorros.
 
 **¿Vale la pena?** Sí. Llegamos temprano, entramos por el oeste y terminamos hacia las 14:30, cuando ya habíamos visto casi todo y empezaba el calor. No cambiaríamos nada.
 
 ## Preguntas frecuentes
-
-### ¿A qué hora conviene ir a la base de pandas de Chengdu?
-
-A la apertura: a las 7:30 de marzo a octubre y a las 8:00 de noviembre a febrero. Los pandas están más activos por la mañana.
-
-### ¿Cuánto cuesta la entrada?
-
-55 CNY. Nosotros pagamos USD 8,21 por persona y compramos la entrada [online](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342). El bus interno se paga aparte (30 CNY).
 
 ### ¿Por qué puerta conviene entrar?
 
@@ -150,10 +148,6 @@ Por la oeste, si querés menos gente y ver los recintos nuevos con pandas activo
 ### ¿Hay cachorros todo el año?
 
 No siempre. Nacen entre julio y septiembre, así que de fines del verano al otoño es cuando más se ven en las guarderías; en octubre nosotros vimos varios.
-
-### ¿Es un zoológico?
-
-No: es un centro de rescate, conservación e investigación sin fines de lucro. Los fondos van a ese trabajo y la meta final es reintegrar a los pandas a su entorno natural.
 
 ## ¿Para quién es la base de pandas?
 
