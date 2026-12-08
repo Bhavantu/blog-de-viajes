@@ -190,5 +190,6 @@ Yes, there is a high-speed train. We did not go on this trip, so we cannot tell 
 ## More China Guides
 
 * [Furongzhen: what to see, how to get there and shows](/en/journal/what-to-see-furongzhen/)
+* [What to see in Zhangjiajie: how many days, tickets and routes](/en/journal/what-to-see-zhangjiajie/)
 
 If you have questions about Kunming or want to tell us about your experience, write to us.

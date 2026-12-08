@@ -191,5 +191,6 @@ Sí, hay tren de alta velocidad. Nosotros no fuimos en este viaje, así que no p
 ## Más guías de China
 
 * [Furongzhen: qué ver, cómo llegar y shows](/diario/furongzhen-que-ver/)
+* [Qué ver en Zhangjiajie: cuántos días, entradas y rutas](/diario/zhangjiajie-que-ver/)
 
 Si tenés dudas sobre Kunming o querés contarnos tu experiencia, escribinos.
