@@ -24,6 +24,7 @@ Estos tres archivos son la fuente de verdad. Si algo de este archivo choca con l
 - Layouts en src/layouts (Layout.astro, BlogPostLayout.astro)
 - Textos de interfaz en src/i18n/ui.js
 - Redirects en public/_redirects
+- La home elige idioma con la Edge Function netlify/edge-functions/idioma-inicio.js: quien entra a "/" desde afuera sin el español entre los idiomas del navegador va a /en/ (302). Los robots, la navegación interna y quien eligió idioma con ES/EN (cookie blogcito_idioma) se quedan donde están. Solo toca "/"
 
 ## Afiliados
 - Stay22 convierte automáticamente los links salientes (script letmeallez en BlogPostLayout)
