@@ -482,6 +482,14 @@ const isPost = !!frontmatter;
         return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     };
 
+    // El idioma que elige la persona con ES/EN le gana a la redirección de la home
+    // (netlify/edge-functions/idioma-inicio.js), por un año
+    document.querySelectorAll('.lang-switcher a').forEach((link, i) => {
+        link.addEventListener('click', () => {
+            document.cookie = `blogcito_idioma=${i === 0 ? 'es' : 'en'}; path=/; max-age=31536000; SameSite=Lax`;
+        });
+    });
+
     document.addEventListener('DOMContentLoaded', () => {
         // --- 1. LÓGICA DEL MENÚ HAMBURGUESA ---
         const btnMenu = document.getElementById('mobile-menu-btn');
