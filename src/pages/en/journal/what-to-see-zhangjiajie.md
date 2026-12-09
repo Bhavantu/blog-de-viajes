@@ -331,5 +331,6 @@ We can't say from experience, because we didn't go. We recommend watching some v
 
 - [Furongzhen: What to See, How to Get There and Shows 2026](/en/journal/what-to-see-furongzhen/)
 - [What to do in Kunming in 3 days](/en/journal/what-to-do-kunming-3-days/)
+- [Pandas in Chengdu: tickets, opening hours and tips for your visit](/en/journal/chengdu-panda-base/)
 
 Have you been to Zhangjiajie or are you planning your trip? Tell us in the comments whether you got sun or fog in the upper part.

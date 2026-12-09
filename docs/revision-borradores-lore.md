@@ -95,14 +95,14 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 ### Pandas en Chengdu (`src/pages/diario/pandas-chengdu.md`, rama `borrador/pandas-chengdu`)
 
 - [x] ~~Fotos con epígrafe y portada (`main_image`)~~: fotos en el cuerpo y portada con dos pandas jugando (9/12). Sin fotos donde se vea a Lore de frente (pedido del 9/12); con la de Lore de espaldas mirando pandas en "¿Vale la pena?". Retocadas con contraste y nitidez suaves; los originales de Drive no se tocaron.
-- [ ] Al publicar, sumar este artículo a "Más guías de China" de Kunming, Furongzhen y Zhangjiajie (ES y EN).
-- [ ] Fotos (9/12): Lore: confirmar que la de `Pandacachorro1` es un cachorro (el epígrafe dice "panda joven"). Las fotos de Hua Hua de Drive (`huahua.jpg`, `huahuaconotros.jpg`) son de panda-q.com, con todos los derechos reservados: no se usan. En su lugar va un video oficial de iPanda embebido (9/12).
+- [x] Sumado a "Más guías de China" de Kunming, Furongzhen y Zhangjiajie (ES y EN), y traducción al inglés en `src/pages/en/journal/chengdu-panda-base.md` (9/12).
+- [x] Fotos (9/12): la de `Pandacachorro1` es un panda joven (confirmado por Santi). Las fotos de Hua Hua de Drive (`huahua.jpg`, `huahuaconotros.jpg`) son de panda-q.com, con todos los derechos reservados: no se usan. En su lugar va un video oficial de iPanda embebido (9/12).
 - [x] Fecha actualizada al 9/12 (se vuelve a ajustar si se publica otro día).
 - [x] Título: sin "errores a evitar" (9/12, decisión de Lore: son consejos para disfrutar la visita). Queda "Pandas en Chengdu: entradas, horarios y consejos para la visita".
 - [x] La sección pasa a "Lo que nos gustó y ¿vale la pena?" (9/12): la fila de Hua Hua no fue algo malo ("nos parece bien que la panda salga cuando quiera"). Si Lore quiere sumar un "lo que no", se agrega.
-- [ ] "Si tenés poco tiempo" es un H2 con un resumen y la tarjeta va aparte con su propio título; en Zhangjiajie el bloque es la tarjeta ("Si tenés poco tiempo: dónde quedarte") y el resumen va como "Resumen rápido". Unificar.
+- [x] (Queda así para este artículo, decisión de Santi del 9/12.) "Si tenés poco tiempo" es un H2 con un resumen y la tarjeta va aparte con su propio título; en Zhangjiajie el bloque es la tarjeta ("Si tenés poco tiempo: dónde quedarte") y el resumen va como "Resumen rápido". Unificar.
 - [x] "Vimos casi todo" en todo el artículo (9/12).
-- [ ] "Vive en la Villa n.º 6, cerca de la puerta sur, que cierra los lunes": no queda claro si cierra la villa o la puerta.
+- [x] Villa n.º 6: según el aviso oficial de la base (panda.org.cn), lo que cierra los lunes es la villa, no la puerta (9/12).
 - [x] Oración del robot peluche separada con punto (9/12).
 - [x] Preguntas frecuentes: quedan la de la puerta y la de los cachorros; salen hora, precio y zoológico, que repetían el cuerpo (9/12).
 - [x] "Antes de ir" con Airalo (lo usamos en el viaje), Alipay y sol y agua (9/12). Seguro de viaje: todavía no tenemos programa.

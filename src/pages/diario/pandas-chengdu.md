@@ -2,7 +2,7 @@
 layout: ../../layouts/BlogPostLayout.astro
 title: "Pandas en Chengdu: entradas, horarios y consejos para la visita"
 slug_url: pandas-chengdu
-date: 2026-12-09T03:00:00.000+08:00
+date: 2026-12-09T12:00:00.000+08:00
 tag: guia de viaje
 pais: China
 main_image: /img/diario/chengdu-pandas-pandas-jugando.webp
@@ -151,7 +151,7 @@ Como nosotros no llegamos a verla, te dejamos un video de iPanda, el canal ofici
 <div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem 0 0.4rem; border-radius: 10px; overflow: hidden;"><iframe src="https://www.youtube-nocookie.com/embed/CQ8zBlqewSY" title="Hua Hua y He Ye cumplen cinco años (iPanda)" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <p style="margin: 0 0 1.5rem; text-align: center; font-size: 0.85rem; color: #666;">Video: <a href="https://www.youtube.com/watch?v=CQ8zBlqewSY" target="_blank" rel="noopener">iPanda en YouTube</a></p>
 
-Vive en la Villa n.º 6, cerca de la puerta sur, que cierra los lunes (salvo feriados nacionales). En su recinto cada grupo tiene un tiempo de visita limitado a un par de minutos.
+Vive en la Villa n.º 6, cerca de la puerta sur. Según el [aviso oficial de la base](https://www.panda.org.cn/en/service/notice/), la villa cierra todos los lunes, salvo feriados nacionales. En su recinto cada grupo tiene un tiempo de visita limitado a un par de minutos.
 
 ## Antes de ir a la base de pandas
 

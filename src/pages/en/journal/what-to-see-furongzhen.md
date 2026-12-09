@@ -518,6 +518,7 @@ From March to November, with spring and autumn as the favorites. The waterfall d
 
 * [What to do in Kunming in 3 days](/en/journal/what-to-do-kunming-3-days/)
 * [What to see in Zhangjiajie: how many days, tickets and routes](/en/journal/what-to-see-zhangjiajie/)
+* [Pandas in Chengdu: tickets, opening hours and tips for your visit](/en/journal/chengdu-panda-base/)
 
 
 Have you been to Furongzhen or are you planning your route? Tell us in the comments which one you liked more, Furongzhen or Fenghuang.
