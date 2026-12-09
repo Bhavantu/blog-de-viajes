@@ -90,6 +90,8 @@ main_image: /img/diario/<archivo>.webp
 - El slug es el nombre definitivo de la URL: keyword al principio, minúsculas, ASCII sin tildes, con guiones, nunca "por libre" (por ejemplo `furongzhen-que-ver`). Se define antes de crear el archivo, porque después cambiarlo exige un redirect.
 - `tag` admite: guia de viaje, vida local, contexto y cultura, punto de fuga, fotografia y bitacora (estos dos últimos no tienen categoría: ver Prioridad 5 de pendientes).
 - Los posts en inglés llevan además `archivo_original` con el nombre del archivo en español.
+- `portada_posicion` (opcional): qué parte de la portada se ve cuando la pantalla la recorta, en formato CSS de `background-position` (por ejemplo `"80% 45%"`). Si el título tapa lo importante de la foto, se recorta la portada para dejar lo importante a la derecha y se ajusta este campo para el celular (decidido el 9/12/2026, portada de pandas).
+- `portada_texto_movil: abajo` (opcional): en celular y tablet vertical, el título va al pie de la portada en vez del medio. Sirve cuando lo importante de la foto está en la mitad de arriba. Revisar la portada en celular (360 y 430 px de ancho), tablet (768 y 1024) y compu antes de publicar.
 - El índice "En este artículo" lo arma el sitio con los H2: no se escribe. El H1 es el `title` y no va en el cuerpo.
 
 ## Formatos del cuerpo

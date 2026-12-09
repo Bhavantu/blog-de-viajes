@@ -92,6 +92,24 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 
 ---
 
+### Pandas en Chengdu (`src/pages/diario/pandas-chengdu.md`, rama `borrador/pandas-chengdu`)
+
+- [x] ~~Fotos con epígrafe y portada (`main_image`)~~: fotos en el cuerpo y portada con dos pandas jugando (9/12). Sin fotos donde se vea a Lore de frente (pedido del 9/12); con la de Lore de espaldas mirando pandas en "¿Vale la pena?". Retocadas con contraste y nitidez suaves; los originales de Drive no se tocaron.
+- [x] Sumado a "Más guías de China" de Kunming, Furongzhen y Zhangjiajie (ES y EN), y traducción al inglés en `src/pages/en/journal/chengdu-panda-base.md` (9/12).
+- [x] Fotos (9/12): la de `Pandacachorro1` es un panda joven (confirmado por Santi). Las fotos de Hua Hua de Drive (`huahua.jpg`, `huahuaconotros.jpg`) son de panda-q.com, con todos los derechos reservados: no se usan. En su lugar va un video oficial de iPanda embebido (9/12).
+- [x] Fecha actualizada al 9/12 (se vuelve a ajustar si se publica otro día).
+- [x] Título: sin "errores a evitar" (9/12, decisión de Lore: son consejos para disfrutar la visita). Queda "Pandas en Chengdu: entradas, horarios y consejos para la visita".
+- [x] La sección pasa a "Lo que nos gustó y ¿vale la pena?" (9/12): la fila de Hua Hua no fue algo malo ("nos parece bien que la panda salga cuando quiera"). Si Lore quiere sumar un "lo que no", se agrega.
+- [x] (Queda así para este artículo, decisión de Santi del 9/12.) "Si tenés poco tiempo" es un H2 con un resumen y la tarjeta va aparte con su propio título; en Zhangjiajie el bloque es la tarjeta ("Si tenés poco tiempo: dónde quedarte") y el resumen va como "Resumen rápido". Unificar.
+- [x] "Vimos casi todo" en todo el artículo (9/12).
+- [x] Villa n.º 6: según el aviso oficial de la base (panda.org.cn), lo que cierra los lunes es la villa, no la puerta (9/12).
+- [x] Oración del robot peluche separada con punto (9/12).
+- [x] Preguntas frecuentes: quedan la de la puerta y la de los cachorros; salen hora, precio y zoológico, que repetían el cuerpo (9/12).
+- [x] "Antes de ir" con Airalo (lo usamos en el viaje), Alipay y sol y agua (9/12). Seguro de viaje: todavía no tenemos programa.
+- [x] Al pasar la rama a `main` (8/12): tarjetas con el formato nuevo (la descripción no pasa por debajo del botón), Zhangjiajie en "Más guías de China", total de la tabla en USD 12,68 (8,21 + 4,47) y precios de la tarjeta con el formato "USD 16 / EUR 14".
+- [ ] Recuadro hacia la guía pilar de China cuando exista.
+- [x] Alojamientos: Smiley's Long Time No See Hostel (donde nos quedamos) no se recomienda. Resuelto el 4/12: Lore eligió POSHPACKER, Xiyue · Guanyu y Atour Kuanzhai Alley.
+
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
 1. **Voseo con tilde.** "Podés", "tenés", "te quedás", "llegás". "Podes" sin tilde y "te quedas" son errores. El subjuntivo con forma de tú ("acuerdes", "debas") está bien y no se corrige.
@@ -106,5 +124,5 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 10. **Estructura según la plantilla.** Índice, "Nuestra experiencia", seguro de viaje en "Antes de ir", "Más guías de [destino]" y recuadro hacia la guía pilar. Las piezas "si aplica" ("Qué saltearíamos", "Lo que nos gustó, lo que no y ¿vale la pena?", preguntas frecuentes, "¿Para quién es?") van solo si aportan algo; si van, las preguntas frecuentes llevan cada pregunta como H3 (regla cambiada el 12/11/2026).
 11. **Frases cortas y con puntuación.** Releer los párrafos de experiencia: ahí suelen quedar frases pegadas sin punto o sin coma.
 12. **Lista final en el PR.** En la descripción del PR, listar lo que quedó como [VERIFICAR] y lo que falta (por ejemplo, fotos).
-13. **Bloque "Si tenés poco tiempo" solo cuando el lector está eligiendo dónde dormir** (dónde quedarse, guía pilar, "qué hacer" de un lugar donde se hace noche, itinerarios) y en formato compacto: cada alojamiento en una fila con nombre, etiqueta y botón "Ver alojamiento" en la misma línea, y debajo una línea con categoría y precio. Sin títulos por grupo ni espacios grandes. Modelo: el bloque de Furongzhen.
+13. **Bloque "Si tenés poco tiempo" solo cuando el lector está eligiendo dónde dormir** (dónde quedarse, guía pilar, "qué hacer" de un lugar donde se hace noche, itinerarios) y en formato compacto: cada alojamiento en una fila con nombre, etiqueta y botón "Ver alojamiento" en la misma línea, y debajo del nombre una línea con categoría y precio que nunca pasa por debajo del botón (formato cambiado el 8/12/2026). Sin títulos por grupo ni espacios grandes. Modelo: el bloque de Furongzhen.
 14. **Tablas.** Observaciones de pocas palabras (el detalle va en el texto) y los conceptos con link natural (entrada, tren, alojamiento, sección del artículo) enlazados.
