@@ -259,4 +259,4 @@ Da Nang ofrece mucho más que tres días; nosotros nos quedamos dos meses disfru
 3. **[Vivir como nómada digital en Da Nang:](/diario/nomada-digital-vietnam-da-nang-costo-de-vida-alquiler/)**
    Todo sobre costo de vida, mejores zonas para alquilar apartamento y el plan paso a paso para instalarte de forma organizada.
 
-*Gracias por leernos. Si querés ampliar información sobre algún punto, no dudes en dejarnos tu comentario o escribirnos.*
+*Gracias por leernos. Si querés ampliar información sobre algún punto, no dudes en [escribirnos](/contacto/).*

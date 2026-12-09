@@ -333,4 +333,4 @@ We can't say from experience, because we didn't go. We recommend watching some v
 - [What to do in Kunming in 3 days](/en/journal/what-to-do-kunming-3-days/)
 - [Pandas in Chengdu: tickets, opening hours and tips for your visit](/en/journal/chengdu-panda-base/)
 
-Have you been to Zhangjiajie or are you planning your trip? Tell us in the comments whether you got sun or fog in the upper part.
+Have you been to Zhangjiajie or are you planning your trip? [Write to us](/en/contact/) and tell us whether you got sun or fog in the upper part.

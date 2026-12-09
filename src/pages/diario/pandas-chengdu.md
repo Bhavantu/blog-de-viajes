@@ -189,4 +189,4 @@ Para amantes de los animales y familias con mirada de conservación.
 - [Furongzhen: qué ver, cómo llegar y shows 2026](/diario/furongzhen-que-ver/)
 - [Qué ver en Zhangjiajie: cuántos días, entradas y rutas](/diario/zhangjiajie-que-ver/)
 
-Si tenés dudas o querés contarnos tu visita, escribinos en los comentarios.
+Si tenés dudas o querés contarnos tu visita, [escribinos](/contacto/).

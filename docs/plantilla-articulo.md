@@ -36,7 +36,7 @@ El brief se arma en el chat del artículo: Redacción propone keyword, slug, tí
 13. **Preguntas frecuentes** (si hay preguntas reales que el cuerpo no responde de forma directa), cada una como H3.
 14. **¿Para quién es?** (si ayuda a decidir según el tipo de viajero).
 15. **Más guías de [destino]** con los artículos del destino enlazados.
-16. **Cierre** breve, CTA a calculadora o descargable, invitación a comentar.
+16. **Cierre** breve, CTA a calculadora o descargable, invitación a escribirnos con link a contacto (`/contacto/`; en inglés, `/en/contact/`).
 
 ## Estructura para "Dónde quedarse"
 1. Título, firma, apertura con credencial y el error más común al elegir zona.
