@@ -148,6 +148,11 @@ La experiencia más loca fue entrar, sin saberlo, al recinto donde vive la panda
 
 Se llama Hua Hua (花花), la panda más seguida en redes de China, nació el 4 de julio de 2020 en la guardería de la Luna, junto a su hermano mellizo He Ye. Es más chiquita que los pandas de su edad, redonda, casi sin cuello, con patas cortas y el pelo blanco muy blanco; sentada parece un triángulo, y sus fans le dicen "bolita de arroz", por los onigiris, las bolitas de arroz japonesas con forma de triángulo. Nació con la pata trasera derecha girada hacia afuera, por eso camina despacio y es de los pocos pandas de la base que no trepa árboles. Como además come lento, sus compañeros le roban los brotes de bambú y por eso en 2023 sus videos se volvieron virales perdiendo su bambú con otros pandas y con su cuidador, Tan Jintao, al que los fans llaman "abuelo Tan". Desde entonces la fila para verla puede llevar horas, y en 2024 Chengdu la nombró directora honoraria de su oficina de turismo. De hecho, antes de llegar vimos que hicieron un robot peluche en su honor.
 
+Como nosotros no llegamos a verla, te dejamos un video de iPanda, el canal oficial de pandas de la televisión china, del día en que Hua Hua y He Ye cumplieron cinco años:
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1.5rem 0 0.4rem; border-radius: 10px; overflow: hidden;"><iframe src="https://www.youtube-nocookie.com/embed/CQ8zBlqewSY" title="Hua Hua y He Ye cumplen cinco años (iPanda)" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p style="margin: 0 0 1.5rem; text-align: center; font-size: 0.85rem; color: #666;">Video: <a href="https://www.youtube.com/watch?v=CQ8zBlqewSY" target="_blank" rel="noopener">iPanda en YouTube</a></p>
+
 Vive en la Villa n.º 6, cerca de la puerta sur, que cierra los lunes (salvo feriados nacionales). En su recinto cada grupo tiene un tiempo de visita limitado a un par de minutos.
 
 ## Antes de ir a la base de pandas
