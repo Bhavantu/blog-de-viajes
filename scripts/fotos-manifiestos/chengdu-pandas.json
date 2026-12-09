@@ -1,0 +1,75 @@
+{
+  "carpeta": "chengdu-pandas",
+  "fotos": [
+    {
+      "original": "IMG_6296.jpg",
+      "sha1": "361f9c9efd54ea15069e5a00d56f0ceb69a71f00",
+      "dhash": "c3c77d0f474b4b0f",
+      "archivo": "chengdu-pandas-sendero-bambu.webp",
+      "fecha": "2026-12-09"
+    },
+    {
+      "original": "IMG_6400.jpg",
+      "sha1": "6c6919e5660a9959e57fa26aeeff456abe64ede0",
+      "dhash": "bf9bffcf5fdf0f7f",
+      "archivo": "chengdu-pandas-museo-especies-osos.webp",
+      "fecha": "2026-12-09"
+    },
+    {
+      "original": "IMG_6417.jpg",
+      "sha1": "7506213cb2e1895c11c3e63249ea856697dd23e6",
+      "dhash": "935bb3e62fa371cc",
+      "archivo": "chengdu-pandas-museo-maqueta-montanas.webp",
+      "fecha": "2026-12-09"
+    },
+    {
+      "original": "lorepandabase.jpg",
+      "sha1": "df1ae1ab41991477571e093b69e6bbbbaf406e92",
+      "dhash": "0413313b4337177b",
+      "archivo": "chengdu-pandas-lore-flores-violetas.webp",
+      "fecha": "2026-12-09"
+    },
+    {
+      "original": "modulosnuevos.jpg",
+      "sha1": "66477ffd5b210aa8a4d2a2a4922f5704bdc94fc6",
+      "dhash": "1b19c031618a6d70",
+      "archivo": "chengdu-pandas-recintos-nuevos-vista.webp",
+      "fecha": "2026-12-09"
+    },
+    {
+      "original": "Pandacachorro1DSC_0145.jpg",
+      "sha1": "a37b13c041c622a9fb14f5961c5bdd91a099ce53",
+      "dhash": "b13052f2945c9bc9",
+      "archivo": "chengdu-pandas-cachorro-arbol.webp",
+      "fecha": "2026-12-09"
+    },
+    {
+      "original": "pandarojo.jpg",
+      "sha1": "0cffdf2c8bcd0a54e1ac6e475aa08c7c020580fc",
+      "dhash": "84dc1611b16474b0",
+      "archivo": "chengdu-pandas-panda-rojo.webp",
+      "fecha": "2026-12-09"
+    },
+    {
+      "original": "PANDASCOMIENDODSC_0044.jpg",
+      "sha1": "d1edfd2e26f0c760cac22a8a6c9dd4826503e2d4",
+      "dhash": "3171bb336bb3331b",
+      "archivo": "chengdu-pandas-pandas-comiendo-bambu.webp",
+      "fecha": "2026-12-09"
+    },
+    {
+      "original": "pandascomiendovistademirador.jpg",
+      "sha1": "05c5e983a0a52a46ce6ad9f8650ba9f319814189",
+      "dhash": "182e36322a2bbbb4",
+      "archivo": "chengdu-pandas-mirador-pandas-comiendo.webp",
+      "fecha": "2026-12-09"
+    },
+    {
+      "original": "PANDASJUGANDODSC_0136.jpg",
+      "sha1": "3b6985ad5fc91711b50821d80689fa0094fb3d42",
+      "dhash": "39395949b5706261",
+      "archivo": "chengdu-pandas-pandas-jugando.webp",
+      "fecha": "2026-12-09"
+    }
+  ]
+}

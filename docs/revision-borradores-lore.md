@@ -94,9 +94,9 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 
 ### Pandas en Chengdu (`src/pages/diario/pandas-chengdu.md`, rama `borrador/pandas-chengdu`)
 
-- [ ] Fotos con epígrafe y portada (`main_image`): el borrador no tiene ninguna. Sugeridas: pandas en los recintos nuevos vistos desde arriba (puerta oeste), guardería de cachorros, museo, bus interno.
+- [x] ~~Fotos con epígrafe y portada (`main_image`)~~: 9 fotos en el cuerpo y portada con dos pandas jugando (9/12). Retocadas con contraste y nitidez suaves; los originales de Drive no se tocaron.
 - [ ] Al publicar, sumar este artículo a "Más guías de China" de Kunming, Furongzhen y Zhangjiajie (ES y EN).
-- [ ] Fotos: la carpeta `fotos/Chengdu-pandas` de Drive está vacía (revisado el 8/12 y el 9/12).
+- [ ] Fotos (9/12): de las 28 de `fotos/Chengdu-pandas` se usaron 10. Lore: confirmar que la de `Pandacachorro1` es un cachorro (el epígrafe dice "panda joven") y que la torre y las flores violetas están dentro de la base. `huahua.jpg` no se usó: es chica (870x450) y no parece nuestra (no vimos a Hua Hua).
 - [x] Fecha actualizada al 9/12 (se vuelve a ajustar si se publica otro día).
 - [x] Título: sin "errores a evitar" (9/12, decisión de Lore: son consejos para disfrutar la visita). Queda "Pandas en Chengdu: entradas, horarios y consejos para la visita".
 - [x] La sección pasa a "Lo que nos gustó y ¿vale la pena?" (9/12): la fila de Hua Hua no fue algo malo ("nos parece bien que la panda salga cuando quiera"). Si Lore quiere sumar un "lo que no", se agrega.

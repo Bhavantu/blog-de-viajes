@@ -5,12 +5,15 @@ slug_url: pandas-chengdu
 date: 2026-12-09T03:00:00.000+08:00
 tag: guia de viaje
 pais: China
+main_image: /img/diario/chengdu-pandas-pandas-jugando.webp
 description: "Cómo visitar la base de pandas de Chengdu: entradas, horarios, qué puerta elegir, cómo llegar y cuándo ver cachorros, según nuestra visita de octubre de 2026."
 ---
 
 La base de pandas de Chengdu es un centro de rescate, investigación y cría que nació en 1987 con seis pandas rescatados de la naturaleza, y hoy es el lugar más cercano a la ciudad para ver pandas gigantes y pandas rojos. Lo que más nos interesó fue descubrir que su meta final es devolver a los pandas y a otras especies en peligro de extinción a su hábitat, en las zonas protegidas del oeste de China. No es un camino fácil: China libera pandas criados en cautiverio desde 2003, con una supervivencia promedio de más del 81 %, y la base de Chengdu entrena a los suyos para la vida silvestre desde 2012. Además, lo que pagás de entrada va al trabajo del centro.
 
 Fuimos en octubre de 2026, llegamos a las 8:00 de la mañana y entramos por la puerta oeste (la menos popular, pero con menos gente). Terminamos el recorrido hacia las 14:30, después de ver casi todos los recintos. Nuestro consejo principal: llegar temprano, porque los pandas están más activos.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-panda-rojo.webp" alt="Panda rojo caminando entre el pasto en la base de pandas de Chengdu" width="1920" height="1281" loading="lazy"><span class="img-caption">Panda rojo caminando entre el pasto en la base de pandas de Chengdu</span></div>
 
 ## Si tenés poco tiempo
 
@@ -59,15 +62,21 @@ La Chengdu Research Base of Giant Panda Breeding es una institución pública si
 
 Además cuenta con un museo donde podés entender cuál es el proceso real que se hace adentro y que la finalidad última es reintegrar a los pandas a su entorno natural. Incluye también datos históricos sobre la evolución de las especies que viven en el parque; es pequeño e interactivo y apto para niños. Los pandas se ven muy bien cuidados.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-museo-especies-osos.webp" alt="Las especies de osos en el museo de la base de pandas de Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Las especies de osos en el museo de la base de pandas de Chengdu</span></div>
+
 ### Cómo se crían los pandas
 
 Criar pandas no es tarea fácil, esto es lo que investigamos: la temporada de apareamiento va de marzo a mayo y cada hembra es fértil entre uno y tres días al año. El embarazo dura entre tres y seis meses, porque el embrión puede tardar en implantarse, y la mayoría de los cachorros nace entre julio y septiembre. Al nacer pesan entre 100 y 200 gramos, son ciegos y casi no tienen pelo. En cautiverio son comunes los mellizos, y los cuidadores los van turnando entre la madre y la incubadora para que sobrevivan los dos.
 
 Con esa técnica, la base pasó de aquellos seis pandas a la mayor población criada en cautiverio del mundo, sin sumar pandas salvajes durante décadas.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-pandas-comiendo-bambu.webp" alt="Dos pandas gigantes comiendo bambú en su recinto de la base de pandas de Chengdu" width="1920" height="1281" loading="lazy"><span class="img-caption">Dos pandas gigantes comiendo bambú en su recinto de la base de pandas de Chengdu</span></div>
+
 ### Cómo vuelven a la naturaleza
 
 Los pandas salvajes viven en 33 poblaciones aisladas entre sí por rutas y ciudades, y muchas son demasiado chicas para sobrevivir solas. El plan de conservación nacional implica liberar pandas criados en cautiverio para que se crucen con los salvajes y sumen diversidad genética. China empezó en 2003, y el primero, Xiang Xiang, murió en menos de un año tras pelear con pandas salvajes. Con los años cambiaron el método y hoy la supervivencia promedio de los liberados supera el 81 %.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-museo-maqueta-montanas.webp" alt="Maqueta de las montañas donde viven los pandas salvajes, en el museo de la base de pandas de Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Maqueta de las montañas donde viven los pandas salvajes, en el museo de la base de pandas de Chengdu</span></div>
 
 La base de Chengdu tiene su propio programa: en 2012 llevó a sus primeros seis pandas al Valle del Panda de Dujiangyan para entrenarlos. Los dos primeros candidatos, He Sheng y Qian Qian, pasaron por cuatro etapas de entrenamiento hasta llegar a la reserva de Liziping. En 2017 abrió otro centro de liberación en las montañas de Daxiangling.
 
@@ -77,7 +86,11 @@ Fuimos en DiDi desde nuestro alojamiento en Chengdu: el viaje duró una media ho
 
 Vimos pandas comiendo en sus recintos al aire libre desde las plataformas que funcionan como miradores. También vimos los recintos cerrados, donde se alimenta a los pandas, sobre todo en invierno. Recorrimos casi todos y vimos pandas de todas las edades, ¡incluso algunos cachorros!
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-mirador-pandas-comiendo.webp" alt="Pandas comiendo bambú, vistos desde una plataforma mirador de la base de pandas de Chengdu" width="1920" height="1281" loading="lazy"><span class="img-caption">Pandas comiendo bambú, vistos desde una plataforma mirador de la base de pandas de Chengdu</span></div>
+
 Entrar por el oeste nos funcionó muy bien: las zonas no estaban tan ocupadas y en esa zona están los recintos más nuevos, donde los pandas se ven desde arriba, con muy buena visibilidad. Los cachorros estaban en la zona más antigua, junto a sus madres; cuando llegamos ahí ya era más tarde y había mucha más gente, pero aun así se podía ver sin problema desde lejos.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-recintos-nuevos-vista.webp" alt="Los recintos nuevos de la base de pandas de Chengdu vistos desde arriba, con la ciudad al fondo" width="1920" height="1282" loading="lazy"><span class="img-caption">Los recintos nuevos de la base de pandas de Chengdu vistos desde arriba, con la ciudad al fondo</span></div>
 
 ## Cómo llegar a la base de pandas de Chengdu
 
@@ -109,6 +122,8 @@ Tipo de cambio usado en toda la guía: 1 USD = 6,71 CNY y 1 EUR = 7,7 CNY. Preci
 
 ## Cómo recorrerla: puertas, cachorros y Hua Hua
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-sendero-bambu.webp" alt="Sendero entre bambúes en la base de pandas de Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Sendero entre bambúes en la base de pandas de Chengdu</span></div>
+
 ### Puerta oeste o puerta sur
 
 Nosotros elegimos la oeste por un consejo que vimos online y lo recomendamos: es la entrada más tranquila y por ahí están las zonas nuevas. La sur es la más concurrida; queda más cerca de Hua Hua (la panda famosa), del museo y de las guarderías de cachorros. La entrada sirve para cualquiera de las dos.
@@ -116,6 +131,8 @@ Nosotros elegimos la oeste por un consejo que vimos online y lo recomendamos: es
 ### Las guarderías de cachorros (y cuándo hay)
 
 La guardería de cachorros fue muy linda y también lo más lleno: llegamos a esa parte un poco más tarde y se sintió el volumen de gente, pero vale totalmente la pena. Las guarderías del Sol y de la Luna, en la zona antigua, son el lugar principal para verlos.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-cachorro-arbol.webp" alt="Un panda joven trepado a un árbol en la base de pandas de Chengdu" width="1920" height="1281" loading="lazy"><span class="img-caption">Un panda joven trepado a un árbol en la base de pandas de Chengdu</span></div>
 
 Como los pandas nacen sobre todo entre julio y septiembre, la mejor época para ver cachorros va de fines del verano al otoño de China, cuando ya tienen unos meses y se muestran, primero detrás de un vidrio. Nosotros fuimos en octubre y vimos varios en los recintos abiertos, ya un poquito más grandes, y uno muy pequeño en una sala cerrada y con aislación de sonido. Los cuidadores a veces los sacan a media mañana, pero no hay horario fijo.
 
@@ -138,6 +155,8 @@ Vive en la Villa n.º 6, cerca de la puerta sur, que cierra los lunes (salvo fer
 **Lo que nos gustó:** que los pandas se ven muy cuidados, el museo, aprender cómo es el trabajo de la base y a dónde van los fondos, los recintos nuevos vistos desde arriba y la guardería de cachorros.
 
 **¿Vale la pena?** Sí. Llegamos temprano, entramos por el oeste y terminamos hacia las 14:30, cuando ya habíamos visto casi todo y empezaba el calor. No cambiaríamos nada.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-lore-flores-violetas.webp" alt="Lore entre las flores violetas de la base de pandas de Chengdu" width="1920" height="1282" loading="lazy"><span class="img-caption">Lore entre las flores violetas de la base de pandas de Chengdu</span></div>
 
 ## Preguntas frecuentes
 
