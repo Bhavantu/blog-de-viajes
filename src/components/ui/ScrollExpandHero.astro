@@ -7,8 +7,8 @@ interface Props {
 const { bgImageSrc, mediaSrc } = Astro.props;
 ---
 
-<scroll-expand-hero class="block relative w-full bg-[#111] -mt-[120px] z-0" style="height: 100vh; height: 100svh;">
-  <div class="sh-sticky-container absolute top-0 left-0 h-screen w-full overflow-hidden flex items-center justify-center z-10">
+<scroll-expand-hero class="block relative w-full bg-[#111] -mt-[120px] z-0 overflow-hidden" style="height: 100vh; height: 100svh;">
+  <div class="sh-sticky-container absolute top-0 left-0 h-full w-full overflow-hidden flex items-center justify-center z-10">
       
       <!-- Fondo (Nítido, sin blur ni opacidad extra) -->
       <img 
@@ -27,7 +27,7 @@ const { bgImageSrc, mediaSrc } = Astro.props;
           <img 
             src={mediaSrc} 
             alt="Media" 
-            class="absolute w-[100vw] h-[100vh] object-cover max-w-none" 
+            class="sh-media-img absolute object-cover max-w-none" 
           />
           <!-- SCRIM ACTUALIZADO: Color sólido oscuro, sin gradientes -->
           <div class="sh-media-scrim absolute inset-0 bg-[#0a0a0a] opacity-0 will-change-[opacity]"></div>
@@ -67,6 +67,8 @@ const { bgImageSrc, mediaSrc } = Astro.props;
           const mediaScrim = this.querySelector('.sh-media-scrim') as HTMLElement;
           const finalContent = this.querySelector('.sh-final-content') as HTMLElement;
           const scrollInd = this.querySelector('.sh-scroll-ind') as HTMLElement;
+          const container = this.querySelector('.sh-sticky-container') as HTMLElement;
+          const mediaImg = this.querySelector('.sh-media-img') as HTMLElement;
 
           const DURACION = 1100; // ms de la transición completa
           let progress = 0;      // 0 = portal chico, 1 = imagen completa
@@ -80,8 +82,15 @@ const { bgImageSrc, mediaSrc } = Astro.props;
 
               const startW = isMobile ? 250 : 350;
               const startH = isMobile ? 350 : 450;
-              const endW = window.innerWidth;
-              const endH = window.innerHeight;
+              // El tamaño final es el del hero (100svh), no el de la ventana: en el celular la
+              // barra del navegador aparece y desaparece, y con innerHeight la imagen quedaba
+              // corrida, con una franja negra arriba y tapando el comienzo de la sección siguiente.
+              const endW = container.clientWidth;
+              const endH = container.clientHeight;
+              if (mediaImg) {
+                  mediaImg.style.width = `${endW}px`;
+                  mediaImg.style.height = `${endH}px`;
+              }
               const ease = progress < 0.5 ? 2 * progress * progress : 1 - Math.pow(-2 * progress + 2, 2) / 2;
 
               if (mediaBox) {
