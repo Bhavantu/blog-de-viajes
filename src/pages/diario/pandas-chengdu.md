@@ -63,8 +63,8 @@ La Chengdu Research Base of Giant Panda Breeding es una institución pública si
 Además cuenta con un museo donde podés entender cuál es el proceso real que se hace adentro y que la finalidad última es reintegrar a los pandas a su entorno natural. Incluye también datos históricos sobre la evolución de las especies que viven en el parque; es pequeño e interactivo y apto para niños. Los pandas se ven muy bien cuidados.
 
 <div class="post-img-par">
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-museo-especies-osos.webp" alt="Las especies de osos en el museo de la base de pandas de Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Las especies de osos en el museo de la base de pandas de Chengdu</span></div>
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-museo-maqueta-montanas.webp" alt="Maqueta de las montañas donde viven los pandas salvajes, en el museo de la base de pandas de Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Maqueta de las montañas donde viven los pandas salvajes, en el museo de la base de pandas de Chengdu</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-museo-especies-osos.webp" alt="Las especies de osos en el museo de la base de pandas de Chengdu" width="810" height="1440" loading="lazy"><span class="img-caption">Las especies de osos en el museo de la base de pandas de Chengdu</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-museo-maqueta-montanas.webp" alt="Maqueta de las montañas donde viven los pandas salvajes, en el museo de la base de pandas de Chengdu" width="810" height="1440" loading="lazy"><span class="img-caption">Maqueta de las montañas donde viven los pandas salvajes, en el museo de la base de pandas de Chengdu</span></div>
 </div>
 
 ### Cómo se crían los pandas
@@ -164,6 +164,8 @@ Vive en la Villa n.º 6, cerca de la puerta sur, que cierra los lunes (salvo fer
 **Lo que nos gustó:** que los pandas se ven muy cuidados, el museo, aprender cómo es el trabajo de la base y a dónde van los fondos, los recintos nuevos vistos desde arriba y la guardería de cachorros.
 
 **¿Vale la pena?** Sí. Llegamos temprano, entramos por el oeste y terminamos hacia las 14:30, cuando ya habíamos visto casi todo y empezaba el calor. No cambiaríamos nada.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-lore-mirando-pandas.webp" alt="Lore mirando a los pandas en su recinto, en la base de pandas de Chengdu" width="1920" height="1281" loading="lazy"><span class="img-caption">Lore mirando a los pandas en su recinto, en la base de pandas de Chengdu</span></div>
 
 ## Preguntas frecuentes
 

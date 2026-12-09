@@ -94,7 +94,7 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 
 ### Pandas en Chengdu (`src/pages/diario/pandas-chengdu.md`, rama `borrador/pandas-chengdu`)
 
-- [x] ~~Fotos con epígrafe y portada (`main_image`)~~: fotos en el cuerpo y portada con dos pandas jugando (9/12). Sin fotos donde se vea a Lore de frente (pedido del 9/12); falta sumar la de Lore de espaldas mirando pandas. Retocadas con contraste y nitidez suaves; los originales de Drive no se tocaron.
+- [x] ~~Fotos con epígrafe y portada (`main_image`)~~: fotos en el cuerpo y portada con dos pandas jugando (9/12). Sin fotos donde se vea a Lore de frente (pedido del 9/12); con la de Lore de espaldas mirando pandas en "¿Vale la pena?". Retocadas con contraste y nitidez suaves; los originales de Drive no se tocaron.
 - [ ] Al publicar, sumar este artículo a "Más guías de China" de Kunming, Furongzhen y Zhangjiajie (ES y EN).
 - [ ] Fotos (9/12): de las 28 de `fotos/Chengdu-pandas` se usaron 10. Lore: confirmar que la de `Pandacachorro1` es un cachorro (el epígrafe dice "panda joven"). `huahua.jpg` no se usó: es chica (870x450) y no parece nuestra (no vimos a Hua Hua).
 - [x] Fecha actualizada al 9/12 (se vuelve a ajustar si se publica otro día).
