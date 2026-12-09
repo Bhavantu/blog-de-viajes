@@ -12,6 +12,7 @@ Lore sale a Vietnam el 17/11, así que lo primero es lo que depende de ella. Est
 4. **Search Console (Santi):** pedir la indexación de las dos URLs de Amed, para que Google tome el título nuevo (`https://blogcito.com/diario/que-hacer-amed-que-ver-guia-presupuesto/` y `https://blogcito.com/en/journal/what-to-do-amed-bali-real-guide-budget/`), y confirmar que `sitemap-index.xml` figura "Correcto". Detalle en la sección de abajo.
 5. **Preguntarle a Lore si ya está hecho** (no queda registro en el repo): que Dirección anotó en su cierre que Tailandia queda postergada sin fecha, y que la instrucción de Clusters tiene el punto 2 nuevo (China y Vietnam; Tailandia postergada).
 6. **Tareas programadas:** crear la de Dirección (lunes) y la de Analítica (día 2 de cada mes), y comprobar el primer lunes que el plan semanal aparece en `_contexto/registro`.
+8. **Pandas en Chengdu: publicado el 9/12** (PR #143, ES y EN, 10 fotos, portada y video de iPanda). Falta, de Santi: pedir la indexación de `https://blogcito.com/diario/pandas-chengdu/` y `https://blogcito.com/en/journal/chengdu-panda-base/` en Search Console.
 7. **Cada vez que se mergea un artículo,** correr `npm run indice` y commitear `docs/indice-articulos.md`: el build de Netlify lo genera pero no lo guarda en el repo. Los proyectos de Lore lo leen en vivo con el link directo del 00 LEEME.
 
 ## Prioridad 1 actual (11/11/2026)

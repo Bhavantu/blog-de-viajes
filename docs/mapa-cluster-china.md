@@ -44,7 +44,7 @@ Enlaza a todos los satélites, incluidos Kunming y Furongzhen. Se publica primer
 | # | Título | Keyword principal | Slug | Une titulares originales | Estado / prioridad |
 |---|---|---|---|---|---|
 | 10 | Qué ver en Zhangjiajie: cuántos días, entradas y rutas | qué ver en Zhangjiajie / cómo visitar Zhangjiajie | zhangjiajie-que-ver | 15 y 16 | **Publicado** el 8/12 (PR #142), en inglés también (PR #145, `what-to-see-zhangjiajie`) |
-| 11 | Pandas en Chengdu: entradas, horarios y consejos para la visita | pandas en Chengdu | pandas-chengdu | 11 | **Listo para publicar** (PR #143, 9/12) · con fotos, portada y traducción al inglés (`/en/journal/chengdu-panda-base/`) |
+| 11 | Pandas en Chengdu: entradas, horarios y consejos para la visita | pandas en Chengdu | pandas-chengdu | 11 | **Publicado** (PR #143, 9/12) · con fotos, portada y traducción al inglés (`/en/journal/chengdu-panda-base/`) |
 | 12 | Qué hacer en Kunming en 3 días | qué ver en Kunming | que-hacer-kunming-3-dias | 4 y 5 | **Publicado** · revisar que enlace al pilar y a Bosque de Piedra cuando existan |
 | 13 | Qué ver en Chengdu en 2 o 3 días: itinerario y vida local | qué ver en Chengdu | que-ver-chengdu | 8 y 9 | Pendiente · 2 |
 | 14 | Qué ver en Chongqing: cómo moverse y dónde comer | qué ver en Chongqing | que-ver-chongqing | 12 | Pendiente · 2 |
