@@ -103,7 +103,7 @@ Waste management remains one of Indonesia's most pressing challenges, and the is
 
 ## The Final Verdict: Is Bali Worth Visiting in 2026?
 
-Yes, without a doubt. We returned for a second trip and would gladly go back. The Island of the Gods holds a genuinely warm, magnetic energy. That said, your overall experience will hinge on what you want out of your trip, where you base yourself, and how intentionally you design your route rather than just chasing photo spots. If you have any questions or want feedback on your plans, drop us a comment—we’re always happy to help!
+Yes, without a doubt. We returned for a second trip and would gladly go back. The Island of the Gods holds a genuinely warm, magnetic energy. That said, your overall experience will hinge on what you want out of your trip, where you base yourself, and how intentionally you design your route rather than just chasing photo spots. If you have any questions or want feedback on your plans, [write to us](/en/contact/)—we’re always happy to help!
 
 ## Frequently Asked Questions (FAQ)
 

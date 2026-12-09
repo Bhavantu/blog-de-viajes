@@ -521,4 +521,4 @@ From March to November, with spring and autumn as the favorites. The waterfall d
 * [Pandas in Chengdu: tickets, opening hours and tips for your visit](/en/journal/chengdu-panda-base/)
 
 
-Have you been to Furongzhen or are you planning your route? Tell us in the comments which one you liked more, Furongzhen or Fenghuang.
+Have you been to Furongzhen or are you planning your route? [Write to us](/en/contact/) and tell us which one you liked more, Furongzhen or Fenghuang.

@@ -100,7 +100,7 @@ Solo si hay preguntas reales que el cuerpo no responde de forma directa: las que
 - "¿Para quién es?" o "En resumen", si ayuda a decidir según el tipo de viajero.
 - Bloque "Más guías de [destino]" con los artículos del mismo destino enlazados con su título descriptivo: todos, mientras el destino tenga hasta 8 artículos; si tiene más, los 5 más cercanos al tema del artículo, siempre con la pilar (decidido el 13/11/2026).
 - En guías con presupuesto, CTA a la calculadora del destino si existe. CTA a la newsletter o al descargable, si existe.
-- Cierre breve invitando a comentar. Sin moraleja ni reflexión final en guías prácticas.
+- Cierre breve invitando a escribirnos, con link a la página de contacto (`/contacto/`; en inglés, `/en/contact/`). El blog no tiene comentarios: nunca "dejanos un comentario" ni "contanos en los comentarios" (decidido el 9/12/2026). Sin moraleja ni reflexión final en guías prácticas.
 
 ### Recuadros con emoji
 - 💡 dato o sugerencia extra
@@ -189,3 +189,4 @@ Cada punto dice qué hacemos y en qué se basa. Fuentes: documentación de Googl
 - Links a comercios rotos o envueltos en otra URL.
 - Fotos con epígrafe.
 - Bloque "Más guías de [destino]" completo y actualizado.
+- Sin llamados a comentar: el blog no tiene comentarios, el cierre invita a escribirnos por contacto.

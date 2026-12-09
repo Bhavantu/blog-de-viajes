@@ -333,4 +333,4 @@ No podemos decirlo por experiencia, porque no fuimos. Te recomendamos ver videos
 - [Qué hacer en Kunming en 3 días](/diario/que-hacer-kunming-3-dias/)
 - [Pandas en Chengdu: entradas, horarios y consejos para la visita](/diario/pandas-chengdu/)
 
-¿Ya fuiste a Zhangjiajie o lo estás armando? Contanos en los comentarios si te tocó sol o niebla en la parte alta.
+¿Ya fuiste a Zhangjiajie o lo estás armando? [Escribinos](/contacto/) y contanos si te tocó sol o niebla en la parte alta.

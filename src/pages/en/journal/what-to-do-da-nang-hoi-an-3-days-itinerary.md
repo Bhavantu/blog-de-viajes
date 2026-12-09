@@ -259,4 +259,4 @@ Da Nang offers much more than three days; we stayed two months enjoying its pace
 3. **[Living as a Digital Nomad in Da Nang:](https://blogcito.com/en/journal/digital-nomad-da-nang-cost-of-living/)**
    All about the cost of living, the best areas to rent an apartment and a step-by-step plan to get settled in an organized way.
 
-*Thanks for reading. If you'd like more information on any point, don't hesitate to leave us a comment or write to us.*
+*Thanks for reading. If you'd like more information on any point, don't hesitate to [write to us](/en/contact/).*

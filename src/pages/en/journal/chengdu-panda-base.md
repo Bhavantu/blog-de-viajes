@@ -189,4 +189,4 @@ For animal lovers and families with an interest in conservation.
 - [Furongzhen: What to See, How to Get There and Shows 2026](/en/journal/what-to-see-furongzhen/)
 - [What to see in Zhangjiajie: how many days, tickets and routes](/en/journal/what-to-see-zhangjiajie/)
 
-If you have questions or want to tell us about your visit, write to us in the comments.
+If you have questions or want to tell us about your visit, [write to us](/en/contact/).
