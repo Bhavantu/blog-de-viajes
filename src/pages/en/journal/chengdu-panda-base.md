@@ -6,6 +6,7 @@ tag: guia de viaje
 pais: China
 main_image: /img/diario/chengdu-pandas-pandas-jugando.webp
 portada_posicion: "80% 45%"
+portada_texto_movil: abajo
 description: "How to visit the Chengdu panda base: tickets, opening hours, which gate to choose, how to get there and when to see cubs, from our visit in October 2026."
 archivo_original: pandas-chengdu.md
 ---
