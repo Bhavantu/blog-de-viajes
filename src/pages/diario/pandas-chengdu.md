@@ -126,8 +126,6 @@ Tipo de cambio usado en toda la guía: 1 USD = 6,71 CNY y 1 EUR = 7,7 CNY. Preci
 
 ## Cómo recorrerla: puertas, cachorros y Hua Hua
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-sendero-bambu.webp" alt="Sendero entre bambúes en la base de pandas de Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Sendero entre bambúes en la base de pandas de Chengdu</span></div>
-
 ### Puerta oeste o puerta sur
 
 Nosotros elegimos la oeste por un consejo que vimos online y lo recomendamos: es la entrada más tranquila y por ahí están las zonas nuevas. La sur es la más concurrida; queda más cerca de Hua Hua (la panda famosa), del museo y de las guarderías de cachorros. La entrada sirve para cualquiera de las dos.
@@ -166,8 +164,6 @@ Vive en la Villa n.º 6, cerca de la puerta sur, que cierra los lunes (salvo fer
 **Lo que nos gustó:** que los pandas se ven muy cuidados, el museo, aprender cómo es el trabajo de la base y a dónde van los fondos, los recintos nuevos vistos desde arriba y la guardería de cachorros.
 
 **¿Vale la pena?** Sí. Llegamos temprano, entramos por el oeste y terminamos hacia las 14:30, cuando ya habíamos visto casi todo y empezaba el calor. No cambiaríamos nada.
-
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-lore-flores-violetas.webp" alt="Lore entre las flores violetas de la base de pandas de Chengdu" width="1920" height="1282" loading="lazy"><span class="img-caption">Lore entre las flores violetas de la base de pandas de Chengdu</span></div>
 
 ## Preguntas frecuentes
 
