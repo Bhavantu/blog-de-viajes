@@ -370,8 +370,11 @@ Here's direct access to all recommended tools and bookings mentioned in this gui
 
 - - -
 
-## 💡 You Might Also Like:
+## More Bali guides
 
-* 🌊 **[Amed, Bali: Real Guide to Slow Travel, Snorkeling, and Budget 2026](/en/journal/what-to-do-amed-bali-real-guide-budget/)**
-* 🌿 **[What to Do in Ubud: Complete Guide to Culture, Temples, and Costs](/en/journal/what-to-do-ubud-bali-tips-and-guide/)**
-* ✈️ **[Traveling to Bali in 2026: Requirements, Transportation, and Where to Stay](/en/journal/travel-to-bali/)**
+* [Bali travel guide: areas, practical tips, transport and food](/en/journal/travel-to-bali/)
+* [Is Bali worth visiting? What we loved and what we didn't](/en/journal/is-bali-worth-visiting/)
+* [What to do in Ubud, Bali: what to see, areas and tips](/en/journal/what-to-do-ubud-bali-tips-and-guide/)
+* [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
+* [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
+* [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)

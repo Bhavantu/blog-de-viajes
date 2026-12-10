@@ -119,10 +119,11 @@ The dry season runs from May through October, offering sunny weather, lower humi
 
 Renting a scooter offers flexibility, but only do so if you already have solid experience riding two-wheelers—Bali's traffic can be hectic and unpredictable. In reality, hiring a private driver for full-day excursions or using ride-hailing apps like Grab and Gojek is safe, very affordable, and saves you the stress of navigating.
 
-## Related Guides to Plan Your Trip:
+## More Bali guides
 
-* [Viajar a Bali en 2026: Requisitos, transporte y zonas para quedarse](/en/journal/travel-to-bali/)
-* [Qué hacer en Ubud, Bali: que ver, zonas y consejos. Guía 2026](/en/journal/what-to-do-ubud-bali-tips-and-guide/)
-* [Que hacer en Amed, Bali: Guía real de slow travel y presupuesto 2026](/en/journal/what-to-do-amed-bali-real-guide-budget/)
-* [Que ver en Nusa Penida: Guia completa 2026. Donde quedarse y mejores consejos](/en/journal/what-to-see-nusa-penida/)
-* [El Alma de Bali: cultura, tradiciones y la secretos sobre la Isla de los Dioses](/en/journal/bali-culture-traditions-and-secrets/)
+* [Bali travel guide: areas, practical tips, transport and food](/en/journal/travel-to-bali/)
+* [What to do in Ubud, Bali: what to see, areas and tips](/en/journal/what-to-do-ubud-bali-tips-and-guide/)
+* [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
+* [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
+* [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
+* [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)

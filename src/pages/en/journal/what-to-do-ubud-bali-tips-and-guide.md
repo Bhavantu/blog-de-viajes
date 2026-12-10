@@ -323,16 +323,11 @@ General admission for international adults costs **130,000 IDR** (approx. 7.24 U
 
 Thanks for reading, and happy travels!
 
-## You might also be interested in:
+## More Bali guides
 
-Everything you need to know to plan your trip to Bali:
-
-* [Traveling to Bali in 2026: Requirements, transport and areas to stay](/en/journal/travel-to-bali/)
-
-If you want to combine Ubud's nature with snorkeling and diving beaches, we recommend reading:
-
-* [What to do in Amed, Bali: A real slow-travel guide and 2026 budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
-
-Nusa Penida, Bali's neighboring island with unmissable landscapes:
-
-* [Nusa Penida: Complete guide, how to visit it without the crowds](/en/journal/what-to-see-nusa-penida/)
+* [Bali travel guide: areas, practical tips, transport and food](/en/journal/travel-to-bali/)
+* [Is Bali worth visiting? What we loved and what we didn't](/en/journal/is-bali-worth-visiting/)
+* [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
+* [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
+* [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
+* [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)
