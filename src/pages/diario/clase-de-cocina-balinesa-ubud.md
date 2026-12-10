@@ -20,9 +20,19 @@ Nos recibieron con té y fruta de serpiente (salak), una fruta local bastante pa
 
 Nos preguntaron qué menú queríamos y elegimos el vegetariano. También hay una versión con pollo, pero **hay que elegir el mismo menú para las dos personas**.
 
-Cocinamos con las verduras que recogimos de la huerta, mientras ella nos explicaba los procesos y nos sacaba fotos. Hicimos una pasta de curry con un mortero gigante, preparamos los corn fritters (buñuelos de choclo) y el equipo de la cocina nos asistió en algunas tareas que llevaban tiempo. Entre los platos también hubo satay de tofu y de tempeh, una salsa de maní y un postre dulce de arroz negro glutinoso. Cuando estábamos terminando de cocinar se largó a llover y, desde la mesa, se veía la granja y la selva a lo lejos: fue una experiencia hermosa y relajante.
+Cocinamos con las verduras que recogimos de la huerta, mientras ella nos explicaba los procesos y nos sacaba fotos. Hicimos casi todo nosotros, aunque había una persona asistiendo desde otra cocina en las tareas que llevaban más tiempo. Estos fueron los platos del menú vegetariano:
 
-Cuando llegó el momento de comer lo que preparamos, fue increíble: absolutamente delicioso y muy abundante, no pudimos terminarlo. Nos dieron además una guía impresa con las recetas para repetirlas en casa. Fue una de nuestras mejores comidas en Ubud.
+* **Bumbu bali:** la pasta de especias balinesa, que hicimos en un mortero gigante y con poco picante.
+* **Gado gado** con salsa de maní.
+* **Tempeh asam manis:** tempeh frito con jugo de lima y palm sugar, crocante y exquisito.
+* **Corn fritters** (buñuelos de choclo).
+* **Bale sate lilit.**
+* **Tempeh y tofu** cocidos a fuego lento en leche de coco.
+* **Arroz negro balinés** (el postre dulce): no lo cocinamos porque lleva mucho tiempo, pero nos explicaron cómo se hace.
+
+Cuando estábamos terminando de cocinar se largó a llover y, desde la mesa, se veía la granja y la selva a lo lejos: fue una experiencia hermosa y relajante.
+
+Cuando llegó el momento de comer lo que preparamos, fue increíble: absolutamente delicioso y muy abundante, no pudimos terminarlo. Nos dieron además las recetas para repetirlas en casa. Fue una de nuestras mejores comidas en Ubud.
 
 Definitivamente es una experiencia que recomendamos. No solo aprendimos las recetas, sino también sobre las plantas, y conversamos acerca de la cultura y las prácticas de Bali: la chica que nos acompañó fue muy amable y abierta para contarnos detalles de la cultura balinesa. Todo el equipo fue maravilloso con nosotros y nos enviaron las fotos ese mismo día.
 
@@ -35,6 +45,7 @@ Definitivamente es una experiencia que recomendamos. No solo aprendimos las rece
 * **Traslado:** incluido, en auto, desde el punto de encuentro.
 * **Horarios:** 7:30, 12:30 y 16:00. Se puede hacer de mañana o de tarde; nosotros fuimos a la tarde.
 * **Duración:** la experiencia duró 5 horas.
+* **Precio:** unos USD 37 por persona, aproximado (visto en diciembre de 2026).
 * **Menú:** vegetariano o con pollo, el mismo para los dos.
 * **Cómo reservar:** online, en [clase de cocina balinesa en una granja ecológica](https://www.getyourguide.com/es-es/bali-l347/clase-de-cocina-balinesa-en-una-granja-ecologica-t101019/).
 
@@ -42,7 +53,7 @@ Definitivamente es una experiencia que recomendamos. No solo aprendimos las rece
 
 ## ¿Para quién es?
 
-Para todo tipo de personas que disfruten de cocinar y comer, incluso familias con niños: hay mucha preparación previa y los momentos con fuego los maneja el equipo para que nadie se queme.
+Para todo tipo de personas que disfruten de cocinar y comer, incluso familias con niños.
 
 ## Preguntas frecuentes
 

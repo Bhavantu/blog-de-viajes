@@ -141,15 +141,17 @@ Completado por Lore el 10/12 en el doc de Drive y pasado al archivo.
 - [x] Duración (5 horas), horarios (7:30, 12:30 y 16:00), punto de encuentro (estacionamiento conocido del centro), quién los acompañó (Depi) y cómo reservar. Resuelto el 10/12.
 - [x] Precio: Lore pidió no poner nada, porque hoy figura USD 37 y ella recuerda haber pagado USD 25. Resuelto el 10/12: el artículo no menciona el precio. La guía de Ubud sigue diciendo USD 35: revisar si se actualiza.
 - [x] Qué no gustó: nada, se sacó. Recomendada también para familias con niños.
-- [ ] Fotos: Lore tiene fotos de la clase (se las mandó el equipo ese día); si las sube a Drive se suman con `/fotos`. Hoy usa la foto de la guía de Ubud.
-- [ ] Revisar con Lore: "los momentos con fuego los maneja el equipo para que nadie se queme" (redacté yo a partir de su nota) y que fue en junio.
+- [ ] Fotos: Lore subió unas 40 fotos (HEIF/HEIC) a Drive, `fotos/Clase de cocina en Bali`. Hay que procesarlas con `/fotos Clase de cocina en Bali` en la compu de Santi (rclone) y sumarlas con epígrafes. Hoy usa la foto de la guía de Ubud.
+- [x] Menú cocinado (10/12): se sumó la lista de platos; el arroz negro no lo cocinaron (se lo explicaron); pisang goreng no está porque Lore no está segura. Se sacó la frase de que el equipo ayuda con el fuego. Precio: unos USD 37 por persona, aproximado.
 
 ### Dónde quedarse en Gili Air (`src/pages/diario/donde-quedarse-gili-air.md`, borrador del 10/12/2026)
 
 Armado con las notas de Lore del doc de esqueletos. Lo vivido es solo lo que escribió ella; zonas, barcos y alojamientos más lindos están marcados "investigado" con fuente.
 
 - [x] Alojamiento: Beranda Hostel, link de Booking limpio (sin `aid` ni sesión). Resuelto el 10/12.
-- [ ] Precio por noche de Beranda Hostel (con mes) y en qué zona de la isla queda.
+- [x] Título cambiado a "Dónde quedarse en Gili Air: qué zona elegir" y la zona pasa a segundo plano (10/12, pedido de Lore): solo conviene cerca del puerto con mucho equipaje. Beranda queda en el centro.
+- [ ] Precio por noche de Beranda Hostel (con mes).
+- [ ] Un alojamiento con linda vista para sugerir (hoy Grand Sunset y Villa Batu Kalyana, investigados, sin haber visto las vistas).
 - [ ] Links de Booking y precios de las opciones más lindas (Omah Gili Hotel, Grand Sunset Gili Air, Pachamama): hoy son `#`; elegir cuáles recomendamos.
 - [ ] Sin foto de portada: falta `main_image` (si no, el sitio usa una foto genérica).
 - [ ] Marea en Turtle Point: no quedó claro qué pasa cuando las playas "bajan".
