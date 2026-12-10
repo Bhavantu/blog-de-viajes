@@ -110,6 +110,55 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
 - [x] Alojamientos: Smiley's Long Time No See Hostel (donde nos quedamos) no se recomienda. Resuelto el 4/12: Lore eligió POSHPACKER, Xiyue · Guanyu y Atour Kuanzhai Alley.
 
+### Qué hacer en Ubud en 3 días (`src/pages/diario/que-hacer-ubud-3-dias.md`, borrador del 10/12/2026)
+
+Satélite de la guía de Ubud, armado con lo que ya estaba en la guía. Lo marcado "(a completar por Lore)" en el texto es lo que solo sabe Lore.
+
+- [ ] Una o dos frases en la apertura con lo que más nos marcó de Ubud.
+- [ ] Noches en Anugrah Twin y en D'tepi, y cuánto pagamos en cada uno (también va en la tarjeta de Anugrah Twin).
+- [ ] Algo que nos pasó en el Monkey Forest.
+- [ ] Dónde almorzamos o un warung del centro para recomendar.
+- [ ] Noche del día 2: qué hicimos o qué recomendamos.
+- [ ] En qué templo hicimos el ritual de purificación y qué sentimos.
+- [ ] Confirmar que fuimos a Ulu Petanu y cómo nos movimos.
+- [ ] Jatiluwih: si fuimos o si queda como investigado.
+- [ ] Mes del viaje, para la tabla de costos.
+- [ ] Seguro de viaje: link cuando haya programa ([LINK FALTANTE]).
+- [ ] Al publicar: sumar este artículo a "Más guías de Bali" de los otros posts de Indonesia y un link desde la guía de Ubud.
+
+### Dónde quedarse en Ubud (`src/pages/diario/donde-quedarse-ubud.md`, borrador del 10/12/2026)
+
+- [ ] Noches en cada zona y qué fue lo que más y lo que menos nos gustó de Anugrah Twin y de D'tepi.
+- [ ] Precio por noche de Anugrah Twin (en la tarjeta y en la lista) y lo que pagamos en D'tepi.
+- [ ] Cuántas noches recomendamos en Ubud (pregunta frecuente).
+- [ ] Los precios de los demás alojamientos son del 11/10/2026 (fecha de la búsqueda en la guía de Ubud): confirmar si se dejan así.
+- [ ] Al publicar: link desde la guía de Ubud y desde "Más guías de Bali" de los otros posts.
+
+### Clase de cocina balinesa en Ubud (`src/pages/diario/clase-de-cocina-balinesa-ubud.md`, borrador del 10/12/2026)
+
+Completado por Lore el 10/12 en el doc de Drive y pasado al archivo.
+
+- [x] Duración (5 horas), horarios (7:30, 12:30 y 16:00), punto de encuentro (estacionamiento conocido del centro), quién los acompañó (Depi) y cómo reservar. Resuelto el 10/12.
+- [x] Precio: Lore pidió no poner nada, porque hoy figura USD 37 y ella recuerda haber pagado USD 25. Resuelto el 10/12: el artículo no menciona el precio. La guía de Ubud sigue diciendo USD 35: revisar si se actualiza.
+- [x] Qué no gustó: nada, se sacó. Recomendada también para familias con niños.
+- [ ] Fotos: Lore subió unas 40 fotos (HEIF/HEIC) a Drive, `fotos/Clase de cocina en Bali`. Hay que procesarlas con `/fotos Clase de cocina en Bali` en la compu de Santi (rclone) y sumarlas con epígrafes. Hoy usa la foto de la guía de Ubud.
+- [x] Menú cocinado (10/12): se sumó la lista de platos; el arroz negro no lo cocinaron (se lo explicaron); pisang goreng no está porque Lore no está segura. Se sacó la frase de que el equipo ayuda con el fuego. Precio: unos USD 37 por persona, aproximado.
+
+### Dónde quedarse en Gili Air (`src/pages/diario/donde-quedarse-gili-air.md`, borrador del 10/12/2026)
+
+Armado con las notas de Lore del doc de esqueletos. Lo vivido es solo lo que escribió ella; zonas, barcos y alojamientos más lindos están marcados "investigado" con fuente.
+
+- [x] Alojamiento: Beranda Hostel, link de Booking limpio (sin `aid` ni sesión). Resuelto el 10/12.
+- [x] Título cambiado a "Dónde quedarse en Gili Air: qué zona elegir" y la zona pasa a segundo plano (10/12, pedido de Lore): solo conviene cerca del puerto con mucho equipaje. Beranda queda en el centro.
+- [ ] Precio por noche de Beranda Hostel (con mes).
+- [ ] Un alojamiento con linda vista para sugerir (hoy Grand Sunset y Villa Batu Kalyana, investigados, sin haber visto las vistas).
+- [ ] Links de Booking y precios de las opciones más lindas (Omah Gili Hotel, Grand Sunset Gili Air, Pachamama): hoy son `#`; elegir cuáles recomendamos.
+- [ ] Sin foto de portada: falta `main_image` (si no, el sitio usa una foto genérica).
+- [ ] Marea en Turtle Point: no quedó claro qué pasa cuando las playas "bajan".
+- [ ] Equipo de snorkel: 25.000 IDR cada uno y 50.000 con patas de rana, confirmar.
+- [ ] Cómo llegamos desde Lombok y cómo nos fuimos a Bali (puerto, duración, precio).
+- [ ] Link al artículo de snorkel en Lombok cuando se publique.
+
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
 1. **Voseo con tilde.** "Podés", "tenés", "te quedás", "llegás". "Podes" sin tilde y "te quedas" son errores. El subjuntivo con forma de tú ("acuerdes", "debas") está bien y no se corrige.
