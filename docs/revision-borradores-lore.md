@@ -142,7 +142,7 @@ Completado por Lore el 10/12 en el doc de Drive y pasado al archivo.
 - [x] Precio: Lore pidió no poner nada, porque hoy figura USD 37 y ella recuerda haber pagado USD 25. Resuelto el 10/12: el artículo no menciona el precio. La guía de Ubud sigue diciendo USD 35: revisar si se actualiza.
 - [x] Qué no gustó: nada, se sacó. Recomendada también para familias con niños.
 - [x] Fotos: elegidas y procesadas el 11/12 (8 de las 34 que había en Drive, `fotos/Clase de cocina en Bali`). Ya están en `public/img/diario/`. El resto son repetidas o no suman.
-- [ ] Fotos: insertarlas (con el OK de Lore a epígrafes y ubicación). Todas son verticales, 1440x1920, y van en pares. Propuesta:
+- [x] Fotos: insertadas el 11/12 (portada, dos pares y la mesa servida; Lore confirmó, según Santi). Falta mirar la portada en celular y compu en la deploy preview. Propuesta aplicada: Todas son verticales, 1440x1920, y van en pares. Propuesta:
   - **Portada:** `main_image: /img/diario/clase-cocina-ubud-huerta-palmeras.webp` (la huerta con palmeras, sin gente). Reemplaza el collage de hoy. Revisarla en celular y compu.
   - **Después de "Después nos mostró la huerta orgánica…":** cosecha y árbol de canela (en el cartel se lee el nombre de la granja, Taman Dukuh).
 

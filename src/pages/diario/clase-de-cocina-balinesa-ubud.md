@@ -6,7 +6,7 @@ date: 2026-12-10T22:00:00.000+08:00
 tag: guia de viaje
 pais: Indonesia
 description: "Hicimos una clase de cocina balinesa vegetariana en una granja ecológica a las afueras de Ubud: qué cocinamos, cómo es el día y cómo reservarla."
-main_image: /img/diario/clase-de-cocina-balinesa-en-granja-orgánica.webp
+main_image: /img/diario/clase-cocina-ubud-huerta-palmeras.webp
 ---
 **¿Vale la pena hacer una clase de cocina en Ubud?** Para nosotros fue una de las mejores experiencias y comidas locales de los días que pasamos ahí. Hicimos un taller de cocina balinesa vegetariano en una granja ecológica, en las afueras al norte de Ubud, y en este artículo te contamos cómo fue el día, qué cocinamos y cómo reservarlo.
 
@@ -18,7 +18,17 @@ Nos fueron a buscar a un punto del centro de Ubud y nos llevaron en auto hacia l
 
 Nos recibieron con té y fruta de serpiente (salak), una fruta local bastante particular. Después nos mostró la huerta orgánica, nos sacó fotos hermosas y nos contó qué plantas crecían ahí y cuáles plantaban y usaban para cocinar. También recolectamos algunos verdes para cocinar después. El espacio donde se cocina era grande y al aire libre, con vistas a la granja, y todo estaba muy cuidado. Fuimos en el horario de la tarde y, aunque estábamos en junio, no había nadie más en nuestro horario, así que fue como tener una clase privada.
 
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-cosecha-huerta.webp" alt="Recolectando verdes en la huerta de la granja, en las afueras de Ubud" width="1440" height="1920" loading="lazy"><span class="img-caption">Recolectando verdes en la huerta de la granja, en las afueras de Ubud</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-arbol-canela.webp" alt="El árbol de canela (kayu manis) de la granja, cerca de Ubud" width="1440" height="1920" loading="lazy"><span class="img-caption">El árbol de canela (kayu manis) de la granja, cerca de Ubud</span></div>
+</div>
+
 Nos preguntaron qué menú queríamos y elegimos el vegetariano. También hay una versión con pollo, pero **hay que elegir el mismo menú para las dos personas**.
+
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-mortero-bumbu-bali.webp" alt="Moliendo la pasta de especias en un mortero gigante, en la clase de cocina de Ubud" width="1440" height="1920" loading="lazy"><span class="img-caption">Moliendo la pasta de especias en un mortero gigante, en la clase de cocina de Ubud</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-cortando-verduras.webp" alt="Cortando y moliendo ingredientes en la clase de cocina balinesa" width="1440" height="1920" loading="lazy"><span class="img-caption">Cortando y moliendo ingredientes en la clase de cocina balinesa</span></div>
+</div>
 
 Cocinamos con las verduras que recogimos de la huerta, mientras ella nos explicaba los procesos y nos sacaba fotos. Hicimos casi todo nosotros, aunque había una persona asistiendo desde otra cocina en las tareas que llevaban más tiempo. Estos fueron los platos del menú vegetariano:
 
@@ -30,13 +40,18 @@ Cocinamos con las verduras que recogimos de la huerta, mientras ella nos explica
 * **Tempeh y tofu** cocidos a fuego lento en leche de coco.
 * **Arroz negro balinés** (el postre dulce): no lo cocinamos porque lleva mucho tiempo, pero nos explicaron cómo se hace.
 
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-curry-tofu-tempeh.webp" alt="Tempeh y tofu a fuego lento en leche de coco" width="1440" height="1920" loading="lazy"><span class="img-caption">Tempeh y tofu a fuego lento en leche de coco</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-tempeh-friendose.webp" alt="Tempeh friéndose para el tempeh asam manis" width="1440" height="1920" loading="lazy"><span class="img-caption">Tempeh friéndose para el tempeh asam manis</span></div>
+</div>
+
 Cuando estábamos terminando de cocinar se largó a llover y, desde la mesa, se veía la granja y la selva a lo lejos: fue una experiencia hermosa y relajante.
 
 Cuando llegó el momento de comer lo que preparamos, fue increíble: absolutamente delicioso y muy abundante, no pudimos terminarlo. Nos dieron además las recetas para repetirlas en casa. Fue una de nuestras mejores comidas en Ubud.
 
-Definitivamente es una experiencia que recomendamos. No solo aprendimos las recetas, sino también sobre las plantas, y conversamos acerca de la cultura y las prácticas de Bali: la chica que nos acompañó fue muy amable y abierta para contarnos detalles de la cultura balinesa. Todo el equipo fue maravilloso con nosotros y nos enviaron las fotos ese mismo día.
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-mesa-platos.webp" alt="La mesa con los platos que cocinamos en la granja, en Ubud" width="1440" height="1920" loading="lazy"><span class="img-caption">La mesa con los platos que cocinamos en la granja, en Ubud</span></div>
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-de-cocina-balinesa-en-granja-orgánica.webp" alt="Taller de cocina vegetariana en granja ecológica" width="1152" height="2048" loading="lazy"><span class="img-caption">Taller de cocina vegetariana en granja ecológica</span></div>
+Definitivamente es una experiencia que recomendamos. No solo aprendimos las recetas, sino también sobre las plantas, y conversamos acerca de la cultura y las prácticas de Bali: la chica que nos acompañó fue muy amable y abierta para contarnos detalles de la cultura balinesa. Todo el equipo fue maravilloso con nosotros y nos enviaron las fotos ese mismo día.
 
 ## Datos de la clase
 
