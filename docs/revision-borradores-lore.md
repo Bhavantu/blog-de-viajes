@@ -136,12 +136,14 @@ Satélite de la guía de Ubud, armado con lo que ya estaba en la guía. Lo marca
 
 ### Clase de cocina balinesa en Ubud (`src/pages/diario/clase-de-cocina-balinesa-ubud.md`, borrador del 10/12/2026)
 
-Es el artículo con menos material propio de los tres satélites de Ubud: si Lore no suma detalles (platos, duración, qué no gustó), conviene dejarlo como sección de la guía y no publicarlo.
+Lore decidió el 10/12 que va como artículo aparte (venta directa). Reescrito con lo que contó ella: traslado, huerta, té y frutas, menú, platos.
 
-- [ ] Qué platos cocinamos, cuál fue el favorito, cuánto duró y qué nos quedó.
-- [ ] Mes y precio que pagamos (el de la guía es 628.000 IDR).
-- [ ] Qué turno recomendamos, si sirve para chicos y qué no nos gustó.
-- [ ] Respuesta a "¿Hace falta saber cocinar?".
+- [ ] Duración de la clase.
+- [ ] Precio actual y mes (el de la guía de Ubud es 628.000 IDR).
+- [ ] Cómo se reserva (hoy solo está el link del tour).
+- [ ] Cuántas personas, quién nos acompañó y algún momento para recordar.
+- [ ] Si la recomendamos para chicos, qué no nos gustó y si se puede pedir otro punto de encuentro.
+- [ ] Fotos: Lore pasó fotos de la guía impresa por el chat, pero no se pudieron usar; el artículo lleva la foto de la guía de Ubud. Si hay fotos propias de la clase, se suman con `/fotos`.
 
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 

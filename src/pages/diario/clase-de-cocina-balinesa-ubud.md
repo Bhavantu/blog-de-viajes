@@ -5,47 +5,47 @@ slug_url: clase-de-cocina-balinesa-ubud
 date: 2026-12-10T22:00:00.000+08:00
 tag: guia de viaje
 pais: Indonesia
-description: "Hicimos una clase de cocina balinesa en una granja ecológica cerca de Ubud: qué cocinamos, cuánto cuesta (35 USD) y si conviene el turno de mañana o tarde."
+description: "Hicimos una clase de cocina balinesa vegetariana en una granja ecológica a las afueras de Ubud: qué cocinamos, cómo es el día y cómo reservarla."
 main_image: /img/diario/clase-de-cocina-balinesa-en-granja-orgánica.webp
 ---
-**¿Vale la pena hacer una clase de cocina en Ubud?** Fue nuestra experiencia estrella de los 10 días que pasamos ahí. Hicimos un taller de cocina balinesa vegetariana en una granja ecológica en las montañas del norte y te contamos cómo fue, cuánto cuesta y cómo elegir el turno. (a completar por Lore: qué es lo que más te quedó de la clase, en tus palabras)
+**¿Vale la pena hacer una clase de cocina en Ubud?** Para nosotros fue una de las mejores comidas de los 10 días que pasamos ahí. Hicimos un taller de cocina balinesa vegetariana en una granja ecológica, en las afueras al norte de Ubud, y te contamos cómo fue el día, qué cocinamos y cómo reservarlo.
 
 > 🎒 Si estás armando tu viaje, mirá nuestra [guía completa de qué hacer en Ubud](/diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/).
 
-## Nuestra experiencia
+## Cómo fue nuestra clase de cocina
 
-Nos recogieron en el centro de Ubud y nos llevaron hacia las montañas del norte. Al llegar, entre la vegetación, el equipo nos recibió con un *"Welcome to the jungle"*. Una chica local nos acompañó durante toda la clase.
+Nos fueron a buscar a un punto del centro de Ubud y nos llevaron en auto hacia las afueras, al norte. Al llegar nos dieron la bienvenida a la jungla (*"Welcome to the jungle"*, nos dijeron, y nos reímos). Primero nos mostraron la huerta y el espacio donde se cocina, y nos sirvieron té y frutas. Ahí probamos la fruta de serpiente (salak), antes de empezar.
 
-Elegimos el turno de la tarde y fuimos los únicos del grupo, así que la clase terminó siendo una cena privada para dos dentro de una construcción tradicional balinesa. Cosechamos verduras de la huerta, aprendimos a preparar 6 platos vegetarianos de la gastronomía balinesa y los comimos. (a completar por Lore: qué platos cocinamos, cuál fue el favorito, cuánto duró)
+Después nos preguntaron qué menú queríamos y elegimos el vegetariano. Hay una versión con carne, pero **hay que elegir el mismo menú para las dos personas**, así que si viajás en pareja, pónganse de acuerdo antes de reservar.
+
+Cocinamos y después comimos lo que preparamos. Entre los platos hicimos un curry, corn fritters (buñuelos de choclo), satay de tofu y de tempeh (en la versión con carne hay satay de carne), una salsa de maní y un postre dulce de arroz negro glutinoso. Nos dieron además una guía impresa con las recetas para repetirlas en casa. Fue una de nuestras mejores comidas en Ubud. (a completar por Lore: cuántas personas había en la clase, quién nos acompañó y algún momento que recuerdes)
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-de-cocina-balinesa-en-granja-orgánica.webp" alt="Taller de cocina vegetariana en granja ecológica" width="1152" height="2048" loading="lazy"><span class="img-caption">Taller de cocina vegetariana en granja ecológica</span></div>
 
 ## Datos de la clase
 
-* **Precio:** unos 628.000 IDR (USD 35, EUR 30,60) por persona. Es lo que figuraba al armar la guía de Ubud (a completar por Lore: mes y lo que pagamos nosotros).
-* **Qué incluye:** traslado desde el centro de Ubud, cosecha en la huerta y 6 platos. Los platos pueden ser vegetarianos o con carne.
-* **Turnos:** mañana o tarde. El de la mañana suma una visita al mercado local. Nosotros hicimos el de la tarde.
-* **Reserva:** [clase de cocina balinesa en una granja ecológica](https://www.getyourguide.com/es-es/bali-l347/clase-de-cocina-balinesa-en-una-granja-ecologica-t101019/).
+* **Dónde:** en una granja ecológica en las afueras al norte de Ubud. Te buscan en el centro.
+* **Traslado:** incluido, en auto, desde un punto del centro de Ubud.
+* **Menú:** vegetariano o con carne, el mismo para los dos.
+* **Duración:** (a completar por Lore)
+* **Precio:** en nuestra guía de Ubud figuraba en unos 628.000 IDR (USD 35, EUR 30,60) por persona. (a completar por Lore: precio actual y mes)
+* **Cómo reservar:** (a completar por Lore) La clase se reserva online: [clase de cocina balinesa en una granja ecológica](https://www.getyourguide.com/es-es/bali-l347/clase-de-cocina-balinesa-en-una-granja-ecologica-t101019/).
 
 > 🧡 *Es un enlace de afiliados: si reservás por ahí recibimos una pequeña comisión, sin costo extra para vos.*
 
-## ¿Mañana o tarde?
-
-El turno de la mañana tiene la visita al mercado. El de la tarde termina en una cena. Si tu prioridad es ver el mercado local, elegí la mañana. (a completar por Lore: cuál recomendamos y por qué)
-
 ## ¿Para quién es?
 
-Para quien quiere una actividad auténtica y fuera de las rutas masivas de Ubud, y para parejas o grupos chicos. (a completar por Lore: si es buena para chicos, si hay opciones sin gluten o veganas, qué no nos gustó)
+Para quien quiere una actividad fuera de las rutas más masivas de Ubud y le gusta comer lo que cocina. (a completar por Lore: si la recomendamos para chicos y qué no nos gustó)
 
 ## Preguntas frecuentes
 
-### ¿Hace falta saber cocinar?
+### ¿La clase es vegetariana?
 
-(a completar por Lore)
+Nosotros hicimos la versión vegetariana. También hay con carne, pero los dos tienen que elegir el mismo menú.
 
-### ¿Es una clase vegetariana?
+### ¿Te buscan del hotel?
 
-Hicimos la versión vegetariana, con 6 platos. También se puede hacer con carne.
+Nos buscaron en un punto del centro de Ubud y nos llevaron en auto a la granja. (a completar por Lore: si se puede pedir otro punto de encuentro)
 
 ## Más guías de Bali
 
