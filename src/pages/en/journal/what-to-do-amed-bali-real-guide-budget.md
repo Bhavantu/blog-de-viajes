@@ -300,5 +300,6 @@ Yes, with some caveats: the coarse sand and stones can feel like a massage or a 
 * [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
 * [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
 * [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)
+* [Surfing in Bali and Lombok for Beginners and Intermediates: Dreamland, Padang Padang and Gerupuk](/en/journal/surf-bali-lombok-beginners/)
 
 Have you been to Amed or are you planning your trip? [Write to us](/en/contact/) and tell us which bay was your favorite for snorkeling.

@@ -116,3 +116,4 @@ If you like the idea of snorkeling at quiet beaches, we also recommend reading [
 * [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
 * [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
 * [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)
+* [Surfing in Bali and Lombok for Beginners and Intermediates: Dreamland, Padang Padang and Gerupuk](/en/journal/surf-bali-lombok-beginners/)
