@@ -126,6 +126,23 @@ Satélite de la guía de Ubud, armado con lo que ya estaba en la guía. Lo marca
 - [ ] Seguro de viaje: link cuando haya programa ([LINK FALTANTE]).
 - [ ] Al publicar: sumar este artículo a "Más guías de Bali" de los otros posts de Indonesia y un link desde la guía de Ubud.
 
+### Dónde quedarse en Ubud (`src/pages/diario/donde-quedarse-ubud.md`, borrador del 10/12/2026)
+
+- [ ] Noches en cada zona y qué fue lo que más y lo que menos nos gustó de Anugrah Twin y de D'tepi.
+- [ ] Precio por noche de Anugrah Twin (en la tarjeta y en la lista) y lo que pagamos en D'tepi.
+- [ ] Cuántas noches recomendamos en Ubud (pregunta frecuente).
+- [ ] Los precios de los demás alojamientos son del 11/10/2026 (fecha de la búsqueda en la guía de Ubud): confirmar si se dejan así.
+- [ ] Al publicar: link desde la guía de Ubud y desde "Más guías de Bali" de los otros posts.
+
+### Clase de cocina balinesa en Ubud (`src/pages/diario/clase-de-cocina-balinesa-ubud.md`, borrador del 10/12/2026)
+
+Es el artículo con menos material propio de los tres satélites de Ubud: si Lore no suma detalles (platos, duración, qué no gustó), conviene dejarlo como sección de la guía y no publicarlo.
+
+- [ ] Qué platos cocinamos, cuál fue el favorito, cuánto duró y qué nos quedó.
+- [ ] Mes y precio que pagamos (el de la guía es 628.000 IDR).
+- [ ] Qué turno recomendamos, si sirve para chicos y qué no nos gustó.
+- [ ] Respuesta a "¿Hace falta saber cocinar?".
+
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
 1. **Voseo con tilde.** "Podés", "tenés", "te quedás", "llegás". "Podes" sin tilde y "te quedas" son errores. El subjuntivo con forma de tú ("acuerdes", "debas") está bien y no se corrige.
