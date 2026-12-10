@@ -186,7 +186,7 @@ This sanctuary is governed by the concept of *Tri Hita Karana* (harmony between 
 
 **Entrance costs:** The ticket costs **130,000 IDR** for international adults and **100,000 IDR** for children (approximately 7.24 USD or 6.33 Euros for adults and 5.57 USD or 4.87 Euros for children). The park is open every day from 9:00 AM to 6:00 PM and has self-service kiosks that accept cards, or tickets can be bought online. There are also guides who can accompany you and explain the route of this or other points of interest.
 
-[To buy advance tickets for the Monkey Forest, click here](https://es.trip.com/travel-guide/attraction/bali/sacred-monkey-forest-sanctuary-80319?poitype=3&locale=es-es&curr=eur&allianceid=14893&sid=316394044&ppcid=ckid-41811202359_adid-811497939240_akid-kwd-303843193134_adgid-200668903081&utm_source=google&utm_medium=cpc&utm_campaign=23898460452&gad_source=1&gad_campaignid=23898460452&gbraid=0AAAAABn2eFKZGIMLbyMqRtxKU-Qcd5P40&gclid=CjwKCAjwu53SBhAhEiwAJzSLNoEMl1qpxXr8hj3ODpiHlh_Cd9QkI_o_dZzeHB_hXC6O4zXlF488_RoCyhMQAvD_BwE)
+[To buy advance tickets for the Monkey Forest, click here](https://www.trip.com/t/EVpX4GwoVX2)
 
 **Strict safety rules:** Although long-tailed macaques are very sweet, they are still wild animals. For your safety and theirs, the sanctuary recommends:
 
@@ -308,8 +308,8 @@ Blog note: Prices in IDR are the official ticket-office rates for 2026 if you de
 | [Ritual + Jatiluwih excursion](https://www.getyourguide.com/es-es/jatiluwih-l88105/bali-tour-por-las-terrazas-arroceras-de-jatiluwih-y-purificacion-del-agua-t1327978/) | 1,418,000 | 79.00 | 69.08 | All inclusive. |
 | [Legong Dance show](https://www.getyourguide.com/es-es/ubud-l32246/bali-ubud-palace-legong-dance-show-ticket-de-entrada-t440675/) | 100,000 | 5.57 | 4.87 | Evening performance. |
 | [Kecak Dance show](https://www.getyourguide.com/ubud-l32246/bali-entradas-para-el-espectaculo-de-danzas-kecak-y-del-fuego-de-ubud-t761650/) | 100,000 | 5.57 | 4.87 | 70+ actors. |
-| [Monkey Forest entrance (Adults)](https://es.trip.com/travel-guide/attraction/bali/sacred-monkey-forest-sanctuary-80319?poitype=3&locale=es-es&curr=eur&allianceid=14893&sid=316394044&ppcid=ckid-41811202359_adid-811497939240_akid-kwd-303843193134_adgid-200668903081&utm_source=google&utm_medium=cpc&utm_campaign=23898460452&gad_source=1&gad_campaignid=23898460452&gbraid=0AAAAABn2eFKZGIMLbyMqRtxKU-Qcd5P40&gclid=CjwKCAjwu53SBhAhEiwAJzSLNoEMl1qpxXr8hj3ODpiHlh_Cd9QkI_o_dZzeHB_hXC6O4zXlF488_RoCyhMQAvD_BwE) | 130,000 | 7.24 | 6.33 | Booking. |
-| [Monkey Forest entrance (Children)](https://es.trip.com/travel-guide/attraction/bali/sacred-monkey-forest-sanctuary-80319?poitype=3&locale=es-es&curr=eur&allianceid=14893&sid=316394044&ppcid=ckid-41811202359_adid-811497939240_akid-kwd-303843193134_adgid-200668903081&utm_source=google&utm_medium=cpc&utm_campaign=23898460452&gad_source=1&gad_campaignid=23898460452&gbraid=0AAAAABn2eFKZGIMLbyMqRtxKU-Qcd5P40&gclid=CjwKCAjwu53SBhAhEiwAJzSLNoEMl1qpxXr8hj3ODpiHlh_Cd9QkI_o_dZzeHB_hXC6O4zXlF488_RoCyhMQAvD_BwE) | 100,000 | 5.57 | 4.87 | Children's rate. |
+| [Monkey Forest entrance (Adults)](https://www.trip.com/t/EVpX4GwoVX2) | 130,000 | 7.24 | 6.33 | Booking. |
+| [Monkey Forest entrance (Children)](https://www.trip.com/t/EVpX4GwoVX2) | 100,000 | 5.57 | 4.87 | Children's rate. |
 | [Full-day guided tour of Ubud](https://www.getyourguide.com/es-es/ubud-l32246/tour-por-ubud-con-guia-opcional-en-ingles-espanol-e-italiano-t895337) | 1,562,000 | 87.00 | 76.08 | Includes transfers. |
 | Ubud Palace entrance | Free | 0.00 | 0.00 | Free access during the day. |
 
