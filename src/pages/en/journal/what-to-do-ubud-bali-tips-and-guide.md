@@ -15,6 +15,8 @@ Ubud combines authentic Balinese tradition with an endless range of tourist offe
 
 Ever since we arrived in Ubud, every part of its aura began to delight us: from its incredible buildings that look like temples everywhere, to its *penjors*, bamboo crafts that hang outside the houses at this time of year to celebrate Kuningan Day, a local ritual of the Balinese Hindu tradition. The kind, attentive people smiled in the streets and, in the small alleys, children rode their bikes back and forth amid laughter and shouts.
 
+<div class="post-img-box img-mediano img-centro"><img src="/img/diario/pedang-ubud.webp" alt="Decorated bamboo penjor on a street in Ubud" width="1536" height="2048" loading="lazy"><span class="img-caption">Decorated bamboo penjor on a street in Ubud</span></div>
+
 From the start it seemed to us that there was a different aura here: yes, it's touristy, but also calmer. There are lots of genuinely local, friendly people who look you in the eye and stop in the street to ask you: *how are you?* That's how Ubud taught us about Balinese culture and became our base for 10 days. 
 
 If you want to dig deeper into the culture, you can read [the soul of Bali, its rituals and Balinese culture](/en/journal/bali-culture-traditions-and-secrets/)
@@ -30,7 +32,9 @@ If you want to dig deeper into the culture, you can read [the soul of Bali, its 
 
 Ubud, which sits among Bali's central mountains, is an area that blends the touristy and the local perfectly. The center is full of restaurants and experiences geared toward tourism, but you'll also find lots of *warungs* (small family-run businesses) and *guest houses* (homes with rooms run by the local population, always ready to share their practices and culture).
 
-Activities in Ubud are almost endless, and so are the drivers willing to show you a tour of the different spots. The truth is that [hiring a trusted driver and visiting several spots in one day with a local guide is a great option, especially if you have limited travel time.](https://www.booking.com/attractions/id/prlacetrgqo0-ubud-explorer-private-day-tour.es.html?source=searchresults-product-card&ufi=-2701757&date=2026-07-08&timeslot=ATS-PRlaCEtrgQo0-202607080700-nullnull&ticket_type=OF6FMaTt5Smw)
+Activities in Ubud are almost endless, and so are the drivers willing to show you a tour of the different spots. The truth is that [hiring a trusted driver and visiting several spots in one day with a local guide is a great option, especially if you have limited travel time.](https://www.booking.com/attractions/id/prlacetrgqo0-ubud-explorer-private-day-tour.es.html)
+
+> 🧡 *Some of the links in this guide are affiliate links: if you book through them we get a small commission, at no extra cost to you.*
 
 - - -
 
@@ -46,6 +50,8 @@ There are two large terraces, and one of them, Jatiluwih, is part of UNESCO heri
 
 **Real facts about the terraces and my personal reflection:** both terraces are open to tourism, but they remain working areas for local farmers; therefore, it is important to respect the paths and the workers. In fact, personally, it hit me quite hard to be walking and run into people working under the blazing sun, some of them quite elderly, asking for alms. The image was quite strong and left me with a thorn, inviting reflection on the different realities we inhabit and how important it is to feel grateful for this life experience. Some of them greeted kindly, others invited you to take photos in traditional dress in exchange for a contribution, and many also have small stalls where you can sit to enjoy the views and have a cold coconut.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/UBUD6.webp" alt="Farmers harvesting on a rice terrace near Ubud" width="1599" height="1066" loading="lazy"><span class="img-caption">Farmers harvesting on a rice terrace near Ubud</span></div>
+
 ### Tegalalang Rice Terrace (The famous one)
 
 It is the most popular and touristy. Its views are just as beautiful. It is about 15-20 minutes north of central Ubud.
@@ -55,7 +61,7 @@ It is the most popular and touristy. Its views are just as beautiful. It is abou
 * **Donations along the way:** At some points along the route there are local "donation stalls" (leaving about 10,000 IDR is usually suggested) to help maintain the bridges and paths that the farmers themselves manage and repair.
 * **When to go:** The views are spectacular and you can do the route all year round. There is a marked trail and different entrances. In addition, there are many tourist activities in this area, like the famous swings and hanging bikes, whose prices range between 150,000 and 350,000 IDR.
 
-[You can book your visit with a guide and photos in the rice fields here](https://www.getyourguide.com/es-es/bali-l347/ubud-entrada-a-la-terraza-de-arroz-y-columpio-de-tegallalang-con-guia-t456886/?ranking_uuid=7604d510-5b5f-40f0-9755-6444cd1b50c4)
+[You can book your visit with a guide and photos in the rice fields here](https://www.getyourguide.com/es-es/bali-l347/ubud-entrada-a-la-terraza-de-arroz-y-columpio-de-tegallalang-con-guia-t456886/)
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/UBUD10.webp" alt="Rice fields in Bali" width="1599" height="1066" loading="lazy"><span class="img-caption">Rice fields in Bali</span></div>
 
@@ -67,7 +73,7 @@ This is the one farthest north and it is far less touristy. It is, in fact, a Cu
 * **Costs:** Entrance is approximately **40,000 IDR** (used for the maintenance and preservation of this giant site).
 * **How to get there:** It's about 60-90 minutes from Ubud. The outbound trip is spectacular because it crosses very picturesque traditional villages. There are many day excursions that leave from central Ubud and include local guides with deep knowledge of the area.
 
-[Terraces tour + purification ritual and transfers](https://www.getyourguide.com/es-es/jatiluwih-l88105/bali-tour-por-las-terrazas-arroceras-de-jatiluwih-y-purificacion-del-agua-t1327978/?ranking_uuid=7a0f57c5-f655-4f07-ba90-7c8c509de41d&q=Terraza+de+arroz+de+Jatiluwih&date_from=2026-07-08&date_to=2026-07-08)
+[Terraces tour + purification ritual and transfers](https://www.getyourguide.com/es-es/jatiluwih-l88105/bali-tour-por-las-terrazas-arroceras-de-jatiluwih-y-purificacion-del-agua-t1327978/)
 
 - - -
 
@@ -79,9 +85,9 @@ There are plenty of waterfall options around Ubud and they're an excellent spot 
 
 Although there are dozens of options, here are the three that the locals we met along the way recommended to us most:
 
-1. **[Kanto Lampo:](https://www.getyourguide.com/es-es/ubud-l32246/ubud-cascadas-y-templo-con-terraza-de-arroz-en-tour-en-grupo-reducido-t484232/?ranking_uuid=13d6c0db-8eca-42aa-a5ca-99810cda8039&q=tibumana+waterfall&date_from=2026-07-08&date_to=2026-07-08)** About 30 minutes from Ubud. It's super scenic because the water falls over a wall of stepped rocks. The access has quite a few steps and it's usually crowded, but it's very beautiful. The entrance fee is 25,000 IDR approx 1.39 USD or 1.22 euros.  
-2. **[Tibumana waterfall](https://www.getyourguide.com/es-es/ubud-l32246/ubud-cascadas-y-templo-con-terraza-de-arroz-en-tour-en-grupo-reducido-t484232/?ranking_uuid=13d6c0db-8eca-42aa-a5ca-99810cda8039&q=tibumana+waterfall&date_from=2026-07-08&date_to=2026-07-08):** It's a small waterfall surrounded by dense jungle with a perfect, straight drop of water that forms a natural pool ideal for swimming and taking incredible photos. The entrance has steps and a small temple at the front. Although we didn't visit it, it was a waterfall that stayed on our list from the local recommendations. Tickets cost 15,000 IDR, which is approximately 0.84 USD or 0.74 euros.
-3. **[Ulu Petanu waterfall:](https://www.getyourguide.com/es-es/ubud-l32246/tour-por-ubud-con-guia-opcional-en-ingles-espanol-e-italiano-t895337/?ranking_uuid=22ec2f2f-5cf6-40d7-9f4d-6a2f07016c88&q=Cascada+Ulu+Petanu&date_from=2026-07-08&date_to=2026-07-08)** A hidden gem 40 minutes from central Ubud. It's a jungle area with pools used for religious ceremonies at the entrance; you have to go down 90 steps, but it's a fairly peaceful place with free parking. It has a main waterfall where you can bathe, another small and more secluded one where some locals go to do small daily cleansing ceremonies, and a historic cave called Tampaksiring of approximately 200 flat meters; the story goes that it was dug by hand as part of the rice-field irrigation system in ancient times. Entrance to this cave has a significant cost of 10,000 IDR, and entrance to the waterfall 30,000 IDR. The total cost of both tickets is around 2.23 USD or 1.95 euros. 
+1. **[Kanto Lampo:](https://www.getyourguide.com/es-es/ubud-l32246/ubud-cascadas-y-templo-con-terraza-de-arroz-en-tour-en-grupo-reducido-t484232/)** About 30 minutes from Ubud. It's super scenic because the water falls over a wall of stepped rocks. The access has quite a few steps and it's usually crowded, but it's very beautiful. The entrance fee is 25,000 IDR approx 1.39 USD or 1.22 euros.  
+2. **[Tibumana waterfall](https://www.getyourguide.com/es-es/ubud-l32246/ubud-cascadas-y-templo-con-terraza-de-arroz-en-tour-en-grupo-reducido-t484232/):** It's a small waterfall surrounded by dense jungle with a perfect, straight drop of water that forms a natural pool ideal for swimming and taking incredible photos. The entrance has steps and a small temple at the front. Although we didn't visit it, it was a waterfall that stayed on our list from the local recommendations. Tickets cost 15,000 IDR, which is approximately 0.84 USD or 0.74 euros.
+3. **[Ulu Petanu waterfall:](https://www.getyourguide.com/es-es/ubud-l32246/tour-por-ubud-con-guia-opcional-en-ingles-espanol-e-italiano-t895337/)** A hidden gem 40 minutes from central Ubud. It's a jungle area with pools used for religious ceremonies at the entrance; you have to go down 90 steps, but it's a fairly peaceful place with free parking. It has a main waterfall where you can bathe, another small and more secluded one where some locals go to do small daily cleansing ceremonies, and a historic cave called Tampaksiring of approximately 200 flat meters; the story goes that it was dug by hand as part of the rice-field irrigation system in ancient times. Entrance to this cave has a significant cost of 10,000 IDR, and entrance to the waterfall 30,000 IDR. The total cost of both tickets is around 2.23 USD or 1.95 euros. 
 
 - - -
 
@@ -105,7 +111,7 @@ Many of these plantations offer the famous "world's most expensive" coffee exper
 
 **The ethical dilemma of the luwaks:** The question of the care and living conditions of these animals remains a big mystery to me. Although they say the beans are of wild origin, high tourist demand has led many plantations to keep luwaks in very cramped cages to force them to eat only coffee. I think a possible ethical path, if you decide to try it, is to research the place well and avoid supporting sites where you see animals in captivity for display purposes.
 
-Even so, there are places like "Lokasari Agrowisata" that offer an interesting [cultural, artisanal and ethical experience in their coffee plantation fields, with organic herbal tea and honey production.](https://www.getyourguide.com/sidemen-village-l92066/lokasari-tour-por-una-plantacion-de-cafe-te-de-hierbas-y-miel-pura-t1040405?ranking_uuid=36029e36-77dd-4afa-b226-b241f7e7449b&q=Tours+sobre+caf%C3%A9,+Bali&date_from=2026-07-10) *([This tour does not include transfers](https://www.getyourguide.com/sidemen-village-l92066/lokasari-tour-por-una-plantacion-de-cafe-te-de-hierbas-y-miel-pura-t1040405?ranking_uuid=36029e36-77dd-4afa-b226-b241f7e7449b&q=Tours+sobre+caf%C3%A9,+Bali&date_from=2026-07-10))*
+Even so, there are places like "Lokasari Agrowisata" that offer an interesting [cultural, artisanal and ethical experience in their coffee plantation fields, with organic herbal tea and honey production.](https://www.getyourguide.com/sidemen-village-l92066/lokasari-tour-por-una-plantacion-de-cafe-te-de-hierbas-y-miel-pura-t1040405) *([This tour does not include transfers](https://www.getyourguide.com/sidemen-village-l92066/lokasari-tour-por-una-plantacion-de-cafe-te-de-hierbas-y-miel-pura-t1040405))*
 
 - - -
 
@@ -133,7 +139,7 @@ To do this ritual respectfully and correctly, you need a local guide who accompa
 
 * **General temple entrance:** The general entrance fee (for example, at the famous *Tirta Empul* temple) is around **75,000 IDR** per adult. It is paid at the official ticket window at the entrance. With your ticket they will lend you a basic sarong to walk around the complex, but remembering to keep your shoulders covered is your responsibility. **You do NOT need to buy a sarong at the stalls at the entrance.** If the vendors insist and you don't want to buy, simply thank them with a smile and keep walking toward the official ticket office.
 
-* **The local guide:** A guide who explains the history and mystique of the place and accompanies you step by step in the pool is necessary to avoid disrespectful mistakes (also, we're not sure whether the ritual can be done without a guide). [You can contact certified guides in advance online](https://www.getyourguide.com/es-es/bali-l347/bali-visita-al-templo-gunung-kawi-con-ritual-de-purificacion-t1141894/?ranking_uuid=12e8c29b-2205-4eb2-ad7e-128b215afda8&q=ritual+de+purificacion&date_from=2026-07-08&date_to=2026-07-08) or hire one at the temple entrance. Our advice for this second option is that you agree on their fee clearly before starting (we say this from experience). The price for their guide service is usually around **150,000 IDR** per person.
+* **The local guide:** A guide who explains the history and mystique of the place and accompanies you step by step in the pool is necessary to avoid disrespectful mistakes (also, we're not sure whether the ritual can be done without a guide). [You can contact certified guides in advance online](https://www.getyourguide.com/es-es/bali-l347/bali-visita-al-templo-gunung-kawi-con-ritual-de-purificacion-t1141894/) or hire one at the temple entrance. Our advice for this second option is that you agree on their fee clearly before starting (we say this from experience). The price for their guide service is usually around **150,000 IDR** per person.
 * **The Purification Ritual (extra costs):** Taking part in the sacred pools has additional requirements and costs that the general entrance does not cover:
 
   * **Ritual clothing:** It is mandatory to enter the water with a special purification sarong (you can't use the same dry sarong you walk around the temple in). Rental costs about **15,000 IDR**.
@@ -144,7 +150,7 @@ To do this ritual respectfully and correctly, you need a local guide who accompa
 
 * **Estimated total of the experience:** approximately **260,000 to 275,000 IDR** (about 14.5-15.3 USD) to do the whole guided, respectful and complete purification ceremony, including the entrance fee, guide, rentals and offerings.
 
-One option that seems reasonable to us after our experience, to avoid breaking the mystique of the moment, is to book in advance [a tour that has everything included.](https://www.getyourguide.com/es-es/bali-l347/bali-visita-al-templo-gunung-kawi-con-ritual-de-purificacion-t1141894/?ranking_uuid=12e8c29b-2205-4eb2-ad7e-128b215afda8&q=ritual+de+purificacion&date_from=2026-07-08&date_to=2026-07-08) We find [this tour interesting, which includes the ritual, the entrance fees, the added costs and also lets you see the Jatiluwih terraces (the less touristy ones).](https://www.getyourguide.com/es-es/jatiluwih-l88105/bali-tour-por-las-terrazas-arroceras-de-jatiluwih-y-purificacion-del-agua-t1327978/?ranking_uuid=7a0f57c5-f655-4f07-ba90-7c8c509de41d&q=Terraza+de+arroz+de+Jatiluwih&date_from=2026-07-08&date_to=2026-07-08)
+One option that seems reasonable to us after our experience, to avoid breaking the mystique of the moment, is to book in advance [a tour that has everything included.](https://www.getyourguide.com/es-es/bali-l347/bali-visita-al-templo-gunung-kawi-con-ritual-de-purificacion-t1141894/) We find [this tour interesting, which includes the ritual, the entrance fees, the added costs and also lets you see the Jatiluwih terraces (the less touristy ones).](https://www.getyourguide.com/es-es/jatiluwih-l88105/bali-tour-por-las-terrazas-arroceras-de-jatiluwih-y-purificacion-del-agua-t1327978/)
 
 - - -
 
@@ -152,19 +158,21 @@ One option that seems reasonable to us after our experience, to avoid breaking t
 
 The "Fire Dance" (*Kecak*) is striking for its frenzied rhythm, but the women's dances (*Legong*) have an elegance and a control of body movements. Originally, these dances were performed at royal courts in front of the nobility to tell founding myths. 
 
-Both are performed at sacred temples: the [women's dance *Legong*](https://www.getyourguide.com/es-es/ubud-l32246/bali-ubud-palace-legong-dance-show-ticket-de-entrada-t440675/?ranking_uuid=1fc82157-37ce-418d-8f38-86f786139f4c&q=legong&date_from=2026-07-08&date_to=2026-07-08) is performed daily at the palace and the Fire Dance *Kecak* changes depending on the day, but everything is in the surroundings of central Ubud. Both shows start at 7:30 pm, but it is recommended to arrive 30 minutes earlier to get a spot. Tickets can be bought online, at the entrance or from authorized street vendors who hand you the brochure and kindly answer all your questions. The ticket costs 100,000 IDR approx. 5.57 USD or 4.87 Euros and refreshments are sold at the entrance.
+Both are performed at sacred temples: the [women's dance *Legong*](https://www.getyourguide.com/es-es/ubud-l32246/bali-ubud-palace-legong-dance-show-ticket-de-entrada-t440675/) is performed daily at the palace and the Fire Dance *Kecak* changes depending on the day, but everything is in the surroundings of central Ubud. Both shows start at 7:30 pm, but it is recommended to arrive 30 minutes earlier to get a spot. Tickets can be bought online, at the entrance or from authorized street vendors who hand you the brochure and kindly answer all your questions. The ticket costs 100,000 IDR approx. 5.57 USD or 4.87 Euros and refreshments are sold at the entrance.
 
-This time, [we chose the famous **Kecak Dance**](https://www.getyourguide.com/ubud-l32246/bali-entradas-para-el-espectaculo-de-danzas-kecak-y-del-fuego-de-ubud-t761650/?ranking_uuid=a25889a5-e5aa-4cf1-bb86-4ca8e92b23a2&q=ubud+Danza+Kecak%3A+la+danza+del+fuego&adults=1), an impressive cultural show with **more than 70 actors on stage**.
+This time, [we chose the famous **Kecak Dance**](https://www.getyourguide.com/ubud-l32246/bali-entradas-para-el-espectaculo-de-danzas-kecak-y-del-fuego-de-ubud-t761650/), an impressive cultural show with **more than 70 actors on stage**.
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/UBUD2.webp" alt="Kecak dance: the fire dance night show at a temple in Ubud" width="1599" height="1066" loading="lazy"><span class="img-caption">Kecak dance: the fire dance night show at a temple in Ubud</span></div>
 
-## [Kecak Dance: the fire dance](https://www.getyourguide.com/ubud-l32246/bali-entradas-para-el-espectaculo-de-danzas-kecak-y-del-fuego-de-ubud-t761650/?ranking_uuid=a25889a5-e5aa-4cf1-bb86-4ca8e92b23a2&q=ubud+Danza+Kecak%3A+la+danza+del+fuego&adults=1)
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/UBUD1.webp" alt="Balinese dancer at the evening dance show in Ubud" width="1599" height="1066" loading="lazy"><span class="img-caption">Balinese dancer at the evening dance show in Ubud</span></div>
+
+## [Kecak Dance: the fire dance](https://www.getyourguide.com/ubud-l32246/bali-entradas-para-el-espectaculo-de-danzas-kecak-y-del-fuego-de-ubud-t761650/)
 
 The curious thing about this piece is that it uses no musical instrument in the background. The sound, atmosphere and rhythm are created exclusively by a chorus of more than 70 men seated in concentric circles, who modulate their voices imitating different sounds and enter a kind of sonic trance throughout the piece (this is a personal reflection, because the way they expel air from the throat is very particular) and the constant rhythm sustains the show.
 
 At the beginning, the dance narrates a fragment of the Hindu epic the *Ramayana*: the love story of Prince Rama and Princess Sita, her abduction at the hands of the evil multi-headed demon Ravana, and the subsequent mystical battle in which the brave army of monkeys led by the monkey god Hanuman intervenes. At the end (during the last 10 or 15 minutes of the show), the fire dance takes place, in which a dancer in a full state of mystical trance steps on and scatters burning coconut embers with his own bare feet.
 
-[Tickets for the Fire Dance show](https://www.getyourguide.com/ubud-l32246/bali-entradas-para-el-espectaculo-de-danzas-kecak-y-del-fuego-de-ubud-t761650/?ranking_uuid=52efd32b-3783-48d5-a45f-37353c5a7dcf&q=volcan+bali&date_from=2026-07-08&date_to=2026-07-08)
+[Tickets for the Fire Dance show](https://www.getyourguide.com/ubud-l32246/bali-entradas-para-el-espectaculo-de-danzas-kecak-y-del-fuego-de-ubud-t761650/)
 
 - - -
 
@@ -178,7 +186,7 @@ This sanctuary is governed by the concept of *Tri Hita Karana* (harmony between 
 
 **Entrance costs:** The ticket costs **130,000 IDR** for international adults and **100,000 IDR** for children (approximately 7.24 USD or 6.33 Euros for adults and 5.57 USD or 4.87 Euros for children). The park is open every day from 9:00 AM to 6:00 PM and has self-service kiosks that accept cards, or tickets can be bought online. There are also guides who can accompany you and explain the route of this or other points of interest.
 
-[To buy advance tickets for the Monkey Forest, click here](https://es.trip.com/travel-guide/attraction/bali/sacred-monkey-forest-sanctuary-80319?poitype=3&locale=es-es&curr=eur&allianceid=14893&sid=316394044&ppcid=ckid-41811202359_adid-811497939240_akid-kwd-303843193134_adgid-200668903081&utm_source=google&utm_medium=cpc&utm_campaign=23898460452&gad_source=1&gad_campaignid=23898460452&gbraid=0AAAAABn2eFKZGIMLbyMqRtxKU-Qcd5P40&gclid=CjwKCAjwu53SBhAhEiwAJzSLNoEMl1qpxXr8hj3ODpiHlh_Cd9QkI_o_dZzeHB_hXC6O4zXlF488_RoCyhMQAvD_BwE)
+[To buy advance tickets for the Monkey Forest, click here](https://www.trip.com/t/EVpX4GwoVX2)
 
 **Strict safety rules:** Although long-tailed macaques are very sweet, they are still wild animals. For your safety and theirs, the sanctuary recommends:
 
@@ -191,7 +199,7 @@ This sanctuary is governed by the concept of *Tri Hita Karana* (harmony between 
 
 The famous "Selfie with the monkey": the famous photo where it looks like the monkey is holding the phone. You have to buy a photo voucher inside (spots are limited per session) and they take care of guiding the animal safely using small pieces of fruit; it is done only under the supervision of the reserve's trained staff and is very funny to watch.
 
-[Book a guide in Spanish, Italian or English for several of the selected spots with transfers, tickets and lunch included by clicking here](https://www.getyourguide.com/es-es/ubud-l32246/tour-por-ubud-con-guia-opcional-en-ingles-espanol-e-italiano-t895337?ranking_uuid=7604d510-5b5f-40f0-9755-6444cd1b50c4&date_from=2026-07-08)
+[Book a guide in Spanish, Italian or English for several of the selected spots with transfers, tickets and lunch included by clicking here](https://www.getyourguide.com/es-es/ubud-l32246/tour-por-ubud-con-guia-opcional-en-ingles-espanol-e-italiano-t895337)
 
 - - -
 
@@ -214,9 +222,11 @@ We tried several options, but my recommendation for those who want to enjoy the 
 
 If I were to choose again, I would most likely go for the second area we stayed in: on the outskirts, a bit to the northeast, before Tegalalang and only 10 minutes from central Ubud. The surroundings have very quiet and beautiful areas; the other advantage is that when heading out you won't lose time stuck in traffic inside the city (a great tip to keep in mind). But you will need to get around by vehicle for almost any activity. We've split both options by area and budget below.
 
+<div class="post-img-box img-mediano img-centro"><img src="/img/diario/ubud-central.webp" alt="Street in central Ubud with a penjor" width="1536" height="2048" loading="lazy"><span class="img-caption">Street in central Ubud with a penjor</span></div>
+
 ### Options in Central Ubud (Close to everything)
 
-#### [Manwarsa Guest House / Warsa Homestay](https://www.booking.com/hotel/id/warsa-homestay.html?sid=7324201086ee77dba032cf854bff9851&all_sr_blocks=149594401_411115885_0_2_0&checkin=2026-10-11&checkout=2026-10-12&dest_id=1495944&dest_type=hotel&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=149594401_411115885_0_2_0&hpos=1&matching_block_id=149594401_411115885_0_2_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=149594401_411115885_0_2_0__18426000&srepoch=1790432135&srpvid=a15e644041a8032d&type=total&ucfs=1&#map_closed)
+#### [Manwarsa Guest House / Warsa Homestay](https://www.booking.com/hotel/id/warsa-homestay.html)
 
 📍 **Location:** In the very center, minutes from Ubud Palace and the market.
 
@@ -224,7 +234,7 @@ If I were to choose again, I would most likely go for the second area we stayed 
 
 💰 **Estimated price:** 10 USD / 9 EUR (~178,000 IDR) per night.
 
-#### [Semujan Bungalow Ubud](https://www.booking.com/hotel/id/semujan-bungalow-ubud.html?sid=7324201086ee77dba032cf854bff9851&all_sr_blocks=318059304_141196066_0_0_0&checkin=2026-10-11&checkout=2026-10-12&dest_id=3180593&dest_type=hotel&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=318059304_141196066_0_0_0&hpos=1&matching_block_id=318059304_141196066_0_0_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=318059304_141196066_0_0_0__38232000&srepoch=1790432051&srpvid=a1a66417b9900f64&type=total&ucfs=1&)
+#### [Semujan Bungalow Ubud](https://www.booking.com/hotel/id/semujan-bungalow-ubud.html)
 
 📍 **Location:** Steps from Monkey Forest Road in a quiet passageway.
 
@@ -232,7 +242,7 @@ If I were to choose again, I would most likely go for the second area we stayed 
 
 💰 **Estimated price:** 21 USD / 18 EUR (~375,000 IDR) per night.
 
-#### [Alamdini Resort Ubud](https://www.booking.com/hotel/id/alamdini-resort-ubud-ubud1.html?sid=7324201086ee77dba032cf854bff9851&all_sr_blocks=192218801_272359493_2_41_0_488673&checkin=2026-10-11&checkout=2026-10-12&dest_id=-2701757&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=192218801_272359493_2_41_0_488673&hpos=1&matching_block_id=192218801_272359493_2_41_0_488673&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=192218801_272359493_2_41_0_488673_100719000&srepoch=1790431831&srpvid=764063a8cab5121f&type=total&ucfs=1&)
+#### [Alamdini Resort Ubud](https://www.booking.com/hotel/id/alamdini-resort-ubud-ubud1.html)
 
 📍 **Location:** Urban center, with interior views of a green canyon.
 
@@ -250,7 +260,7 @@ If I were to choose again, I would most likely go for the second area we stayed 
 
 ### Options in North Ubud and Surroundings (Quiet and Nature)
 
-#### [D'tepi Ubud House](https://www.booking.com/hotel/id/ubud-jungle-house.html?sid=7324201086ee77dba032cf854bff9851&all_sr_blocks=820911401_344788893_2_1_0&checkin=2026-10-11&checkout=2026-10-12&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=820911401_344788893_2_1_0&hpos=1&matching_block_id=820911401_344788893_2_1_0&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=820911401_344788893_2_1_0__16363600&srepoch=1790431624&srpvid=e01362c86b5e02ed&type=total&ucfs=1&)
+#### [D'tepi Ubud House](https://www.booking.com/hotel/id/ubud-jungle-house.html)
 
 📍 **Location:** 10-15 minutes north of the center, immersed in the jungle.
 
@@ -260,7 +270,7 @@ If I were to choose again, I would most likely go for the second area we stayed 
 
 ✅ **We stayed here.** The apartments were large with a direct view of the jungle, and sometimes we saw monkeys in the trees. Very quiet and pleasant. The owners, also locals, were just as open and warm.
 
-#### [Canting Bali Suite](https://www.booking.com/hotel/id/canting-bali-2.html?sid=7324201086ee77dba032cf854bff9851&ucfs=1&arphpl=1&checkin=2026-10-11&checkout=2026-10-12&dest_id=4009842&dest_type=hotel&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=popularity&srpvid=f5bc62961cac1625&srepoch=1790431281&all_sr_blocks=400984206_368967266_0_0_0&highlighted_blocks=400984206_368967266_0_0_0&matching_block_id=400984206_368967266_0_0_0&sr_pri_blocks=400984206_368967266_0_0_0__24552400&from=searchresults)
+#### [Canting Bali Suite](https://www.booking.com/hotel/id/canting-bali-2.html)
 
 📍 **Location:** Laplapan neighborhood (Petulu), 10 minutes from the center.
 
@@ -285,22 +295,22 @@ Blog note: Prices in IDR are the official ticket-office rates for 2026 if you de
 
 | Reference | Cost IDR | Cost USD | Cost EUR | Notes |
 | --- | --- | --- | --- | --- |
-| [Tegalalang Rice Terrace entrance](https://www.getyourguide.com/es-es/bali-l347/ubud-entrada-a-la-terraza-de-arroz-y-columpio-de-tegallalang-con-guia-t456886/?ranking_uuid=7604d510-5b5f-40f0-9755-6444cd1b50c4) | 25,000 | 1.39 | 1.22 | Official payment at the ticket office. |
-| [Jatiluwih Rice Terrace entrance (UNESCO)](https://www.getyourguide.com/es-es/jatiluwih-l88105/bali-tour-por-las-terrazas-arroceras-de-jatiluwih-y-purificacion-del-agua-t1327978/?ranking_uuid=7a0f57c5-f655-4f07-ba90-7c8c509de41d&q=Terraza+de+arroz+de+Jatiluwih&date_from=2026-07-08&date_to=2026-07-08) | 40,000 | 2.23 | 1.95 | Protected area at the ticket office. |
+| [Tegalalang Rice Terrace entrance](https://www.getyourguide.com/es-es/bali-l347/ubud-entrada-a-la-terraza-de-arroz-y-columpio-de-tegallalang-con-guia-t456886/) | 25,000 | 1.39 | 1.22 | Official payment at the ticket office. |
+| [Jatiluwih Rice Terrace entrance (UNESCO)](https://www.getyourguide.com/es-es/jatiluwih-l88105/bali-tour-por-las-terrazas-arroceras-de-jatiluwih-y-purificacion-del-agua-t1327978/) | 40,000 | 2.23 | 1.95 | Protected area at the ticket office. |
 | Activities at Tegalalang (Swings / Bikes) | 150,000 - 350,000 | 8.36 - 19.50 | 7.31 - 17.05 | Prices depend on the attraction. |
-| [Kanto Lampo waterfall entrance](https://www.getyourguide.com/es-es/ubud-l32246/ubud-cascadas-y-templo-con-terraza-de-arroz-en-tour-en-grupo-reducido-t484232/?ranking_uuid=13d6c0db-8eca-42aa-a5ca-99810cda8039&q=tibumana+waterfall&date_from=2026-07-08&date_to=2026-07-08) | 25,000 | 1.39 | 1.22 | Local entrance fee at the gate. |
-| [Tibumana waterfall entrance](https://www.getyourguide.com/es-es/ubud-l32246/ubud-cascadas-y-templo-con-terraza-de-arroz-en-tour-en-grupo-reducido-t484232/?ranking_uuid=13d6c0db-8eca-42aa-a5ca-99810cda8039&q=tibumana+waterfall&date_from=2026-07-08&date_to=2026-07-08) | 15,000 | 0.84 | 0.74 | Local entrance fee at the gate. |
-| [Ulu Petanu Waterfall and Cave entrance](https://www.getyourguide.com/es-es/ubud-l32246/tour-por-ubud-con-guia-opcional-en-ingles-espanol-e-italiano-t895337/?ranking_uuid=22ec2f2f-5cf6-40d7-9f4d-6a2f07016c88&q=Cascada+Ulu+Petanu&date_from=2026-07-08&date_to=2026-07-08) | 40,000 | 2.23 | 1.95 | Waterfall + Cave. |
+| [Kanto Lampo waterfall entrance](https://www.getyourguide.com/es-es/ubud-l32246/ubud-cascadas-y-templo-con-terraza-de-arroz-en-tour-en-grupo-reducido-t484232/) | 25,000 | 1.39 | 1.22 | Local entrance fee at the gate. |
+| [Tibumana waterfall entrance](https://www.getyourguide.com/es-es/ubud-l32246/ubud-cascadas-y-templo-con-terraza-de-arroz-en-tour-en-grupo-reducido-t484232/) | 15,000 | 0.84 | 0.74 | Local entrance fee at the gate. |
+| [Ulu Petanu Waterfall and Cave entrance](https://www.getyourguide.com/es-es/ubud-l32246/tour-por-ubud-con-guia-opcional-en-ingles-espanol-e-italiano-t895337/) | 40,000 | 2.23 | 1.95 | Waterfall + Cave. |
 | [Balinese cooking class at an organic farm](https://www.getyourguide.com/bali-l347/clase-de-cocina-balinesa-en-una-granja-ecologica-t101019/) | 628,000 | 35.00 | 30.60 | Full class. |
-| [Lokasari Coffee Tour and Tasting](https://www.getyourguide.com/sidemen-village-l92066/lokasari-tour-por-una-plantacion-de-cafe-te-de-hierbas-y-miel-pura-t1040405?ranking_uuid=36029e36-77dd-4afa-b226-b241f7e7449b&q=Tours+sobre+caf%C3%A9,+Bali&date_from=2026-07-10) | 108,000 | 6.00 | 5.25 | Guided tour. |
+| [Lokasari Coffee Tour and Tasting](https://www.getyourguide.com/sidemen-village-l92066/lokasari-tour-por-una-plantacion-de-cafe-te-de-hierbas-y-miel-pura-t1040405) | 108,000 | 6.00 | 5.25 | Guided tour. |
 | Tirta Empul Temple entrance | 75,000 | 4.18 | 3.65 | General entrance. |
-| [Purification Ritual experience](https://www.getyourguide.com/es-es/bali-l347/bali-visita-al-templo-gunung-kawi-con-ritual-de-purificacion-t1141894/?ranking_uuid=12e8c29b-2205-4eb2-ad7e-128b215afda8&q=ritual+de+purificacion&date_from=2026-07-08&date_to=2026-07-08) | 260,000 - 275,000 | 14.49 - 15.32 | 12.67 - 13.40 | Entrance fee, guide, sarong, locker and offerings. |
-| [Ritual + Jatiluwih excursion](https://www.getyourguide.com/es-es/jatiluwih-l88105/bali-tour-por-las-terrazas-arroceras-de-jatiluwih-y-purificacion-del-agua-t1327978/?ranking_uuid=7a0f57c5-f655-4f07-ba90-7c8c509de41d&q=Terraza+de+arroz+de+Jatiluwih&date_from=2026-07-08&date_to=2026-07-08) | 1,418,000 | 79.00 | 69.08 | All inclusive. |
-| [Legong Dance show](https://www.getyourguide.com/es-es/ubud-l32246/bali-ubud-palace-legong-dance-show-ticket-de-entrada-t440675/?ranking_uuid=1fc82157-37ce-418d-8f38-86f786139f4c&q=legong&date_from=2026-07-08&date_to=2026-07-08) | 100,000 | 5.57 | 4.87 | Evening performance. |
-| [Kecak Dance show](https://www.getyourguide.com/ubud-l32246/bali-entradas-para-el-espectaculo-de-danzas-kecak-y-del-fuego-de-ubud-t761650/?ranking_uuid=a25889a5-e5aa-4cf1-bb86-4ca8e92b23a2&q=ubud+Danza+Kecak%3A+la+danza+del+fuego&adults=1) | 100,000 | 5.57 | 4.87 | 70+ actors. |
-| [Monkey Forest entrance (Adults)](https://es.trip.com/travel-guide/attraction/bali/sacred-monkey-forest-sanctuary-80319?poitype=3&locale=es-es&curr=eur&allianceid=14893&sid=316394044&ppcid=ckid-41811202359_adid-811497939240_akid-kwd-303843193134_adgid-200668903081&utm_source=google&utm_medium=cpc&utm_campaign=23898460452&gad_source=1&gad_campaignid=23898460452&gbraid=0AAAAABn2eFKZGIMLbyMqRtxKU-Qcd5P40&gclid=CjwKCAjwu53SBhAhEiwAJzSLNoEMl1qpxXr8hj3ODpiHlh_Cd9QkI_o_dZzeHB_hXC6O4zXlF488_RoCyhMQAvD_BwE) | 130,000 | 7.24 | 6.33 | Booking. |
-| [Monkey Forest entrance (Children)](https://es.trip.com/travel-guide/attraction/bali/sacred-monkey-forest-sanctuary-80319?poitype=3&locale=es-es&curr=eur&allianceid=14893&sid=316394044&ppcid=ckid-41811202359_adid-811497939240_akid-kwd-303843193134_adgid-200668903081&utm_source=google&utm_medium=cpc&utm_campaign=23898460452&gad_source=1&gad_campaignid=23898460452&gbraid=0AAAAABn2eFKZGIMLbyMqRtxKU-Qcd5P40&gclid=CjwKCAjwu53SBhAhEiwAJzSLNoEMl1qpxXr8hj3ODpiHlh_Cd9QkI_o_dZzeHB_hXC6O4zXlF488_RoCyhMQAvD_BwE) | 100,000 | 5.57 | 4.87 | Children's rate. |
-| [Full-day guided tour of Ubud](https://www.getyourguide.com/es-es/ubud-l32246/tour-por-ubud-con-guia-opcional-en-ingles-espanol-e-italiano-t895337?ranking_uuid=7604d510-5b5f-40f0-9755-6444cd1b50c4&date_from=2026-07-08) | 1,562,000 | 87.00 | 76.08 | Includes transfers. |
+| [Purification Ritual experience](https://www.getyourguide.com/es-es/bali-l347/bali-visita-al-templo-gunung-kawi-con-ritual-de-purificacion-t1141894/) | 260,000 - 275,000 | 14.49 - 15.32 | 12.67 - 13.40 | Entrance fee, guide, sarong, locker and offerings. |
+| [Ritual + Jatiluwih excursion](https://www.getyourguide.com/es-es/jatiluwih-l88105/bali-tour-por-las-terrazas-arroceras-de-jatiluwih-y-purificacion-del-agua-t1327978/) | 1,418,000 | 79.00 | 69.08 | All inclusive. |
+| [Legong Dance show](https://www.getyourguide.com/es-es/ubud-l32246/bali-ubud-palace-legong-dance-show-ticket-de-entrada-t440675/) | 100,000 | 5.57 | 4.87 | Evening performance. |
+| [Kecak Dance show](https://www.getyourguide.com/ubud-l32246/bali-entradas-para-el-espectaculo-de-danzas-kecak-y-del-fuego-de-ubud-t761650/) | 100,000 | 5.57 | 4.87 | 70+ actors. |
+| [Monkey Forest entrance (Adults)](https://www.trip.com/t/EVpX4GwoVX2) | 130,000 | 7.24 | 6.33 | Booking. |
+| [Monkey Forest entrance (Children)](https://www.trip.com/t/EVpX4GwoVX2) | 100,000 | 5.57 | 4.87 | Children's rate. |
+| [Full-day guided tour of Ubud](https://www.getyourguide.com/es-es/ubud-l32246/tour-por-ubud-con-guia-opcional-en-ingles-espanol-e-italiano-t895337) | 1,562,000 | 87.00 | 76.08 | Includes transfers. |
 | Ubud Palace entrance | Free | 0.00 | 0.00 | Free access during the day. |
 
 ## Frequently asked questions
@@ -323,16 +333,11 @@ General admission for international adults costs **130,000 IDR** (approx. 7.24 U
 
 Thanks for reading, and happy travels!
 
-## You might also be interested in:
+## More Bali guides
 
-Everything you need to know to plan your trip to Bali:
-
-* [Traveling to Bali in 2026: Requirements, transport and areas to stay](/en/journal/travel-to-bali/)
-
-If you want to combine Ubud's nature with snorkeling and diving beaches, we recommend reading:
-
-* [What to do in Amed, Bali: A real slow-travel guide and 2026 budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
-
-Nusa Penida, Bali's neighboring island with unmissable landscapes:
-
-* [Nusa Penida: Complete guide, how to visit it without the crowds](/en/journal/what-to-see-nusa-penida/)
+* [Bali travel guide: areas, practical tips, transport and food](/en/journal/travel-to-bali/)
+* [Is Bali worth visiting? What we loved and what we didn't](/en/journal/is-bali-worth-visiting/)
+* [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
+* [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
+* [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
+* [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)

@@ -109,10 +109,11 @@ Una de las experiencias imprescindibles en la isla es realizar un tour en lancha
 
 - - -
 
-## Artículos relacionados para armar tu ruta por Bali:
+## Más guías de Bali
 
-Todo lo que necesitás saber para organizar tu viaje: 
-* **[Guía General de Bali: Requisitos, transporte](/diario/viajar-a-bali/)**
-* 🏨 **[Dónde quedarse en Nusa Penida: Análisis de zonas y hoteles recomendados](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)**
-* 🌿 **[Qué hacer en Ubud: Templos, danzas y consejos prácticos](/diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/)**
-* ⛩️ **[El Alma de Bali: cultura, tradiciones y la secretos sobre la Isla de los Dioses](/diario/bali-rituales-cultura-tradiciones-secretos/)**
+* [Guía de viaje a Bali: consejos, zonas, transporte y gastronomía](/diario/viajar-a-bali/)
+* [¿Vale la pena viajar a Bali? Lo que nos gustó y lo que no](/diario/viajar-a-bali-opinion-experiencia-real/)
+* [Qué hacer en Ubud, Bali: qué ver, zonas y consejos](/diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/)
+* [Qué hacer en Amed, Bali: snorkel, qué ver y presupuesto](/diario/que-hacer-amed-que-ver-guia-presupuesto/)
+* [Dónde quedarse en Nusa Penida](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)
+* [El alma de Bali: cultura, tradiciones y secretos](/diario/bali-rituales-cultura-tradiciones-secretos/)

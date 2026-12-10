@@ -81,7 +81,7 @@ Bali also has a thriving cafe culture where grabbing a coffee is an experience i
 
 Whether you're after wild nightlife or a peaceful family getaway, Bali readily molds itself to fit almost any itinerary.
 
-* **Family Travel:** There are plenty of activities suited for travelers with kids, such as the [Sacred Monkey Forest Sanctuary](https://es.trip.com/travel-guide/attraction/bali/sacred-monkey-forest-sanctuary-80319?poitype=3&locale=es-es&curr=eur&allianceid=14893&sid=316394044&ppcid=ckid-41811202359_adid-811497939240_akid-kwd-303843193134_adgid-200668903081&utm_source=google&utm_medium=cpc&utm_campaign=23898460452&gad_source=1&gad_campaignid=23898460452&gbraid=0AAAAABn2eFKZGIMLbyMqRtxKU-Qcd5P40&gclid=CjwKCAjwu53SBhAhEiwAJzSLNoEMl1qpxXr8hj3ODpiHlh_Cd9QkI_o_dZzeHB_hXC6O4zXlF488_RoCyhMQAvD_BwE), gentle snorkeling with life vests, quiet beaches, and full-day pool fun at parks like [Waterbom Bali](https://www.tripadvisor.com/Attraction_Review-g297697-d386919-Reviews-Waterbom_Bali-Kuta_Kuta_District_Badung_Regency_Bali.html) in Kuta.
+* **Family Travel:** There are plenty of activities suited for travelers with kids, such as the [Sacred Monkey Forest Sanctuary](https://www.trip.com/t/EVpX4GwoVX2), gentle snorkeling with life vests, quiet beaches, and full-day pool fun at parks like [Waterbom Bali](https://www.tripadvisor.com/Attraction_Review-g297697-d386919-Reviews-Waterbom_Bali-Kuta_Kuta_District_Badung_Regency_Bali.html) in Kuta.
 * **Slow Travel:** This is where we feel right at home. We loved discovering Bali's unhurried side, skipping the frantic hubs in favor of slower-paced corners like Amed, Sidemen, and Munduk.
 * **Nightlife and Beach Clubs:** If partying is what you're after, the island is packed with world-famous venues like Savaya in Uluwatu. Basing yourself in Canggu (the epicenter of digital nomads and late-night scenes) or Kuta guarantees endless bars, DJs, and live music.
 
@@ -119,10 +119,11 @@ The dry season runs from May through October, offering sunny weather, lower humi
 
 Renting a scooter offers flexibility, but only do so if you already have solid experience riding two-wheelers—Bali's traffic can be hectic and unpredictable. In reality, hiring a private driver for full-day excursions or using ride-hailing apps like Grab and Gojek is safe, very affordable, and saves you the stress of navigating.
 
-## Related Guides to Plan Your Trip:
+## More Bali guides
 
-* [Viajar a Bali en 2026: Requisitos, transporte y zonas para quedarse](/en/journal/travel-to-bali/)
-* [Qué hacer en Ubud, Bali: que ver, zonas y consejos. Guía 2026](/en/journal/what-to-do-ubud-bali-tips-and-guide/)
-* [Que hacer en Amed, Bali: Guía real de slow travel y presupuesto 2026](/en/journal/what-to-do-amed-bali-real-guide-budget/)
-* [Que ver en Nusa Penida: Guia completa 2026. Donde quedarse y mejores consejos](/en/journal/what-to-see-nusa-penida/)
-* [El Alma de Bali: cultura, tradiciones y la secretos sobre la Isla de los Dioses](/en/journal/bali-culture-traditions-and-secrets/)
+* [Bali travel guide: areas, practical tips, transport and food](/en/journal/travel-to-bali/)
+* [What to do in Ubud, Bali: what to see, areas and tips](/en/journal/what-to-do-ubud-bali-tips-and-guide/)
+* [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
+* [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
+* [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
+* [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)

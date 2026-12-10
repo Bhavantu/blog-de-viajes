@@ -275,6 +275,10 @@ Below are two tables with the costs of entrance fees, tours, stays and motorbike
     </a>
 </div>
 
+## Is Amed worth it?
+
+It's worth it if you feel like stepping away from the noise of southern Bali for a while and connecting with the calm: the volcanoes in the distance, the jungle, the rice paddies and locals who are genuinely happy to welcome you. It's also a great base if you're planning to visit [Nusa Penida](/en/journal/what-to-see-nusa-penida/) or the Gili Islands.
+
 ## Frequently asked questions
 
 ### What's the beach like in Amed?

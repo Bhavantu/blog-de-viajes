@@ -124,12 +124,11 @@ En este post compartimos nuestro balance de experiencia. Para resolver los aspec
 
 ---
 
-## Artículos relacionados para planificar tu itinerario:
+## Más guías de Bali
 
-* 🗺️ **[Viajar a Bali en 2026: Requisitos, transporte y mapa de zonas](/diario/viajar-a-bali/)**
-
-
-* 🌿 **[Qué hacer en Ubud: Guía de zonas, templos y consejos](/diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/)**
-* 🌊 **[Qué hacer en Amed: Guía real de slow travel y presupuesto](/diario/que-hacer-amed-que-ver-guia-presupuesto/)**
-* 🏝️ **[Nusa Penida: Guía completa para visitarla sin aglomeraciones](/diario/que-ver-en-nusa-penida-guia/)**
-* ⛩️ **[El Alma de Bali: Cultura, tradiciones y filosofía balinesa](/diario/bali-rituales-cultura-tradiciones-secretos/)**
+* [Guía de viaje a Bali: consejos, zonas, transporte y gastronomía](/diario/viajar-a-bali/)
+* [Qué hacer en Ubud, Bali: qué ver, zonas y consejos](/diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/)
+* [Qué hacer en Amed, Bali: snorkel, qué ver y presupuesto](/diario/que-hacer-amed-que-ver-guia-presupuesto/)
+* [Qué ver en Nusa Penida](/diario/que-ver-en-nusa-penida-guia/)
+* [Dónde quedarse en Nusa Penida](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)
+* [El alma de Bali: cultura, tradiciones y secretos](/diario/bali-rituales-cultura-tradiciones-secretos/)
