@@ -26,19 +26,19 @@ En esta guía te contamos cómo llegar, cómo sacar la entrada, cuántos días s
 <div style="padding: 0.55rem 0;">
 <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem 0.75rem; flex-wrap: wrap;">
 <div style="flex: 1 1 15rem; min-width: 0;">
-<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/detail/?hotelId=99828320" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Xinghe Qingmeng Folklore Inn</a><span style="background: #e6f4f1; color: #006d77; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Nos quedamos acá</span></div>
+<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/detail/?hotelId=99828320&Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Xinghe Qingmeng Folklore Inn</a><span style="background: #e6f4f1; color: #006d77; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Nos quedamos acá</span></div>
 <p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">Presupuesto.</strong> 94 CNY (USD 14,01 / EUR 12,21) por noche. Habitación bonita con una ventana larga que se une a un techo de vidrio; nos dejaron guardar las valijas temprano. Es sencillo, pero agradable.</p>
 </div>
-<a href="https://www.trip.com/hotels/detail/?hotelId=99828320" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Ver alojamiento &rarr;</a>
+<a href="https://www.trip.com/hotels/detail/?hotelId=99828320&Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Ver alojamiento &rarr;</a>
 </div>
 </div>
 <div style="padding: 0.55rem 0; border-top: 1px solid #e7e2d8;">
 <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem 0.75rem; flex-wrap: wrap;">
 <div style="flex: 1 1 15rem; min-width: 0;">
-<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Yingke Shanju Homestay</a><span style="background: #ede9fe; color: #5b21b6; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Vistas desde la habitación</span></div>
+<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387&Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Yingke Shanju Homestay</a><span style="background: #ede9fe; color: #5b21b6; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Vistas desde la habitación</span></div>
 <p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">Intermedio.</strong> 261 CNY (USD 38,90 / EUR 33,90) por noche. Lo recomendamos principalmente por las vistas increíbles desde la habitación. Tiene desayuno y restaurante; la ubicación y las habitaciones son muy buenas.</p>
 </div>
-<a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Ver alojamiento &rarr;</a>
+<a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387&Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Ver alojamiento &rarr;</a>
 </div>
 </div>
 </div>
@@ -218,7 +218,7 @@ Es una propuesta armada con lo que recorrimos, aunque no la hicimos en este orde
 
 ## Dónde dormir: ¿Wulingyuan o la ciudad de Zhangjiajie?
 
-Nuestro consejo es dormir en Wulingyuan: está a minutos de la puerta este y es donde empieza casi todo. El [Xinghe Qingmeng Folklore Inn](https://www.trip.com/hotels/detail/?hotelId=99828320), donde nos quedamos, queda a unos 5 minutos en auto (3 km) de esa puerta. La ciudad de Zhangjiajie está a unos 40 minutos del parque y sirve más para Tianmen Mountain o para un vuelo temprano.
+Nuestro consejo es dormir en Wulingyuan: está a minutos de la puerta este y es donde empieza casi todo. El [Xinghe Qingmeng Folklore Inn](https://www.trip.com/hotels/detail/?hotelId=99828320&Allianceid=10608683&SID=331480759), donde nos quedamos, queda a unos 5 minutos en auto (3 km) de esa puerta. La ciudad de Zhangjiajie está a unos 40 minutos del parque y sirve más para Tianmen Mountain o para un vuelo temprano.
 
 
 
