@@ -13,7 +13,7 @@ description: "Estuvimos 4 noches en Gili Air: cómo es cada zona, dónde nos que
 
 ## Si tenés poco tiempo: dónde quedarte
 
-* **Donde nos quedamos nosotros (económico):** (a completar por Lore: nombre del alojamiento, precio por noche con mes y link de Booking). Básico, con ventilador y desayuno.
+* **[Beranda Hostel](https://www.booking.com/hotel/id/beranda-hostel.html) (económico). Nos quedamos acá.** Básico, con ventilador, piscina y desayuno. (a completar por Lore: precio por noche con mes)
 * **Opciones más lindas (investigado, no nos quedamos):** [Omah Gili Hotel](#) en la zona del puerto, [Grand Sunset Gili Air](#) (hostel económico) en el oeste y [Pachamama Organic Private Pool Villa](#) (villa de lujo) en el norte. (a completar: links de Booking y precios)
 
 > 🧡 *Algunos enlaces de este artículo son de afiliados: si reservás por ahí recibimos una pequeña comisión, sin costo extra para vos.*
@@ -22,7 +22,7 @@ description: "Estuvimos 4 noches en Gili Air: cómo es cada zona, dónde nos que
 
 Estuvimos 4 noches. Lo que más disfrutamos fue la calma relajada de la isla, y que no hubiera motos. Pasamos unos días tranquilos, comiendo rico: hay muchos mariscos, pero nosotros comimos vegetariano en un lugar que nos recomendaron, el warung Frida.
 
-**El alojamiento donde nos quedamos estuvo ok.** Era básico: la cabañita no tenía aire acondicionado, pero tenía ventilador, agua caliente, wifi, piscina y un pequeño deck afuera. Los baños eran compartidos. El desayuno era básico pero rico, y a la mañana se podía socializar con otra gente. Lo que no nos gustó: estaba muy cerca de la mezquita y se escuchaba bastante a la hora de los rezos. Es parte de estar en una isla musulmana, y además la isla es bastante chica. (a completar por Lore: nombre, noches y precio)
+**Nos quedamos en [Beranda Hostel](https://www.booking.com/hotel/id/beranda-hostel.html) y estuvo ok.** Era básico: la cabañita no tenía aire acondicionado, pero tenía ventilador, agua caliente, wifi, piscina y un pequeño deck afuera. Los baños eran compartidos. El desayuno era básico pero rico, y a la mañana se podía socializar con otra gente. Lo que no nos gustó: estaba muy cerca de la mezquita y se escuchaba bastante a la hora de los rezos. Es parte de estar en una isla musulmana, y además la isla es bastante chica. (a completar por Lore: precio por noche con mes)
 
 > 💡 Si tenés que moverte con valijas, en Gili Air solo hay carros con caballos. Nos dio bastante pena verlo.
 
@@ -34,7 +34,7 @@ Esto lo investigamos (fuente: [The Broke Backpacker](https://www.thebrokebackpac
 * **Oeste, el lado del atardecer.** Según la fuente, es la zona con los mejores atardeceres y la más conveniente si viajás con poco presupuesto. Nosotros vimos que en este lado hay muchos bares y una pequeña playa cerca de Pink Coco, donde va mucha gente, y muchos bares tienen 2x1 en tragos a la hora del atardecer.
 * **Norte (investigado).** La fuente la describe como una de las partes menos concurridas, con mucha variedad de alojamientos, y señala que hacia el este están los arrecifes de coral y las tortugas. La recomienda para familias y grupos que buscan tranquilidad.
 
-(a completar por Lore: en qué zona nos quedamos nosotros)
+(a completar por Lore: en qué zona de la isla queda Beranda Hostel)
 
 ## Qué hacer en Gili Air
 
