@@ -8,44 +8,55 @@ pais: Indonesia
 description: "Hicimos una clase de cocina balinesa vegetariana en una granja ecológica a las afueras de Ubud: qué cocinamos, cómo es el día y cómo reservarla."
 main_image: /img/diario/clase-de-cocina-balinesa-en-granja-orgánica.webp
 ---
-**¿Vale la pena hacer una clase de cocina en Ubud?** Para nosotros fue una de las mejores comidas de los 10 días que pasamos ahí. Hicimos un taller de cocina balinesa vegetariana en una granja ecológica, en las afueras al norte de Ubud, y te contamos cómo fue el día, qué cocinamos y cómo reservarlo.
+**¿Vale la pena hacer una clase de cocina en Ubud?** Para nosotros fue una de las mejores experiencias y comidas locales de los días que pasamos ahí. Hicimos un taller de cocina balinesa vegetariano en una granja ecológica, en las afueras al norte de Ubud, y en este artículo te contamos cómo fue el día, qué cocinamos y cómo reservarlo.
 
 > 🎒 Si estás armando tu viaje, mirá nuestra [guía completa de qué hacer en Ubud](/diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/).
 
 ## Cómo fue nuestra clase de cocina
 
-Nos fueron a buscar a un punto del centro de Ubud y nos llevaron en auto hacia las afueras, al norte. Al llegar nos dieron la bienvenida a la jungla (*"Welcome to the jungle"*, nos dijeron, y nos reímos). Primero nos mostraron la huerta y el espacio donde se cocina, y nos sirvieron té y frutas. Ahí probamos la fruta de serpiente (salak), antes de empezar.
+Nos fueron a buscar a un punto del centro de Ubud y nos llevaron en auto hacia las afueras, al norte. El camino fue por rutas sinuosas entre la selva y, al llegar, se sentía el clima más fresco propio de las zonas altas. El chofer fue amable y nos recibió Depi, una chica joven balinesa absolutamente adorable que hablaba un perfecto inglés.
 
-Después nos preguntaron qué menú queríamos y elegimos el vegetariano. Hay una versión con carne, pero **hay que elegir el mismo menú para las dos personas**, así que si viajás en pareja, pónganse de acuerdo antes de reservar.
+Nos recibieron con té y fruta de serpiente (salak), una fruta local bastante particular. Después nos mostró la huerta orgánica, nos sacó fotos hermosas y nos contó qué plantas crecían ahí y cuáles plantaban y usaban para cocinar. También recolectamos algunos verdes para cocinar después. El espacio donde se cocina era grande y al aire libre, con vistas a la granja, y todo estaba muy cuidado. Fuimos en el horario de la tarde y, aunque estábamos en junio, no había nadie más en nuestro horario, así que fue como tener una clase privada.
 
-Cocinamos y después comimos lo que preparamos. Entre los platos hicimos un curry, corn fritters (buñuelos de choclo), satay de tofu y de tempeh (hay también una versión con carne), una salsa de maní y un postre dulce de arroz negro glutinoso. Nos dieron además una guía impresa con las recetas para repetirlas en casa. Fue una de nuestras mejores comidas en Ubud. (a completar por Lore: cuántas personas había en la clase, quién nos acompañó y algún momento que recuerdes)
+Nos preguntaron qué menú queríamos y elegimos el vegetariano. También hay una versión con pollo, pero **hay que elegir el mismo menú para las dos personas**.
+
+Cocinamos con las verduras que recogimos de la huerta, mientras ella nos explicaba los procesos y nos sacaba fotos. Hicimos una pasta de curry con un mortero gigante, preparamos los corn fritters (buñuelos de choclo) y el equipo de la cocina nos asistió en algunas tareas que llevaban tiempo. Entre los platos también hubo satay de tofu y de tempeh, una salsa de maní y un postre dulce de arroz negro glutinoso. Cuando estábamos terminando de cocinar se largó a llover y, desde la mesa, se veía la granja y la selva a lo lejos: fue una experiencia hermosa y relajante.
+
+Cuando llegó el momento de comer lo que preparamos, fue increíble: absolutamente delicioso y muy abundante, no pudimos terminarlo. Nos dieron además una guía impresa con las recetas para repetirlas en casa. Fue una de nuestras mejores comidas en Ubud.
+
+Definitivamente es una experiencia que recomendamos. No solo aprendimos las recetas, sino también sobre las plantas, y conversamos acerca de la cultura y las prácticas de Bali: la chica que nos acompañó fue muy amable y abierta para contarnos detalles de la cultura balinesa. Todo el equipo fue maravilloso con nosotros y nos enviaron las fotos ese mismo día.
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-de-cocina-balinesa-en-granja-orgánica.webp" alt="Taller de cocina vegetariana en granja ecológica" width="1152" height="2048" loading="lazy"><span class="img-caption">Taller de cocina vegetariana en granja ecológica</span></div>
 
 ## Datos de la clase
 
-* **Dónde:** en una granja ecológica en las afueras al norte de Ubud. Te buscan en el centro.
-* **Traslado:** incluido, en auto, desde un punto del centro de Ubud.
-* **Menú:** vegetariano o con carne, el mismo para los dos.
-* **Duración:** (a completar por Lore)
-* **Precio:** en nuestra guía de Ubud figuraba en unos 628.000 IDR (USD 35, EUR 30,60) por persona. (a completar por Lore: precio actual y mes)
-* **Cómo reservar:** (a completar por Lore) La clase se reserva online: [clase de cocina balinesa en una granja ecológica](https://www.getyourguide.com/es-es/bali-l347/clase-de-cocina-balinesa-en-una-granja-ecologica-t101019/).
+* **Dónde:** en una granja ecológica en las afueras al norte de Ubud.
+* **Punto de encuentro:** parece ser solo en el centro de Ubud, en un estacionamiento bastante conocido. Los choferes fueron muy amables.
+* **Traslado:** incluido, en auto, desde el punto de encuentro.
+* **Horarios:** 7:30, 12:30 y 16:00. Se puede hacer de mañana o de tarde; nosotros fuimos a la tarde.
+* **Duración:** la experiencia duró 5 horas.
+* **Menú:** vegetariano o con pollo, el mismo para los dos.
+* **Cómo reservar:** online, en [clase de cocina balinesa en una granja ecológica](https://www.getyourguide.com/es-es/bali-l347/clase-de-cocina-balinesa-en-una-granja-ecologica-t101019/).
 
 > 🧡 *Es un enlace de afiliados: si reservás por ahí recibimos una pequeña comisión, sin costo extra para vos.*
 
 ## ¿Para quién es?
 
-Para quien quiere una actividad fuera de las rutas más masivas de Ubud y le gusta comer lo que cocina. (a completar por Lore: si la recomendamos para chicos y qué no nos gustó)
+Para todo tipo de personas que disfruten de cocinar y comer, incluso familias con niños: hay mucha preparación previa y los momentos con fuego los maneja el equipo para que nadie se queme.
 
 ## Preguntas frecuentes
 
 ### ¿La clase es vegetariana?
 
-Nosotros hicimos la versión vegetariana. También hay con carne, pero los dos tienen que elegir el mismo menú.
+Nosotros hicimos la versión vegetariana. También hay con pollo, pero los dos tienen que elegir el mismo menú.
 
 ### ¿Dónde te buscan?
 
-Nos buscaron en un punto del centro de Ubud y nos llevaron en auto a la granja. (a completar por Lore: si se puede pedir otro punto de encuentro)
+Nos buscaron en un estacionamiento bastante conocido del centro de Ubud y nos llevaron en auto a la granja. El punto de encuentro parece ser solo en Ubud central.
+
+### ¿Cuánto dura la clase?
+
+La experiencia duró 5 horas.
 
 ## Más guías de Bali
 

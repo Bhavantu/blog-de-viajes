@@ -136,26 +136,13 @@ Satélite de la guía de Ubud, armado con lo que ya estaba en la guía. Lo marca
 
 ### Clase de cocina balinesa en Ubud (`src/pages/diario/clase-de-cocina-balinesa-ubud.md`, borrador del 10/12/2026)
 
-Lore decidió el 10/12 que va como artículo aparte (venta directa). Reescrito con lo que contó ella: traslado, huerta, té y frutas, menú, platos.
+Completado por Lore el 10/12 en el doc de Drive y pasado al archivo.
 
-- [ ] Duración de la clase.
-- [ ] Precio actual y mes (el de la guía de Ubud es 628.000 IDR).
-- [ ] Cómo se reserva (hoy solo está el link del tour).
-- [ ] Cuántas personas, quién nos acompañó y algún momento para recordar.
-- [ ] Si la recomendamos para chicos, qué no nos gustó y si se puede pedir otro punto de encuentro.
-- [ ] Fotos: Lore pasó fotos de la guía impresa por el chat, pero no se pudieron usar; el artículo lleva la foto de la guía de Ubud. Si hay fotos propias de la clase, se suman con `/fotos`.
-
-### Dónde quedarse en Gili Air (`src/pages/diario/donde-quedarse-gili-air.md`, borrador del 10/12/2026)
-
-Armado con las notas de Lore del doc de esqueletos. Lo vivido es solo lo que escribió ella; zonas, barcos y alojamientos más lindos están marcados "investigado" con fuente.
-
-- [ ] Nombre, noches, precio por noche (con mes) y zona del alojamiento donde nos quedamos, y link de Booking.
-- [ ] Links de Booking y precios de las opciones más lindas (Omah Gili Hotel, Grand Sunset Gili Air, Pachamama): hoy son `#`; elegir cuáles recomendamos. Sin foto de portada: falta `main_image` (si no, el sitio usa una foto genérica).
-- [ ] Marea en Turtle Point: no quedó claro qué pasa cuando las playas "bajan".
-- [ ] Equipo de snorkel: 25.000 IDR cada uno y 50.000 con patas de rana, confirmar.
-- [ ] Cómo llegamos desde Lombok y cómo nos fuimos a Bali (puerto, duración, precio).
-- [ ] Link al artículo de snorkel en Lombok cuando se publique.
-- [ ] El tarjetón "Si tenés poco tiempo" queda en lista simple hasta tener los links.
+- [x] Duración (5 horas), horarios (7:30, 12:30 y 16:00), punto de encuentro (estacionamiento conocido del centro), quién los acompañó (Depi) y cómo reservar. Resuelto el 10/12.
+- [x] Precio: Lore pidió no poner nada, porque hoy figura USD 37 y ella recuerda haber pagado USD 25. Resuelto el 10/12: el artículo no menciona el precio. La guía de Ubud sigue diciendo USD 35: revisar si se actualiza.
+- [x] Qué no gustó: nada, se sacó. Recomendada también para familias con niños.
+- [ ] Fotos: Lore tiene fotos de la clase (se las mandó el equipo ese día); si las sube a Drive se suman con `/fotos`. Hoy usa la foto de la guía de Ubud.
+- [ ] Revisar con Lore: "los momentos con fuego los maneja el equipo para que nadie se queme" (redacté yo a partir de su nota) y que fue en junio.
 
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
