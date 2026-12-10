@@ -110,6 +110,22 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
 - [x] Alojamientos: Smiley's Long Time No See Hostel (donde nos quedamos) no se recomienda. Resuelto el 4/12: Lore eligió POSHPACKER, Xiyue · Guanyu y Atour Kuanzhai Alley.
 
+### Qué hacer en Ubud en 3 días (`src/pages/diario/que-hacer-ubud-3-dias.md`, borrador del 10/12/2026)
+
+Satélite de la guía de Ubud, armado con lo que ya estaba en la guía. Lo marcado "(a completar por Lore)" en el texto es lo que solo sabe Lore.
+
+- [ ] Una o dos frases en la apertura con lo que más nos marcó de Ubud.
+- [ ] Noches en Anugrah Twin y en D'tepi, y cuánto pagamos en cada uno (también va en la tarjeta de Anugrah Twin).
+- [ ] Algo que nos pasó en el Monkey Forest.
+- [ ] Dónde almorzamos o un warung del centro para recomendar.
+- [ ] Noche del día 2: qué hicimos o qué recomendamos.
+- [ ] En qué templo hicimos el ritual de purificación y qué sentimos.
+- [ ] Confirmar que fuimos a Ulu Petanu y cómo nos movimos.
+- [ ] Jatiluwih: si fuimos o si queda como investigado.
+- [ ] Mes del viaje, para la tabla de costos.
+- [ ] Seguro de viaje: link cuando haya programa ([LINK FALTANTE]).
+- [ ] Al publicar: sumar este artículo a "Más guías de Bali" de los otros posts de Indonesia y un link desde la guía de Ubud.
+
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
 1. **Voseo con tilde.** "Podés", "tenés", "te quedás", "llegás". "Podes" sin tilde y "te quedas" son errores. El subjuntivo con forma de tú ("acuerdes", "debas") está bien y no se corrige.
