@@ -145,6 +145,18 @@ Lore decidió el 10/12 que va como artículo aparte (venta directa). Reescrito c
 - [ ] Si la recomendamos para chicos, qué no nos gustó y si se puede pedir otro punto de encuentro.
 - [ ] Fotos: Lore pasó fotos de la guía impresa por el chat, pero no se pudieron usar; el artículo lleva la foto de la guía de Ubud. Si hay fotos propias de la clase, se suman con `/fotos`.
 
+### Dónde quedarse en Gili Air (`src/pages/diario/donde-quedarse-gili-air.md`, borrador del 10/12/2026)
+
+Armado con las notas de Lore del doc de esqueletos. Lo vivido es solo lo que escribió ella; zonas, barcos y alojamientos más lindos están marcados "investigado" con fuente.
+
+- [ ] Nombre, noches, precio por noche (con mes) y zona del alojamiento donde nos quedamos, y link de Booking.
+- [ ] Links de Booking y precios de las opciones más lindas (Omah Gili Hotel, Grand Sunset Gili Air, Pachamama): hoy son `#`; elegir cuáles recomendamos. Sin foto de portada: falta `main_image` (si no, el sitio usa una foto genérica).
+- [ ] Marea en Turtle Point: no quedó claro qué pasa cuando las playas "bajan".
+- [ ] Equipo de snorkel: 25.000 IDR cada uno y 50.000 con patas de rana, confirmar.
+- [ ] Cómo llegamos desde Lombok y cómo nos fuimos a Bali (puerto, duración, precio).
+- [ ] Link al artículo de snorkel en Lombok cuando se publique.
+- [ ] El tarjetón "Si tenés poco tiempo" queda en lista simple hasta tener los links.
+
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
 1. **Voseo con tilde.** "Podés", "tenés", "te quedás", "llegás". "Podes" sin tilde y "te quedas" son errores. El subjuntivo con forma de tú ("acuerdes", "debas") está bien y no se corrige.
