@@ -43,7 +43,7 @@ Para quien quiere una actividad fuera de las rutas más masivas de Ubud y le gus
 
 Nosotros hicimos la versión vegetariana. También hay con carne, pero los dos tienen que elegir el mismo menú.
 
-### ¿Te buscan del hotel?
+### ¿Dónde te buscan?
 
 Nos buscaron en un punto del centro de Ubud y nos llevaron en auto a la granja. (a completar por Lore: si se puede pedir otro punto de encuentro)
 
