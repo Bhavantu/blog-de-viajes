@@ -18,7 +18,7 @@ Nos fueron a buscar a un punto del centro de Ubud y nos llevaron en auto hacia l
 
 Después nos preguntaron qué menú queríamos y elegimos el vegetariano. Hay una versión con carne, pero **hay que elegir el mismo menú para las dos personas**, así que si viajás en pareja, pónganse de acuerdo antes de reservar.
 
-Cocinamos y después comimos lo que preparamos. Entre los platos hicimos un curry, corn fritters (buñuelos de choclo), satay de tofu y de tempeh (en la versión con carne hay satay de carne), una salsa de maní y un postre dulce de arroz negro glutinoso. Nos dieron además una guía impresa con las recetas para repetirlas en casa. Fue una de nuestras mejores comidas en Ubud. (a completar por Lore: cuántas personas había en la clase, quién nos acompañó y algún momento que recuerdes)
+Cocinamos y después comimos lo que preparamos. Entre los platos hicimos un curry, corn fritters (buñuelos de choclo), satay de tofu y de tempeh (hay también una versión con carne), una salsa de maní y un postre dulce de arroz negro glutinoso. Nos dieron además una guía impresa con las recetas para repetirlas en casa. Fue una de nuestras mejores comidas en Ubud. (a completar por Lore: cuántas personas había en la clase, quién nos acompañó y algún momento que recuerdes)
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-de-cocina-balinesa-en-granja-orgánica.webp" alt="Taller de cocina vegetariana en granja ecológica" width="1152" height="2048" loading="lazy"><span class="img-caption">Taller de cocina vegetariana en granja ecológica</span></div>
 
