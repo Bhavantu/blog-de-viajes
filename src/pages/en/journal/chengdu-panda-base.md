@@ -22,7 +22,7 @@ We went in October 2026, arrived at 8:00 in the morning and went in through the 
 - **What we recommend most:** arrive at opening time and go in through the west gate. Early in the morning the pandas are more active and there are fewer people.
 - **How long:** between 3 and 4 hours for the main areas; we stayed about 6 and saw almost everything.
 - **Shuttle bus:** the grounds are big and it's worth making the most of the hours when the pandas are active, so we added the electric cart that goes around the park. It costs 30 CNY (USD 4.47 / EUR 3.90) and you can ride it as many times as you like during the day.
-- **Ticket:** 55 CNY; we paid USD 8.21 per person [online](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342).
+- **Ticket:** 55 CNY; we paid USD 8.21 per person [online](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342?Allianceid=10608683&SID=331480759).
 
 <div style="background: #fbf9f4; border: 2px solid #006d77; border-radius: 14px; padding: 1.1rem 1.2rem 0.8rem; margin: 2rem 0; font-family: var(--font-main, sans-serif);">
 <h3 style="margin: 0 0 0.4rem 0; font-family: var(--font-display, Georgia, serif); font-size: 1.2rem; color: #1c2d37; font-weight: 600;">Where to stay in Chengdu</h3>
@@ -110,7 +110,7 @@ The base has two gates, the west gate and the south gate, several kilometres apa
 
 ## Tickets and opening hours
 
-- **Price:** 55 CNY. We bought ours on [Trip.com](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342) two days in advance, for the morning slot, and paid USD 16.42 for the two of us (USD 8.21 per person). The base also sells tickets through its official WeChat account.
+- **Price:** 55 CNY. We bought ours on [Trip.com](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342?Allianceid=10608683&SID=331480759) two days in advance, for the morning slot, and paid USD 16.42 for the two of us (USD 8.21 per person). The base also sells tickets through its official WeChat account.
 - **Time slots:** tickets are for the morning (from opening until 12:00) or the afternoon (from 12:00 until last entry), and are valid for a single entry.
 - **Shuttle bus:** paid separately, at the entrance or online; it costs 30 CNY (USD 4.47 / EUR 3.90) and can be used as much as you like during the day. It connects the west gate with the south gate, with stops at the main enclosures.
 - **Opening hours:** 7:30 to 18:00 from March to October and 8:00 to 17:30 from November to February.
@@ -119,7 +119,7 @@ The base has two gates, the west gate and the south gate, several kilometres apa
 
 | Item | CNY | USD | EUR |
 | --- | --- | --- | --- |
-| [Ticket](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342) | 55 | 8.21 | 7.14 |
+| [Ticket](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342?Allianceid=10608683&SID=331480759) | 55 | 8.21 | 7.14 |
 | Shuttle bus | 30 | 4.47 | 3.90 |
 | DiDi from the centre | 33.40 | 4.98 | 4.34 |
 | **Total per person (ticket and bus; DiDi not included)** | **85** | **12.68** | **11.04** |

@@ -83,7 +83,7 @@ La oferta culinaria en Bali abarca desde *warungs* locales ultrabaratos hasta ca
 ### 4. Un destino versátil que se adapta a cada viajero
 
 Bali permite diseñar viajes totalmente opuestos según tus preferencias:
-* **Viajes en familia:** Hay infraestructura amigable para niños con actividades como el [Sacred Monkey Forest](https://es.trip.com/travel-guide/attraction/bali/sacred-monkey-forest-sanctuary-80319) o el parque acuático [Waterbom Bali](https://www.tripadvisor.com/Attraction_Review-g297697-d386919-Reviews-Waterbom_Bali-Kuta_Kuta_District_Badung_Regency_Bali.html).
+* **Viajes en familia:** Hay infraestructura amigable para niños con actividades como el [Sacred Monkey Forest](https://es.trip.com/travel-guide/attraction/bali/sacred-monkey-forest-sanctuary-80319?Allianceid=10608683&SID=331480759) o el parque acuático [Waterbom Bali](https://www.tripadvisor.com/Attraction_Review-g297697-d386919-Reviews-Waterbom_Bali-Kuta_Kuta_District_Badung_Regency_Bali.html).
 * **Slow travel y desconexión:** Nuestra modalidad favorita. Consiste en alejarse de las zonas saturadas e itinerar por pueblos tranquilos como Amed, Sidemen o Munduk.
 * **Fiesta y Beach Clubs:** Para quienes buscan entretenimiento nocturno y clubes frente al mar, zonas como Canggu, Seminyak o Uluwatu (con sitios como Savaya) ofrecen un ambiente constante.
 
