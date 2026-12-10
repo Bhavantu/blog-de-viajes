@@ -275,11 +275,9 @@ A continuación te dejamos dos tablas con los costos de entradas, tours, estadí
     </a>
 </div>
 
-## Lo que nos gustó, lo que no y ¿vale la pena?
+## ¿Vale la pena Amed?
 
 Vale la pena si tenés ganas de alejarte del ruido del sur de Bali por un rato y conectar con la calma: los volcanes a lo lejos, la selva, los arrozales y la gente local contenta de recibir. Además es un excelente punto para quienes quieren visitar [Nusa Penida](/diario/que-ver-en-nusa-penida-guia/) o las Gili.
-
-[VERIFICAR: falta la parte de "lo que no nos gustó o nos costó" y "qué saltearíamos"]
 
 ## Preguntas frecuentes
 
