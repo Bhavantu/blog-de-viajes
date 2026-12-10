@@ -110,6 +110,13 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
 - [x] Alojamientos: Smiley's Long Time No See Hostel (donde nos quedamos) no se recomienda. Resuelto el 4/12: Lore eligió POSHPACKER, Xiyue · Guanyu y Atour Kuanzhai Alley.
 
+### Ópera de Sichuan (`src/pages/diario/opera-de-sichuan-chengdu.md`, rama `borrador-opera-de-sichuan-chengdu`)
+
+- [ ] Fotos de la ópera y portada (`main_image`): las elige y convierte Santi. Los lugares están marcados con `<!-- FOTO PENDIENTE -->`.
+- [ ] Link a "Qué ver en Chengdu" cuando se publique (en "Cómo llegar" y en "Más guías de China").
+- [ ] Sumar este artículo a "Más guías de China" de los demás artículos de China.
+- [ ] Versión en inglés.
+
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
 1. **Voseo con tilde.** "Podés", "tenés", "te quedás", "llegás". "Podes" sin tilde y "te quedas" son errores. El subjuntivo con forma de tú ("acuerdes", "debas") está bien y no se corrige.
