@@ -35,6 +35,8 @@ El viaje fue con la familia, yo era el único surfista del grupo, y fue entre fi
 
 ## Bali
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/surf-mapa-uluwatu-bali.webp" alt="Mapa de la zona de Uluwatu con Dreamland y Padang Padang, en Bali" width="1162" height="1082" loading="lazy"><span class="img-caption">Mapa de la zona de Uluwatu con Dreamland y Padang Padang, en Bali</span></div>
+
 ### 1. Dreamland (Uluwatu): un mar fuera de mi nivel
 
 Buscábamos una playa "híbrida", que sirviera tanto para el baño familiar como para el surf, y así llegamos a Dreamland, en la zona de Uluwatu, al sur de Bali. El pronóstico marcaba un swell potente: período de 12 segundos, olas de 2,5 metros del SSO y unos 2.500 kJ.
@@ -103,6 +105,8 @@ En el pico, que rompía a izquierda y derecha, el asunto era dónde ubicarme par
 Lugar nuevo, un paisaje impresionante entre puntas de piedra sobre una playa de arena chica y mi cuerpo aclimatándose: decidí ir a la derecha, contra el morro. Con poca fuerza de remada y los 29 litros, la primera media hora no fue fructífera. De a ratos la serie entraba potente, rompiendo a 20 o 30 metros del lineup promedio, y había que remar con fuerza para no comérsela en la cabeza.
 
 Quedándome un poco más abajo, en ocasiones (pese a mi detracción) y con la guía del profe, pude llevarme varias olas divertidas, rápidas en el drop y después más lentas en la pared. Ya cansado de remar, volvimos al bote, que nos esperaba atento, y pegamos la vuelta a Belanak.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/surf-mawi-desde-la-colina.webp" alt="La playa de Mawi, en Lombok, desde la colina" width="1500" height="843" loading="lazy"><span class="img-caption">La playa de Mawi, en Lombok, desde la colina</span></div>
 
 ### 5. Areguling (el plan que no fue) y la vuelta a Mawi
 
