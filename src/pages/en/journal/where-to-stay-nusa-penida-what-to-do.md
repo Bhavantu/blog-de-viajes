@@ -107,3 +107,12 @@ Manta Point is a "cleaning station," an open-ocean site where mantas gather so s
 These are just some of the 9 main spots to see in Nusa Penida. If you'd like to read more detailed information on what to do, costs, and tips to avoid the crowds, we suggest checking out our [Complete guide ](/en/journal/what-to-see-nusa-penida/)[to visiting Nusa Penida in 2026](/en/journal/what-to-see-nusa-penida/)
 
 If you like the idea of snorkeling at quiet beaches, we also recommend reading [Amed, Bali: A Real Guide to Slow Travel](/en/journal/what-to-do-amed-bali-real-guide-budget/)
+
+## More Bali guides
+
+* [Bali travel guide: areas, practical tips, transport and food](/en/journal/travel-to-bali/)
+* [Is Bali worth visiting? What we loved and what we didn't](/en/journal/is-bali-worth-visiting/)
+* [What to do in Ubud, Bali: what to see, areas and tips](/en/journal/what-to-do-ubud-bali-tips-and-guide/)
+* [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
+* [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
+* [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)

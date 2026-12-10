@@ -167,13 +167,11 @@ Unlike the rest of Indonesia (predominantly Muslim), more than 86% of Bali's pop
 
 - - -
 
-## Planning your route through Bali? You might also be interested in:
+## More Bali guides
 
-If you'd like to keep planning your trip around the island and combine the cultural experience with coastal and practical destinations, don't miss our recommended guides:
-
-* 🌿 **[What to do in Ubud: complete guide to culture, temples and costs](/en/journal/what-to-do-ubud-bali-tips-and-guide/)**\
-  *Discover the cultural capital of Bali, its terraced rice fields, waterfalls and traditional dance shows.*
-* 🌊 **[Amed, Bali: a real slow-travel guide to snorkeling and budget 2026](/en/journal/what-to-do-amed-bali-real-guide-budget/)**\
-  *Get to know the fishing village on the east coast, its black-sand beaches and the best snorkeling on the island.*
-* 🛵 **[Traveling to Bali in 2026: requirements, transport and areas to stay](/en/journal/travel-to-bali/)**\
-  *The practical guide with everything you need to know about visas, how to get around and tips before you land.*
+* [Bali travel guide: areas, practical tips, transport and food](/en/journal/travel-to-bali/)
+* [Is Bali worth visiting? What we loved and what we didn't](/en/journal/is-bali-worth-visiting/)
+* [What to do in Ubud, Bali: what to see, areas and tips](/en/journal/what-to-do-ubud-bali-tips-and-guide/)
+* [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
+* [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
+* [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)

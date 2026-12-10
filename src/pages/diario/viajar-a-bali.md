@@ -328,3 +328,12 @@ Usar algunas palabras locales es un gesto de cortesía y respeto apreciado por l
 * ⏱️ **Considerá tiempos flexibles:** El ritmo de la isla es relajado, las actividades y traslados suelen demorar más de lo estimado.
 * 🚗 **Salí con margen de tiempo:** El tránsito puede detenerse por obras, ceremonias locales o congestión, especialmente camino al aeropuerto.
 * 😊 **Mantené un trato amable:** En las zonas turísticas vas a recibir ofertas constantes de excursiones o compras. Un *"No, thank you"* (*Suksma*) con una sonrisa es suficiente para continuar tu camino.
+
+## Más guías de Bali
+
+* [¿Vale la pena viajar a Bali? Lo que nos gustó y lo que no](/diario/viajar-a-bali-opinion-experiencia-real/)
+* [Qué hacer en Ubud, Bali: qué ver, zonas y consejos](/diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/)
+* [Qué hacer en Amed, Bali: snorkel, qué ver y presupuesto](/diario/que-hacer-amed-que-ver-guia-presupuesto/)
+* [Qué ver en Nusa Penida](/diario/que-ver-en-nusa-penida-guia/)
+* [Dónde quedarse en Nusa Penida](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)
+* [El alma de Bali: cultura, tradiciones y secretos](/diario/bali-rituales-cultura-tradiciones-secretos/)
