@@ -19,7 +19,7 @@ This guide is part of our 20-day route through China, from south to center. Kunm
 | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Budget ⭐⭐⭐ | [Yunyiduo Hotel (we stayed here)](https://www.agoda.com/accom/property?propertyId=92432978) |
 | Mid-range ⭐⭐⭐     | [Kunming Pillowstone Woyun Boutique Hotel](https://www.trip.com/t/Ij7WGC6IzW2) (we did not stay) |
-| Comfort ⭐⭐⭐⭐  | [Kunming Green Lake](https://www.trip.com/t/fub4oa6M0X2) (we did not stay) |
+| Comfort ⭐⭐⭐⭐  | [Orange Hotel (Kunming Green Lake)](https://www.trip.com/t/fub4oa6M0X2) (we did not stay) |
 
 The activity we liked the most: the Yunnan Ethnic Village, to understand the province's diversity in a single afternoon. [Book the experience here, transfer included.](https://www.trip.com/travel-guide/attraction/kunming/yunnan-nationalities-village-75906?poiType=3&curr=USD&locale=en-XX&scene=ticket&Allianceid=10608683&SID=331480759)
 🧡 Some links in this article are affiliate links: if you book through them, we receive a small commission at no extra cost to you. Where possible, we also leave you the free or local alternative.
