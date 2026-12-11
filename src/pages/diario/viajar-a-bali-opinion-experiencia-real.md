@@ -132,3 +132,4 @@ En este post compartimos nuestro balance de experiencia. Para resolver los aspec
 * [Qué ver en Nusa Penida](/diario/que-ver-en-nusa-penida-guia/)
 * [Dónde quedarse en Nusa Penida](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)
 * [El alma de Bali: cultura, tradiciones y secretos](/diario/bali-rituales-cultura-tradiciones-secretos/)
+* [Surf en Bali y Lombok para principiantes e intermedios: Dreamland, Padang Padang y Gerupuk](/diario/surf-bali-lombok-principiantes/)

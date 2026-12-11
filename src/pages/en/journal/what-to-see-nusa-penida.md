@@ -378,3 +378,4 @@ Here's direct access to all recommended tools and bookings mentioned in this gui
 * [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
 * [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
 * [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)
+* [Surfing in Bali and Lombok for Beginners and Intermediates: Dreamland, Padang Padang and Gerupuk](/en/journal/surf-bali-lombok-beginners/)

@@ -175,3 +175,4 @@ Unlike the rest of Indonesia (predominantly Muslim), more than 86% of Bali's pop
 * [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
 * [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
 * [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
+* [Surfing in Bali and Lombok for Beginners and Intermediates: Dreamland, Padang Padang and Gerupuk](/en/journal/surf-bali-lombok-beginners/)

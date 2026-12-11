@@ -300,5 +300,6 @@ Sí, pero con matices: la arena gruesa y las piedras pueden ser un masaje o una 
 * [Qué ver en Nusa Penida](/diario/que-ver-en-nusa-penida-guia/)
 * [Dónde quedarse en Nusa Penida](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)
 * [El alma de Bali: cultura, tradiciones y secretos](/diario/bali-rituales-cultura-tradiciones-secretos/)
+* [Surf en Bali y Lombok para principiantes e intermedios: Dreamland, Padang Padang y Gerupuk](/diario/surf-bali-lombok-principiantes/)
 
 ¿Ya fuiste a Amed o lo estás por armar? [Escribinos](/contacto/) y contanos cuál fue tu bahía favorita para hacer snorkel.
