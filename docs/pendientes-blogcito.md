@@ -2,6 +2,17 @@
 
 Lista de problemas detectados en la revisión del sitio y del repo (octubre 2026). Ir tachando a medida que se resuelven y agregar los nuevos al final de cada sección. Lo ya resuelto se mueve a `archivo/pendientes-hechos.md` (movido por primera vez el 15/11/2026), para que este archivo pese poco en los proyectos de Lore.
 
+## Para retomar (cierre del 11/12/2026)
+
+Publicados hoy: surf en Bali y Lombok (PR #158) y clase de cocina balinesa en Ubud (PR #160), ES y EN. `main` al día.
+
+1. **Santi, Search Console:** pedir la indexación de las URLs nuevas: `/diario/surf-bali-lombok-principiantes/`, `/en/journal/surf-bali-lombok-beginners/`, `/diario/clase-de-cocina-balinesa-ubud/` y `/en/journal/balinese-cooking-class-ubud/` (más las de pandas y Zhangjiajie si falta).
+2. **Ópera de Sichuan (PR #159, de Lore):** hay que mejorarla. Santi pasa fotos de su cámara para reemplazar las actuales y rehacer la portada; después, traducción al inglés y sumarla a "Más guías de China". Lore confirma epígrafes, el link de Shu Feng Ya Yun y la fuente de las 454 casas de té. Detalle en `docs/revision-borradores-lore.md`.
+3. **Trip.com (PR #157, borrador):** saca Trip.com de Stay22 y pone el ID de Blogcito en trenes, entradas, tours y hoteles. Espera que Lore confirme en el panel de Trip.com Partners que un clic de tren queda a su nombre. Al mergearlo, cerrar el #156.
+4. **Ubud y Gili Air (PR #154, de Lore):** Ubud en 3 días, Dónde quedarse en Ubud y Dónde quedarse en Gili Air tienen partes "a completar por Lore". Ninguno se publica todavía.
+5. **Bali ya pasa de 8 artículos:** según la guía de estilo, los bloques "Más guías de Bali" deberían mostrar solo los 5 más cercanos y la pilar. Hoy muestran todos. Revisar aparte.
+6. **Fotos de la cámara de Santi** para la ópera y, más adelante, las de snorkel de la GoPro de Amed (`fotos/amed`).
+
 ## Para retomar el 16/11/2026
 
 Lore sale a Vietnam el 17/11, así que lo primero es lo que depende de ella. Estado al cierre del 15/11: `main` al día (Santi hizo el push), sin PR abiertos, PR #140 (Amed) y #141 (índice de artículos) mergeados.
