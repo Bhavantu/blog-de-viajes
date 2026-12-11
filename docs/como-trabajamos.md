@@ -24,6 +24,16 @@ Si una regla del repo no coincide con un documento de Drive, gana el repo. En es
 5. Santi pide el merge. La traducción al inglés va después, en otro PR, desde el original en español.
 6. Redacción o Dirección anotan en su cierre que el artículo se publicó, y Clusters propone actualizar el mapa.
 
+## Cuando Lore pide algo para un borrador (fotos, por ejemplo)
+
+Acordado con Santi el 11/12/2026. El Claude de Lore no puede ver las fotos HEIC/HEIF de Drive, así que esa parte la hace Claude Code.
+
+1. Lore sube las fotos a Drive, en `fotos/<carpeta>`, y deja el pedido en un comentario del PR. Santi le avisa a Claude Code ("revisá si Lore mandó algo"), que lo lee y le cuenta qué pide. Un comentario de GitHub no se ejecuta solo: hace falta el OK de Santi.
+2. Con el OK, Claude Code hace el trabajo completo en la rama del PR de Lore: trae la rama al día, mira todas las fotos, elige (sin repetidas ni borrosas), las procesa a webp, las inserta con epígrafe y en pares si son verticales, elige la portada y la revisa en celular, tablet y compu. No le devuelve a Lore pasos para que los haga su Claude, aunque el pedido diga "sin insertar": el artículo sigue en borrador y Lore corrige sobre la preview.
+3. Lo que solo sabe Lore (qué plato es, qué lugar se ve, si se publican fotos donde se les ve la cara) va en una lista corta de preguntas para que Santi se la pase. Mientras, en el borrador queda marcado [VERIFICAR].
+4. Antes de insertar y antes de pushear, `git fetch`: el Claude de Lore puede estar trabajando en la misma rama. Al terminar, un comentario en el PR con lo que se hizo, para que no se repita.
+5. No se suben copias a Drive (el acceso de Claude Code es de solo lectura) ni se comparten carpetas. Nada de esto va a `main` sin que Santi lo pida.
+
 ## Si cambia algo
 
 - **Una regla** (estilo, plantilla, afiliados, formatos): se le pide a Claude Code, que la cambia en el repo. Dirección la registra en su cierre. Nunca se edita una regla en un documento de Drive.
