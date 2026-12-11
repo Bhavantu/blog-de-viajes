@@ -110,6 +110,20 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
 - [x] Alojamientos: Smiley's Long Time No See Hostel (donde nos quedamos) no se recomienda. Resuelto el 4/12: Lore eligió POSHPACKER, Xiyue · Guanyu y Atour Kuanzhai Alley.
 
+### Qué ver en Chengdu (`src/pages/diario/que-ver-chengdu.md`, rama `claude/project-thread-p7zyhc`)
+
+Pasado al repo el 11/12 desde el borrador de Lore en Claude Docs (Lore ya hizo todas sus correcciones).
+
+- [x] Links de entradas, trenes y hoteles con el ID de Blogcito, sin nombrar al comercio en el texto (11/12). Cuentan cuando se mergee el PR #157.
+- [x] Precios con yuanes primero y tabla de costos con columnas CNY, USD, EUR y nota (11/12). Ópera unificada con su artículo: 78 CNY (USD 11,69); bus de pandas como en su artículo: USD 4,47.
+- [x] Sin promesas sin link (11/12): sale la frase del link al artículo de la ópera y "que viene en la próxima guía" de Chongqing.
+- [ ] Fotos con epígrafe y portada propia (Santi, con `/fotos`). Hoy la portada es provisoria: la de pandas jugando, que ya usa el artículo de pandas.
+- [ ] Mapa de Google My Maps desde `mapa-chengdu-puntos.csv` (Santi): va donde está el comentario `MAPA` después del itinerario rápido.
+- [ ] Link al artículo de la ópera cuando se publique (PR #159).
+- [ ] Seguro de viaje en "Antes de ir": todavía no tenemos programa.
+- [ ] Recuadro hacia la guía pilar de China cuando exista.
+- [ ] Al publicar: sumarlo a "Más guías de China" de Kunming, Furongzhen, Zhangjiajie y pandas (ES y EN), `npm run indice`, indexación en Search Console y traducción al inglés.
+
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
 1. **Voseo con tilde.** "Podés", "tenés", "te quedás", "llegás". "Podes" sin tilde y "te quedas" son errores. El subjuntivo con forma de tú ("acuerdes", "debas") está bien y no se corrige.
