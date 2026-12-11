@@ -46,7 +46,7 @@ Enlaza a todos los satélites, incluidos Kunming y Furongzhen. Se publica primer
 | 10 | Qué ver en Zhangjiajie: cuántos días, entradas y rutas | qué ver en Zhangjiajie / cómo visitar Zhangjiajie | zhangjiajie-que-ver | 15 y 16 | **Publicado** el 8/12 (PR #142), en inglés también (PR #145, `what-to-see-zhangjiajie`) |
 | 11 | Pandas en Chengdu: entradas, horarios y consejos para la visita | pandas en Chengdu | pandas-chengdu | 11 | **Publicado** (PR #143, 9/12) · con fotos, portada y traducción al inglés (`/en/journal/chengdu-panda-base/`) |
 | 12 | Qué hacer en Kunming en 3 días | qué ver en Kunming | que-hacer-kunming-3-dias | 4 y 5 | **Publicado** · revisar que enlace al pilar y a Bosque de Piedra cuando existan |
-| 13 | Qué ver en Chengdu en 2 o 3 días: itinerario y vida local | qué ver en Chengdu | que-ver-chengdu | 8 y 9 | Borrador en PR (11/12), falta fotos y mapa · 2 |
+| 13 | Qué ver en Chengdu en 2 o 3 días: itinerario y vida local | qué ver en Chengdu | que-ver-chengdu | 8 y 9 | Borrador en PR #161, con mapa; faltan fotos · 2 |
 | 14 | Qué ver en Chongqing: cómo moverse y dónde comer | qué ver en Chongqing | que-ver-chongqing | 12 | Pendiente · 2 |
 | 15 | Qué ver en Fenghuang: de día y de noche | Fenghuang Ancient Town / qué ver en Fenghuang | fenghuang-que-ver | 22 y 23 | Pendiente · 2 |
 | 16 | Furongzhen: qué ver, cómo llegar y shows 2026 | Furongzhen / qué ver en Furongzhen | furongzhen-que-ver | 19, 20 y 21 | **Publicado** el 12/11 (PR #126) |

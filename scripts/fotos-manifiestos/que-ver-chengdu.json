@@ -1,0 +1,40 @@
+{
+  "carpeta": "que-ver-chengdu",
+  "fotos": [
+    {
+      "original": "IMG_1794.jpg",
+      "sha1": "2308ab38993c9394d9f1fd0a2fd3da6aacd9f059",
+      "dhash": "7a6626276467b559",
+      "archivo": "chengdu-musicas-hanfu-wenshufang.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_1802.jpg",
+      "sha1": "b3f815805d1d65413ab1a98fd6b3ee9e6f7a0366",
+      "dhash": "6fff3f03da9c870f",
+      "archivo": "chengdu-calle-tejas-atardecer.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_5896.jpg",
+      "sha1": "43839c3a501fa0471bcf4045975b7c1212f46657",
+      "dhash": "f3ef4d95b51f7133",
+      "archivo": "chengdu-lore-te-casa-de-te.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_6224.jpg",
+      "sha1": "21d2e579c8a8d90751f7118557e6d7b4b3b7d758",
+      "dhash": "8ec7cf0d49956fe7",
+      "archivo": "chengdu-pandas-plataforma-troncos.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "lorepandabase-portada.jpg",
+      "sha1": "1cf5894402e90a110d9e6a5e154ddd2956798386",
+      "dhash": "4355344c2404b73b",
+      "archivo": "que-ver-chengdu-portada.webp",
+      "fecha": "2026-12-11"
+    }
+  ]
+}

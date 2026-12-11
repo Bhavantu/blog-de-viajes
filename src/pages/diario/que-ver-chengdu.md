@@ -5,7 +5,9 @@ slug_url: que-ver-chengdu
 date: 2026-12-11T12:00:00.000+08:00
 tag: guia de viaje
 pais: China
-main_image: /img/diario/chengdu-pandas-pandas-jugando.webp
+main_image: /img/diario/que-ver-chengdu-portada.webp
+portada_posicion: "72% 25%"
+portada_texto_movil: abajo
 description: "Qué ver en Chengdu: pandas, ópera de Sichuan con cambio de máscaras, zona histórica, Monte Qingcheng, precios e itinerario de 4 días."
 ---
 
@@ -63,7 +65,7 @@ Es una propuesta para 4 días, en condiciones ideales; no es exactamente lo que 
 | 4 | Monte Qingcheng, día completo: tren desde la estación Xipu, paseo por el día en la montaña y vuelta en la tarde. |
 | 5 (opcional) | Museos gratuitos con pasaporte (reservá antes) o excursión al Buda Gigante de Leshan |
 
-<!-- MAPA: Santi inserta acá el iframe del mapa de Google My Maps (puntos en mapa-chengdu-puntos.csv) -->
+<iframe src="/mapas/chengdu.html" title="Mapa de Chengdu con los lugares de la guía, por día" width="100%" height="480" loading="lazy" style="border: 1px solid #e7e2d8; border-radius: 10px;"></iframe>
 
 ## Qué ver y hacer en Chengdu
 
@@ -86,6 +88,8 @@ Es la calle principal y la zona más moderna de Chengdu. Tiene una zona peatonal
 ### 3. Centro de conservación de pandas en Chengdu (día 2)
 
 Son la razón por la que la mayoría llega a Chengdu, y con razón: son absolutamente adorables. Ahora, para visitar el centro conviene ir a primera hora, cuando están activos y hay menos gente. Nosotros fuimos por la puerta oeste, a las 8:00 de la mañana, y los vimos desde las plataformas más altas comiendo. [La entrada cuesta 55 CNY (USD 8,21 / EUR 7,14) y podés sacarla acá](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342?Allianceid=10608683&SID=331480759). Dentro del parque hay un bus interno de uso ilimitado por 30 CNY (USD 4,47 / EUR 3,90) por día, que vale la pena, ya que el parque es grande y hay bastante para caminar en cada recinto. Todo el detalle de la visita (horarios, cómo llegar y qué errores evitar) lo dejamos en nuestra guía: [Pandas en Chengdu](/diario/pandas-chengdu/).
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-pandas-plataforma-troncos.webp" alt="Dos pandas sobre una plataforma de troncos en la base de pandas de Chengdu" width="1920" height="1080" loading="lazy"><span class="img-caption">Dos pandas sobre una plataforma de troncos en la base de pandas de Chengdu</span></div>
 
 ### 4. El Parque de la Gente, la cultura del té y el mercado de novios (día 2)
 
@@ -112,6 +116,11 @@ La tarde la pasamos en la zona del **templo Wenshu**, un monasterio budista que 
 
 En una de esas calles, a la tarde, nos encontramos con un espectáculo gratuito al aire libre: tres chicas vestidas con hanfu, la ropa tradicional china, tocaban instrumentos clásicos sobre un pequeño escenario con techos de tejas y faroles rojos. Una tocaba la pipa (un laúd), otra el erhu (el "violín" chino de dos cuerdas) y la tercera, el guzheng (una cítara).
 
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-musicas-hanfu-wenshufang.webp" alt="Tres músicas con hanfu en un escenario al aire libre, en Wenshufang, Chengdu" width="1082" height="1920" loading="lazy"><span class="img-caption">Tres músicas con hanfu en un escenario al aire libre, en Wenshufang, Chengdu</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-calle-tejas-atardecer.webp" alt="Una calle de casas bajas con techos de tejas, al atardecer, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Una calle de casas bajas con techos de tejas, al atardecer, en Chengdu</span></div>
+</div>
+
 Ahí mismo está nuestro restaurante vegetariano favorito de todo el viaje: **Su Shan Miansushi** (素山面素食), sobre la calle Lengjia'an, a pasos de la estación de metro Wenshu Monastery. Abre de 8 a 21 y se come por unos 14 CNY (USD 2,09 / EUR 1,82) por persona.
 
 Y a la noche, en la misma zona, está la ópera.
@@ -120,7 +129,12 @@ Algo que descubrimos en el viaje es que en esta ciudad había un montón de teat
 
 El show duró 70 minutos y vimos muchos números. Incluso nos sirvieron té con la clásica tetera de Sichuan: una tetera de pico de 1 m de largo, a la distancia, en el clásico tazón con tapa.
 
-**De dónde viene.** La ópera de Sichuan nació hacia 1700 y su escenario eran las casas de té; en 2006 entró en la primera lista nacional de patrimonio inmaterial.
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-cambio-mascaras.webp" alt="Cambio de máscaras en la ópera de Sichuan, en Chengdu" width="1079" height="1920" loading="lazy"><span class="img-caption">Cambio de máscaras en la ópera de Sichuan, en Chengdu</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-lore-te-casa-de-te.webp" alt="Lore con el té de la función, en la casa de té de Wenshufang, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Lore con el té de la función, en la casa de té de Wenshufang, en Chengdu</span></div>
+</div>
+
+**De dónde viene.** La ópera de Sichuan nació hacia 1700 y su escenario eran las casas de té; en 2006 entró en la primera lista nacional de patrimonio inmaterial. Todo lo que vimos en la función lo contamos en [Ópera de Sichuan en Chengdu](/diario/opera-de-sichuan-chengdu/).
 
 - **Precio:** pagamos unos 78 CNY (USD 11,69 / EUR 10,13) por persona por la [entrada VIP de la ópera](https://es.trip.com/xticket/resource-detail?resourceid=88179060&locale=es-ES&Allianceid=10608683&SID=331480759&trip_sub1=&trip_sub3=D22036870&linkhub_token=sl_G6CMSK6vVX2), que incluye té en taza con tapa y un snack.
 - **Dónde y duración:** Liyuan Guild Hall, sala de Wenshufang, cerca del templo Wenshu. Fuimos a la función de las 19:30 y el show duró 70 minutos.
@@ -223,6 +237,7 @@ El pasaporte y una reserva previa por WeChat. Son gratuitos y cierran los lunes.
 - [Furongzhen: qué ver, cómo llegar y shows 2026](/diario/furongzhen-que-ver/)
 - [Qué ver en Zhangjiajie: cuántos días, entradas y rutas](/diario/zhangjiajie-que-ver/)
 - [Pandas en Chengdu: entradas, horarios y consejos para la visita](/diario/pandas-chengdu/)
+- [Ópera de Sichuan en Chengdu: qué ves en una función en una casa de té](/diario/opera-de-sichuan-chengdu/)
 
 De Chengdu seguimos viaje en tren a Chongqing. Si tenés dudas o querés contarnos tu visita, [escribinos](/contacto/).
 

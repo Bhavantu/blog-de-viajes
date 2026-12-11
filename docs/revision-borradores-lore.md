@@ -117,9 +117,12 @@ Pasado al repo el 11/12 desde el borrador de Lore en Claude Docs (Lore ya hizo t
 - [x] Links de entradas, trenes y hoteles con el ID de Blogcito, sin nombrar al comercio en el texto (11/12). Cuentan cuando se mergee el PR #157.
 - [x] Precios con yuanes primero y tabla de costos con columnas CNY, USD, EUR y nota (11/12). Ópera unificada con su artículo: 78 CNY (USD 11,69); bus de pandas como en su artículo: USD 4,47.
 - [x] Sin promesas sin link (11/12): sale la frase del link al artículo de la ópera y "que viene en la próxima guía" de Chongqing.
-- [ ] Fotos con epígrafe y portada propia (Santi, con `/fotos`). Hoy la portada es provisoria: la de pandas jugando, que ya usa el artículo de pandas.
-- [ ] Mapa de Google My Maps desde `mapa-chengdu-puntos.csv` (Santi): va donde está el comentario `MAPA` después del itinerario rápido.
-- [ ] Link al artículo de la ópera cuando se publique (PR #159).
+- [x] Mapa (12/12): propio, en `public/mapas/chengdu.html`, con 21 lugares y filtro por día. Los mismos puntos quedan en `docs/mapas/chengdu.kml`, por si se quiere importar a Google My Maps. Faltan en el mapa Su Shan Miansushi y los tres hoteles (no encontramos la ubicación exacta).
+- [x] Fotos (12/12): la carpeta `fotos/Chengdu` de Drive está vacía, así que se usaron fotos de las carpetas de la ópera y de los pandas: 5 en el cuerpo y la portada (Lore en las flores violetas de la base de pandas).
+- [ ] Fotos que faltan (Lore las sube a Drive, en `fotos/Chengdu`): Kuanzhai, Chunxi Road, Parque de la Gente y mercado de novios (sin caras), cintas rojas de Jinli, Monte Qingcheng.
+- [ ] Lore: confirmar si la calle al atardecer (IMG_1802) es Wenshufang y si está bien publicar su foto con el té y la portada.
+- [ ] Lore: la apertura de la puerta oeste de los pandas dice 7:00 acá y 7:30 (marzo a octubre) u 8:00 (noviembre a febrero) en el artículo de pandas.
+- [x] Link al artículo de la ópera (12/12): en la sección de la ópera y en "Más guías de China".
 - [ ] Seguro de viaje en "Antes de ir": todavía no tenemos programa.
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
 - [ ] Al publicar: sumarlo a "Más guías de China" de Kunming, Furongzhen, Zhangjiajie y pandas (ES y EN), `npm run indice`, indexación en Search Console y traducción al inglés.

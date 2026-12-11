@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Qué ver en Chengdu</name>
+<Folder><name>Día 1</name>
+<Placemark><name>Kuanzhai Alley</name><description>宽窄巷子. Casas bajas y callejones restaurados. Entrada libre.</description><Point><coordinates>104.05127,30.66619</coordinates></Point></Placemark>
+<Placemark><name>Chunxi Road</name><description>春熙路. Calle principal y zona comercial, linda de noche.</description><Point><coordinates>104.07411,30.65729</coordinates></Point></Placemark>
+<Placemark><name>Taikoo Li</name><description>成都太古里. Centro comercial al aire libre de estilo tradicional.</description><Point><coordinates>104.08109,30.65571</coordinates></Point></Placemark>
+<Placemark><name>Templo Daci</name><description>大慈寺. Templo budista, al lado de Taikoo Li.</description><Point><coordinates>104.08117,30.65669</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Día 2</name>
+<Placemark><name>Base de pandas de Chengdu</name><description>成都大熊猫繁育研究基地. Conviene ir a primera hora.</description><Point><coordinates>104.13566,30.74322</coordinates></Point></Placemark>
+<Placemark><name>Parque de la Gente</name><description>人民公园. Casas de té y mercado de novios.</description><Point><coordinates>104.05547,30.65941</coordinates></Point></Placemark>
+<Placemark><name>Casa de té Heming</name><description>鹤鸣茶社. Casa de té de 1923, dentro del Parque de la Gente.</description><Point><coordinates>104.05585,30.65936</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Día 3</name>
+<Placemark><name>Cabaña de Du Fu</name><description>杜甫草堂. Parque y museo del poeta Du Fu.</description><Point><coordinates>104.02628,30.66277</coordinates></Point></Placemark>
+<Placemark><name>Templo Wuhou</name><description>武侯祠. Dedicado a Zhuge Liang, estratega de los Tres Reinos.</description><Point><coordinates>104.04546,30.64839</coordinates></Point></Placemark>
+<Placemark><name>Calle antigua de Jinli</name><description>锦里. Negocios, comida y cintas rojas de deseos.</description><Point><coordinates>104.04695,30.64881</coordinates></Point></Placemark>
+<Placemark><name>Templo Wenshu</name><description>文殊院. Monasterio budista, entrada gratis.</description><Point><coordinates>104.07021,30.67777</coordinates></Point></Placemark>
+<Placemark><name>Wenshufang</name><description>文殊坊. Calles antiguas llenas de negocios.</description><Point><coordinates>104.07064,30.67588</coordinates></Point></Placemark>
+<Placemark><name>Ópera de Sichuan (Liyuan Guild Hall)</name><description>梨园会馆. La función que vimos, en Wenshufang.</description><Point><coordinates>104.071,30.67613</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Día 4: Qingcheng</name>
+<Placemark><name>Estación Xipu</name><description>犀浦站. De acá sale el tren a Qingcheng.</description><Point><coordinates>103.96904,30.7609</coordinates></Point></Placemark>
+<Placemark><name>Estación Qingchengshan</name><description>青城山站. Donde llega el tren desde Xipu.</description><Point><coordinates>103.60508,30.8949</coordinates></Point></Placemark>
+<Placemark><name>Entrada al Monte Qingcheng</name><description>青城山新山门. Puerta principal de la montaña.</description><Point><coordinates>103.5924,30.89902</coordinates></Point></Placemark>
+<Placemark><name>Cueva del Maestro Celestial</name><description>天师洞. Templo donde empezó la comunidad taoísta.</description><Point><coordinates>103.55872,30.90456</coordinates></Point></Placemark>
+<Placemark><name>Pabellón de Laojun</name><description>老君阁. La cima del paseo.</description><Point><coordinates>103.55854,30.91034</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Día 5 (opcional)</name>
+<Placemark><name>Museo de Chengdu</name><description>成都博物馆. Gratis con pasaporte y reserva. Cierra los lunes.</description><Point><coordinates>104.06113,30.65967</coordinates></Point></Placemark>
+<Placemark><name>Museo de Sichuan</name><description>四川博物院. Gratis con pasaporte y reserva. Cierra los lunes.</description><Point><coordinates>104.03169,30.66319</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Transporte</name>
+<Placemark><name>Estación Chengdu Este</name><description>成都东站. Los trenes a Kunming y Chongqing.</description><Point><coordinates>104.13889,30.6312</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>
