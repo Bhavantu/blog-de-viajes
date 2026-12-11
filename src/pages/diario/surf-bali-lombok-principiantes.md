@@ -31,7 +31,7 @@ El viaje fue con la familia, yo era el único surfista del grupo, y fue entre fi
 > - **Beach break / point break:** una ola que rompe sobre fondo de arena / una que rompe contra una punta de piedra.
 > - **Prioridad:** la regla de que la ola es de quien está más cerca de donde rompe.
 
-> 🧡 **Datos en el celular.** Para coordinar botes y profes por WhatsApp y revisar el pronóstico en la playa, conviene tener datos desde que aterrizás. En Bali nosotros usamos una [eSIM de Airalo](https://airalo.pxf.io/c/7468102/1268485/15608?partnerpropertyid=8600748), que se compra antes de llegar. Es un link de afiliados: si comprás por ahí, recibimos una pequeña comisión sin costo extra para vos.
+> 🧡 **Datos en el celular.** Para coordinar botes y profes por WhatsApp y revisar el pronóstico en la playa, conviene tener datos desde que aterrizás. Una [eSIM de Airalo](https://airalo.pxf.io/c/7468102/1268485/15608?partnerpropertyid=8600748) se compra antes de viajar y se activa al llegar. Es un link de afiliados: si comprás por ahí, recibimos una pequeña comisión sin costo extra para vos.
 
 ## Bali
 
@@ -55,8 +55,6 @@ Hacia las 11 de la mañana, el mar se fue acomodando y la marea bajó a media-ba
 Después de un buen rato de masticar cómo surfear ese bicho desconocido, alquilé una tabla. Como buena tabla de alquiler de un surf shop de playa, no era la Ferrari de las tablas (yo uso y recomiendo Firewire). Con mi licra maltratada, intenté entrar por la entrada principal, sin un canal claro hacia la línea más chica, y el mar me explicó rápido que por ahí no iba la cosa. Mi corazón a 170 pulsaciones tampoco ayudaba a entrar en la frecuencia del Índico.
 
 Salí, o mejor dicho fui expulsado, y caminé hasta una segunda entrada más chica, donde había algunos alumnos intrépidos con coaches todavía más intrépidos. Ahí sí, por un canal de retorno, entré a una velocidad totalmente desconocida para mí. El agua que vuelve al océano desde la rompiente es tanta que, a diferencia de los mares de poca potencia, entrás casi sin esfuerzo. Y del mismo modo, salir por donde entraste es, por lo menos, exigente. Con el corazón en quinta a fondo y sin disfrutar en absoluto esa primera experiencia, sin surfear ninguna ola, volví a donde había salido.
-
-<!-- VIDEO: Dreamland (IMG_7343.mov). Falta el link de YouTube. -->
 
 Puede que Dreamland sea una buena elección muchos días. Pero si toca un mar potente, va a exigir determinación, técnica y potencia a cualquier surfista sin experiencia previa en mares de alta energía. En cualquier caso, solo conocer un bicho así es una experiencia religiosa.
 
@@ -156,8 +154,6 @@ Pasamos por Don Don, un spot que estaba algo más chico, vimos a lo lejos el out
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/surf-gerupuk-botes-lombok.webp" alt="Botes esperando a los surfistas en Gerupuk inside, Lombok" width="1920" height="1080" loading="lazy"><span class="img-caption">Botes esperando a los surfistas en Gerupuk inside, Lombok</span></div>
 
-<!-- VIDEO DE DRON: llegada a Gerupuk inside (DJI_20261103151040_0329_D.mp4). Falta el link de YouTube. -->
-
 #### El surfista amateur disfrutando
 
 Un A-frame claro (un pico que da olas a izquierda y a derecha), con una serie marcada y una mezcla de tablones, mid-boards y varios profes con alumnos. No había tiempo que perder porque Hoza esperaba que el pico se siguiera llenando, así que el timonel-marinero-surfista, el profe y yo fuimos directo al pico a esperar la serie, o el "baby tsunami", como le dice Hoza.
@@ -169,8 +165,6 @@ Con una tabla con más flotación (33 litros) podía tomar más fácil la veloci
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/surf-gerupuk-inside-lineup.webp" alt="La serie entrando en Gerupuk inside, vista desde el dron" width="1920" height="1080" loading="lazy"><span class="img-caption">La serie entrando en Gerupuk inside, vista desde el dron</span></div>
 
 La ola terminaba cerca de los botes, así que la vuelta remando era bastante más larga que en casa, donde las olas mediocres te llevan apenas una decena de metros. Y no era aburrida: iba mirando los take offs de los colegas en las olas de Gerupuk. De vuelta en el pico, Hoza me indicó que lo siguiera de cerca cada vez que ajustaba la posición, para quedar en el mejor lugar, tomar la ola con prioridad y agarrar unas cuantas pese al crowd.
-
-<!-- VIDEO DE DRON: surfeando en Gerupuk inside (DJI_20261103154111_0349_D.mp4). Falta el link de YouTube. -->
 
 Sin el profe, seguro hubiera surfeado una fracción de las olas que Hoza me habilitó con su guía y su sabiduría acuática. Después de la primera derecha probamos un par de izquierdas, algo más cortas y rápidas, y volvimos a enfocarnos en la derecha. El pico se fue llenando despacio y de a poco hubo que dejar alguna ola para respetar la prioridad y cortar otra por gente aprendiendo que se mandaba igual. Igual, la abundancia de olas y la buena guía hacían posible un disfrute extremo.
 
@@ -185,8 +179,6 @@ Subimos, saludamos a mi suegro, que miraba atento junto al fotógrafo piloto del
 #### El profe Hoza enseñando
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/surf-gerupuk-inside-hoza.webp" alt="Hoza con sus alumnos en el lineup de Gerupuk inside, desde el dron" width="1920" height="1080" loading="lazy"><span class="img-caption">Hoza con sus alumnos en el lineup de Gerupuk inside, desde el dron</span></div>
-
-<!-- VIDEO DE DRON: Hoza enseñando (DJI_20261103155622_0361_D.mp4). Falta el link de YouTube. -->
 
 ## Más guías de Bali
 
