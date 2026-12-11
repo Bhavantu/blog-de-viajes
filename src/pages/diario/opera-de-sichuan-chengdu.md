@@ -2,15 +2,14 @@
 layout: ../../layouts/BlogPostLayout.astro
 title: "Ópera de Sichuan en Chengdu: qué ves en una función en una casa de té"
 slug_url: opera-de-sichuan-chengdu
-date: 2026-12-10T12:00:00.000+08:00
+date: 2026-12-11T12:00:00.000+08:00
 tag: contexto y cultura
 pais: China
+main_image: /img/diario/opera-sichuan-portada.webp
 description: "Qué es la ópera de Sichuan, por qué nació en las casas de té de Chengdu y qué ves en una función, del cambio de máscaras a la tetera de pico largo."
 ---
 
-<!-- FOTO PENDIENTE: falta main_image (portada) en el frontmatter. Santi: elegir y convertir las fotos de la ópera de Chengdu. -->
-
-¿Sabías que la ópera china no nació en un teatro sino en una casa de té? En Chengdu fuimos a ver una función de ópera de Sichuan en octubre de 2026, con el té servido en taza con tapa, que un artista nos rellenó con una tetera de pico largo. Fuimos sin expectativas y nos sorprendió. Acá te contamos de dónde viene, qué vas a ver y cómo ir.
+¿Sabías que la ópera de Sichuan no nació en un teatro sino en una casa de té? En Chengdu fuimos a ver una función de ópera de Sichuan en octubre de 2026, con el té servido en taza con tapa, que un artista nos rellenó con una tetera de pico largo. Fuimos sin expectativas y nos sorprendió. Acá te contamos de dónde viene, qué vas a ver y cómo ir.
 
 > 🎒 Si estás armando tu paso por Chengdu, mirá también nuestra guía de [los pandas de Chengdu: entradas, horarios y consejos](/diario/pandas-chengdu/).
 
@@ -22,7 +21,7 @@ Ahí la gente tomaba té mientras miraba ópera y teatro de sombras. Por eso la 
 
 Hoy es un espectáculo accesible para acercarse a las tradiciones de la cultura china. Los teatros tienen sillas de madera tradicionales y la decoración recrea una casa de té antigua. Eso sí: la presentación del espectáculo es en chino. En algunas casas de té de Chengdu también podés probar otra costumbre local, la limpieza de oídos, que se hace como un momento para relajarse.
 
-<!-- FOTO PENDIENTE: la sala del teatro (sillas de madera, decoración de casa de té) -->
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-cantante-escenario.webp" alt="El escenario de la función de ópera de Sichuan, con una cantante de traje rojo" width="1101" height="1920" loading="lazy"><span class="img-caption">El escenario de la función de ópera de Sichuan, con una cantante de traje rojo</span></div>
 
 ## De dónde viene la ópera de Sichuan
 
@@ -37,29 +36,34 @@ Nos recibieron con té de jazmín o de crisantemo, a elegir, que después fue pa
 
 El té llega en gaiwan, una taza con plato y tapa que viene de la dinastía Ming (1368 a 1644). La tapa sirve para correr las hojas antes de tomar. La tetera de pico largo, con la que te sirven como parte del show desde casi un metro de distancia, en realidad empezó como algo práctico: en las casas de té llenas, el mozo servía desde lejos sin molestar a la gente.
 
-<!-- FOTO PENDIENTE: el té servido con la tetera de pico largo -->
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-tetera-pico-largo.webp" alt="Una artista con la tetera de pico largo en la función de ópera de Sichuan" width="1080" height="1920" loading="lazy"><span class="img-caption">Una artista con la tetera de pico largo en la función de ópera de Sichuan</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-te-gaiwan.webp" alt="El té en gaiwan, con semillas de girasol y maní, en la mesa de la casa de té" width="1080" height="1920" loading="lazy"><span class="img-caption">El té en gaiwan, con semillas de girasol y maní, en la mesa de la casa de té</span></div>
+</div>
 
 ### Sombras con las manos
 
 Es uno de los números más conocidos a nivel mundial: con solo las manos y una luz, el artista va formando distintos animales. Las sombras chinas existen desde la dinastía Song (960 a 1279). Hacerlas con las manos era una de sus formas; la más tradicional usa figuras de cuero recortado y pintado, que se mueven con varillas detrás de una tela.
 
-<!-- FOTO PENDIENTE: sombras con las manos -->
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-sombras-manos.webp" alt="Las manos de un artista proyectan una sombra sobre la pantalla" width="1058" height="1771" loading="lazy"><span class="img-caption">Las manos de un artista proyectan una sombra sobre la pantalla</span></div>
 
 ### La danza con plumas de faisán
 
 Las plumas (lingzi) miden casi 2 metros y marcan a un guerrero. Eran parte de la danza, y con ellas el actor muestra enojo o alegría.
 
-<!-- FOTO PENDIENTE: danza con plumas de faisán -->
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-plumas-faisan.webp" alt="Danza con plumas de faisán en el escenario de la casa de té" width="1080" height="1920" loading="lazy"><span class="img-caption">Danza con plumas de faisán en el escenario de la casa de té</span></div>
 
 ### Fuego, títeres de varilla y diábolo
 
 Hubo un número breve de fuego, varias presentaciones con títeres de varilla y un malabarista con diábolo chino.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-titere-cintas.webp" alt="Un títere con cintas de colores, manejado por un artista, en el número de títeres de varilla" width="1079" height="1920" loading="lazy"><span class="img-caption">Un títere con cintas de colores, manejado por un artista, en el número de títeres de varilla</span></div>
+
 ### El cambio de máscaras (bian lian)
 
 Fue uno de los motivos principales por los que fuimos. El actor hace una pequeña actuación, con algunos momentos graciosos, y en cada pasada de abanico frente a la cara aparece otra máscara. Las máscaras son de tela pintada, van escondidas sobre la cabeza y se sujetan con hilos de seda. Lo habitual es cambiar 9 o 10. En la ópera tradicional cada color es una emoción (miedo, astucia, furia), y en la función también aparecieron caras más modernas y divertidas, pensadas para el público de hoy. Es una técnica de unos 300 años que durante generaciones se pasó solo de padre a hijo.
 
-<!-- FOTO PENDIENTE: cambio de máscaras -->
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-cambio-mascaras.webp" alt="Cambio de máscaras: el actor con una máscara de panda y un abanico rojo" width="1079" height="1920" loading="lazy"><span class="img-caption">Cambio de máscaras: el actor con una máscara de panda y un abanico rojo</span></div>
 
 ## Cómo ir a ver ópera de Sichuan en Chengdu
 
@@ -69,11 +73,13 @@ Fue uno de los motivos principales por los que fuimos. El actor hace una pequeñ
 - **Cómo llegar:** fuimos en DiDi hasta Wenshufang, una zona turística linda para caminar. A la tarde, incluso vimos un concierto de música instrumental con violines en un escenario de la calle peatonal.
 - **Consejo:** en nuestra función la sala no estaba llena, y con la entrada VIP pudimos probar el té y ver de cerca cómo lo servían. Llegamos 20 minutos antes para cambiar las entradas y nos alcanzó bien. Los asientos no están numerados.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-carteles-escalera.webp" alt="Los carteles de la función junto a la escalera, en Wenshufang" width="1080" height="1920" loading="lazy"><span class="img-caption">Los carteles de la función junto a la escalera, en Wenshufang</span></div>
+
 ### Otra opción más completa: la ópera de Shu Feng Ya Yun
 
 Es otra función de ópera de Sichuan en una casa de té de Chengdu. No fuimos, pero estas son las diferencias:
 
-- Es en la casa de té [Shu Feng Ya Yun](https://www.getyourguide.com/chengdu-l1697/tour-en-bicicleta-de-3-horas-por-pekin-despues-del-anochecer-t14788/), dentro del Parque Cultural, cerca del templo taoísta Qingyang. El edificio es de estilo tradicional de Sichuan.
+- Es en la casa de té Shu Feng Ya Yun, dentro del Parque Cultural, cerca del templo taoísta Qingyang. El edificio es de estilo tradicional de Sichuan.
 - La entrada VIP suma una experiencia de 10 a 20 minutos antes de la función: limpieza de oídos, masaje o vestirte con un traje de ópera.
 - Las funciones son a las 18:00 y a las 20:00 y duran 90 minutos. Hay opción con traslado desde el hotel.
 

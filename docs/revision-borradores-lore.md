@@ -112,7 +112,9 @@ Publicado el 13/11 (PR #129, mergeado): bloque "Si tenés poco tiempo" antes de 
 
 ### Ópera de Sichuan (`src/pages/diario/opera-de-sichuan-chengdu.md`, rama `borrador-opera-de-sichuan-chengdu`)
 
-- [ ] Fotos de la ópera y portada (`main_image`): las elige y convierte Santi. Los lugares están marcados con `<!-- FOTO PENDIENTE -->`.
+- [x] Fotos y portada (11/12): elegidas por Santi/Claude de las 14 de Drive (`fotos/Opera de sichuan`) y puestas en su lugar: escenario (cantante), tetera de pico largo + té en gaiwan (par), sombras con las manos, plumas de faisán, títere con cintas, cambio de máscaras y carteles de la escalera. Portada: recorte de la foto del cambio de máscaras (máscara de panda). Lore: confirmar que la foto de los carteles es la entrada del teatro y que el títere con cintas es del número de títeres de varilla. No se usó la foto de los músicos (parece el escenario de la calle peatonal, no la función) ni las de Lore en la mesa.
+- [x] Corregido: la primera frase decía "la ópera china" y el artículo habla de la ópera de Sichuan; el link de Shu Feng Ya Yun llevaba a un tour en bicicleta por Pekín (se sacó el link y queda el nombre).
+- [ ] Lore: el link correcto de Shu Feng Ya Yun (GetYourGuide) si lo quiere; y la fuente de las 454 casas de té de 1909 y las "más de 20.000" de hoy (hoy figuran sin fuente en el texto).
 - [ ] Link a "Qué ver en Chengdu" cuando se publique (en "Cómo llegar" y en "Más guías de China").
 - [ ] Sumar este artículo a "Más guías de China" de los demás artículos de China.
 - [ ] Versión en inglés.
