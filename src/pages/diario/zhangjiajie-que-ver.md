@@ -26,19 +26,19 @@ En esta guía te contamos cómo llegar, cómo sacar la entrada, cuántos días s
 <div style="padding: 0.55rem 0;">
 <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem 0.75rem; flex-wrap: wrap;">
 <div style="flex: 1 1 15rem; min-width: 0;">
-<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/detail/?hotelId=99828320" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Xinghe Qingmeng Folklore Inn</a><span style="background: #e6f4f1; color: #006d77; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Nos quedamos acá</span></div>
+<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/detail/?hotelId=99828320&Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Xinghe Qingmeng Folklore Inn</a><span style="background: #e6f4f1; color: #006d77; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Nos quedamos acá</span></div>
 <p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">Presupuesto.</strong> 94 CNY (USD 14,01 / EUR 12,21) por noche. Habitación bonita con una ventana larga que se une a un techo de vidrio; nos dejaron guardar las valijas temprano. Es sencillo, pero agradable.</p>
 </div>
-<a href="https://www.trip.com/hotels/detail/?hotelId=99828320" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Ver alojamiento &rarr;</a>
+<a href="https://www.trip.com/hotels/detail/?hotelId=99828320&Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Ver alojamiento &rarr;</a>
 </div>
 </div>
 <div style="padding: 0.55rem 0; border-top: 1px solid #e7e2d8;">
 <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem 0.75rem; flex-wrap: wrap;">
 <div style="flex: 1 1 15rem; min-width: 0;">
-<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Yingke Shanju Homestay</a><span style="background: #ede9fe; color: #5b21b6; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Vistas desde la habitación</span></div>
+<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387&Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Yingke Shanju Homestay</a><span style="background: #ede9fe; color: #5b21b6; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Vistas desde la habitación</span></div>
 <p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">Intermedio.</strong> 261 CNY (USD 38,90 / EUR 33,90) por noche. Lo recomendamos principalmente por las vistas increíbles desde la habitación. Tiene desayuno y restaurante; la ubicación y las habitaciones son muy buenas.</p>
 </div>
-<a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Ver alojamiento &rarr;</a>
+<a href="https://www.trip.com/m/vacation-rentals/w/detail?h-id=39412387&Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Ver alojamiento &rarr;</a>
 </div>
 </div>
 </div>
@@ -50,12 +50,12 @@ En esta guía te contamos cómo llegar, cómo sacar la entrada, cuántos días s
 
 - Lo que más recomendamos: prestar atención al clima. Con buen clima, ir a la parte alta (teleférico de Tianzi Mountain para subir y ascensor Bailong para bajar).
 - Cuántos días: 2 alcanzan si el pronóstico es estable; 3 para ver todo a un ritmo relajado y tener margen por la niebla.
-- [Entrada](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic): 240 CNY (USD 35,77 / EUR 31,17), válida 4 días.
+- [Entrada](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic&Allianceid=10608683&SID=331480759): 240 CNY (USD 35,77 / EUR 31,17), válida 4 días.
 
 
 ## Nuestra experiencia en Zhangjiajie: 3 días y lo que haríamos distinto
 
-[Llegamos en tren desde Chongqing](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chongqing&arrivalStationName=Zhangjiajie&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&arrivalCityId=27&departureCityId=4&departureStationCode=CN500000&arrivalStationCode=CN430800) y después seguimos a [Furongzhen](/diario/furongzhen-que-ver/). La entrada es válida por 4 días y nosotros visitamos el parque durante 3. Nos pareció increíble. Tiene una vibra de película por su inmensidad, independientemente del clima. Eso sí, con mucha lluvia y nubes es mejor no subir; nosotros lo hicimos y no logramos ver nada. Para esos días hay dos opciones de camino por la parte inferior, bastante planas y pavimentadas, para disfrutar de una caminata (el Golden Whip Stream y la Ten-Mile Gallery). Si lo repitiéramos, dejaríamos la parte alta para un día despejado.
+[Llegamos en tren desde Chongqing](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chongqing&arrivalStationName=Zhangjiajie&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&arrivalCityId=27&departureCityId=4&departureStationCode=CN500000&arrivalStationCode=CN430800&Allianceid=10608683&SID=331480759) y después seguimos a [Furongzhen](/diario/furongzhen-que-ver/). La entrada es válida por 4 días y nosotros visitamos el parque durante 3. Nos pareció increíble. Tiene una vibra de película por su inmensidad, independientemente del clima. Eso sí, con mucha lluvia y nubes es mejor no subir; nosotros lo hicimos y no logramos ver nada. Para esos días hay dos opciones de camino por la parte inferior, bastante planas y pavimentadas, para disfrutar de una caminata (el Golden Whip Stream y la Ten-Mile Gallery). Si lo repitiéramos, dejaríamos la parte alta para un día despejado.
 
 
 
@@ -69,16 +69,16 @@ Con 2 días ves lo esencial si el clima acompaña; con 3 vas sin apuro y tenés 
 
 ## Entradas a Zhangjiajie: cuánto cuestan y cómo comprarlas
 
-1. Comprá [la entrada online](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic). Elegí la puerta (nosotros entramos por la este, la de Wulingyuan) y seleccioná un horario de ingreso, con un margen de una hora (aplica solo el primer día, luego podés ingresar a la hora que quieras).
+1. Comprá [la entrada online](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic&Allianceid=10608683&SID=331480759). Elegí la puerta (nosotros entramos por la este, la de Wulingyuan) y seleccioná un horario de ingreso, con un margen de una hora (aplica solo el primer día, luego podés ingresar a la hora que quieras).
 2. Mostrá el aviso de entrada en las máquinas y presentá el pasaporte en el ingreso. Si se dificulta, el personal te lo resuelve.
 3. Decidí la línea de recorrido en bus. La puerta este tiene dos recorridos: la línea A empieza por el teleférico de Tianzi Mountain y la B por el ascensor Bailong.
 4. El bus ecológico es gratis con la entrada; el ascensor y los teleféricos se pagan aparte, por tramo.
 
 | Descripción | CNY | USD | EUR | Observaciones |
 | --- | --- | --- | --- | --- |
-| [Entrada al parque](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic) | 240 | 35,77 | 31,17 | Válida 4 días; incluye el bus ecológico |
-| [Ascensor Bailong (un sentido)](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic) | 65 | 9,69 | 8,44 | Se paga aparte |
-| [Teleférico de Tianzi Mountain (un sentido)](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic) | 72 | 10,73 | 9,35 | Hay distintas opciones de entrada |
+| [Entrada al parque](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic&Allianceid=10608683&SID=331480759) | 240 | 35,77 | 31,17 | Válida 4 días; incluye el bus ecológico |
+| [Ascensor Bailong (un sentido)](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic&Allianceid=10608683&SID=331480759) | 65 | 9,69 | 8,44 | Se paga aparte |
+| [Teleférico de Tianzi Mountain (un sentido)](https://www.trip.com/travel-guide/attraction/zhangjiajie/zhangjiajie-national-forest-park-10559092?poiType=3&curr=USD&locale=en-XX&scene=basic&Allianceid=10608683&SID=331480759) | 72 | 10,73 | 9,35 | Hay distintas opciones de entrada |
 | Bus de la puerta sur a Wulingyuan | 8 | 1,19 | 1,04 | Se paga al subir |
 | **Total** | **385** | **57,38** | **50,00** | Por persona, subiendo en teleférico y bajando en Bailong; incluye además el bus externo |
 
@@ -218,7 +218,7 @@ Es una propuesta armada con lo que recorrimos, aunque no la hicimos en este orde
 
 ## Dónde dormir: ¿Wulingyuan o la ciudad de Zhangjiajie?
 
-Nuestro consejo es dormir en Wulingyuan: está a minutos de la puerta este y es donde empieza casi todo. El [Xinghe Qingmeng Folklore Inn](https://www.trip.com/hotels/detail/?hotelId=99828320), donde nos quedamos, queda a unos 5 minutos en auto (3 km) de esa puerta. La ciudad de Zhangjiajie está a unos 40 minutos del parque y sirve más para Tianmen Mountain o para un vuelo temprano.
+Nuestro consejo es dormir en Wulingyuan: está a minutos de la puerta este y es donde empieza casi todo. El [Xinghe Qingmeng Folklore Inn](https://www.trip.com/hotels/detail/?hotelId=99828320&Allianceid=10608683&SID=331480759), donde nos quedamos, queda a unos 5 minutos en auto (3 km) de esa puerta. La ciudad de Zhangjiajie está a unos 40 minutos del parque y sirve más para Tianmen Mountain o para un vuelo temprano.
 
 
 
@@ -226,11 +226,11 @@ Nuestro consejo es dormir en Wulingyuan: está a minutos de la puerta este y es 
 
 ### En tren: desde Chongqing y hacia Furongzhen
 
-[Los trenes de alta velocidad](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chongqing&arrivalStationName=Zhangjiajie&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&arrivalCityId=27&departureCityId=4&departureStationCode=CN500000&arrivalStationCode=CN430800) llegan a Zhangjiajie West.
+[Los trenes de alta velocidad](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chongqing&arrivalStationName=Zhangjiajie&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&arrivalCityId=27&departureCityId=4&departureStationCode=CN500000&arrivalStationCode=CN430800&Allianceid=10608683&SID=331480759) llegan a Zhangjiajie West.
 
 | Tramo | Duración | Precio (2.ª clase) | Observaciones |
 | --- | --- | --- | --- |
-| [Chongqing East → Zhangjiajie West](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chongqing&arrivalStationName=Zhangjiajie&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&arrivalCityId=27&departureCityId=4&departureStationCode=CN500000&arrivalStationCode=CN430800) | 2 a 3 horas | 191 a 261 CNY (USD 28,46 a 38,90 / EUR 24,81 a 33,90) | Unos 17 trenes por día, desde las 7:00 am |
+| [Chongqing East → Zhangjiajie West](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chongqing&arrivalStationName=Zhangjiajie&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&arrivalCityId=27&departureCityId=4&departureStationCode=CN500000&arrivalStationCode=CN430800&Allianceid=10608683&SID=331480759) | 2 a 3 horas | 191 a 261 CNY (USD 28,46 a 38,90 / EUR 24,81 a 33,90) | Unos 17 trenes por día, desde las 7:00 am |
 | [Zhangjiajie West → Furongzhen](https://www.trip.com/t/kajPzscm5X2) | 23 minutos | Unos 54 CNY (USD 8,05 / EUR 7,01) | Si volvés, [el último tren de Furongzhen](https://www.trip.com/t/xrY3rO3n5X2) sale a las 19:20 |
 
 ### De la estación al pueblo
@@ -247,7 +247,7 @@ Para ir al Golden Whip Stream, tomá la línea del valle y bajá en Shuiraosimen
 
 ### Recorrido con guía
 
-Si viajás con chicos o con personas mayores y preferís no organizar nada, [hay un tour de un día por el parque](https://www.trip.com/things-to-do/detail/102959754?language=EN&locale=en_xx) con guía durante todo el recorrido, en grupo. Incluye traslado de ida y vuelta y acceso rápido al bus ecológico, pasa por Yuanjiajie, Tianzi Mountain, el ascensor Bailong y la Ten-Mile Gallery; la entrada al parque figura como opcional, así que conviene revisar si está incluida antes de reservar. No lo hicimos, así que no podemos opinar de la experiencia, pero nos parece una opción coherente para simplificar el recorrido.
+Si viajás con chicos o con personas mayores y preferís no organizar nada, [hay un tour de un día por el parque](https://www.trip.com/things-to-do/detail/102959754?language=EN&locale=en_xx&Allianceid=10608683&SID=331480759) con guía durante todo el recorrido, en grupo. Incluye traslado de ida y vuelta y acceso rápido al bus ecológico, pasa por Yuanjiajie, Tianzi Mountain, el ascensor Bailong y la Ten-Mile Gallery; la entrada al parque figura como opcional, así que conviene revisar si está incluida antes de reservar. No lo hicimos, así que no podemos opinar de la experiencia, pero nos parece una opción coherente para simplificar el recorrido.
 
 
 ## Lo que nos gustó, lo que no y ¿vale la pena?
@@ -270,12 +270,12 @@ No fuimos porque se nos iba del presupuesto, así que lo dejamos pendiente. Pero
 - **Dónde está:** en el Gran Cañón de Zhangjiajie (condado de Cili), fuera del parque nacional, con su propia entrada.
 - **Qué es:** un puente de vidrio de unos 430 metros, a unos 300 metros de altura sobre el cañón.
 - **Cómo llegar:** desde Wulingyuan, un bus de 12 CNY (USD 1,79 / EUR 1,56) y después un shuttle gratis hasta arriba; el viaje lleva entre 1 y 1,5 horas.
-- **Precio:** [USD 26,66 por persona (unos 179 CNY, EUR 23,25)](https://www.trip.com/travel-guide/attraction/cili/zhangjiajie-grand-canyon-22544507?poiType=3&curr=USD&locale=en-XX&scene=basic).
+- **Precio:** [USD 26,66 por persona (unos 179 CNY, EUR 23,25)](https://www.trip.com/travel-guide/attraction/cili/zhangjiajie-grand-canyon-22544507?poiType=3&curr=USD&locale=en-XX&scene=basic&Allianceid=10608683&SID=331480759).
 - **Para quién:** si no tenés miedo a las alturas. Te recomendamos ver videos: se ve muy seguro y es una experiencia bastante única.
 
 ### Tianmen Mountain
 
-Queda en la ciudad de Zhangjiajie, no en Wulingyuan, y no llegamos a ir. [Las entradas figuran desde USD 43,12 (unos 289 CNY, EUR 37,53)](https://www.trip.com/travel-guide/attraction/zhangjiajie/tianmen-mountain-national-forest-park-10558650?poiType=3&curr=USD&locale=en-XX&scene=basic). Es famosa por la Tianmen Cave («Puerta del Cielo»), un arco natural de unos 131 metros de altura con una escalera de 999 escalones, y por la Tongtian Avenue, un camino de 99 curvas. El paquete de la Línea C (USD 51, unos 342 CNY, EUR 44,42) sube y baja en el teleférico exprés hasta la Tianmen Cave e incluye la escalera mecánica de siete tramos hasta la cima, pero no la de los 999 escalones.
+Queda en la ciudad de Zhangjiajie, no en Wulingyuan, y no llegamos a ir. [Las entradas figuran desde USD 43,12 (unos 289 CNY, EUR 37,53)](https://www.trip.com/travel-guide/attraction/zhangjiajie/tianmen-mountain-national-forest-park-10558650?poiType=3&curr=USD&locale=en-XX&scene=basic&Allianceid=10608683&SID=331480759). Es famosa por la Tianmen Cave («Puerta del Cielo»), un arco natural de unos 131 metros de altura con una escalera de 999 escalones, y por la Tongtian Avenue, un camino de 99 curvas. El paquete de la Línea C (USD 51, unos 342 CNY, EUR 44,42) sube y baja en el teleférico exprés hasta la Tianmen Cave e incluye la escalera mecánica de siete tramos hasta la cima, pero no la de los 999 escalones.
 
 Arriba hay pasarelas de vidrio pegadas al acantilado. Todo esto lo investigamos, no lo vivimos.
 
@@ -309,7 +309,7 @@ Según [Travel China Guide](https://www.travelchinaguide.com/package/best-time-t
 
 ### ¿Cómo se llega desde Chongqing?
 
-En [tren de alta velocidad a Zhangjiajie West](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chongqing&arrivalStationName=Zhangjiajie&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&arrivalCityId=27&departureCityId=4&departureStationCode=CN500000&arrivalStationCode=CN430800): entre 2 y 3 horas, desde 191 CNY (USD 28,46 / EUR 24,81). Después son unos 40 minutos hasta Wulingyuan.
+En [tren de alta velocidad a Zhangjiajie West](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chongqing&arrivalStationName=Zhangjiajie&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&arrivalCityId=27&departureCityId=4&departureStationCode=CN500000&arrivalStationCode=CN430800&Allianceid=10608683&SID=331480759): entre 2 y 3 horas, desde 191 CNY (USD 28,46 / EUR 24,81). Después son unos 40 minutos hasta Wulingyuan.
 
 ### ¿Cómo se llega desde Furongzhen?
 
