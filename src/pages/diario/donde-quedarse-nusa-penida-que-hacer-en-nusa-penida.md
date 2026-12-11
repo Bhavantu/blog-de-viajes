@@ -80,3 +80,4 @@ Elegir tu hospedaje es solo el primer paso. Para organizar las visitas a los aca
 * [Qué hacer en Amed, Bali: snorkel, qué ver y presupuesto](/diario/que-hacer-amed-que-ver-guia-presupuesto/)
 * [Qué ver en Nusa Penida](/diario/que-ver-en-nusa-penida-guia/)
 * [El alma de Bali: cultura, tradiciones y secretos](/diario/bali-rituales-cultura-tradiciones-secretos/)
+* [Surf en Bali y Lombok para principiantes e intermedios: Dreamland, Padang Padang y Gerupuk](/diario/surf-bali-lombok-principiantes/)

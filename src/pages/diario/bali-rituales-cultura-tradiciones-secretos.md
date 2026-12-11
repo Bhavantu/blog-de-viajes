@@ -175,3 +175,4 @@ A diferencia del resto de Indonesia (predominantemente musulmana), más del 86% 
 * [Qué hacer en Amed, Bali: snorkel, qué ver y presupuesto](/diario/que-hacer-amed-que-ver-guia-presupuesto/)
 * [Qué ver en Nusa Penida](/diario/que-ver-en-nusa-penida-guia/)
 * [Dónde quedarse en Nusa Penida](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)
+* [Surf en Bali y Lombok para principiantes e intermedios: Dreamland, Padang Padang y Gerupuk](/diario/surf-bali-lombok-principiantes/)
