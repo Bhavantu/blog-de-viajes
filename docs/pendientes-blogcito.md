@@ -12,6 +12,11 @@ Publicados hoy: surf en Bali y Lombok (PR #158) y clase de cocina balinesa en Ub
 4. **Ubud y Gili Air (PR #154, de Lore):** Ubud en 3 días, Dónde quedarse en Ubud y Dónde quedarse en Gili Air tienen partes "a completar por Lore". Ninguno se publica todavía.
 5. **Bali ya pasa de 8 artículos:** según la guía de estilo, los bloques "Más guías de Bali" deberían mostrar solo los 5 más cercanos y la pilar. Hoy muestran todos. Revisar aparte.
 6. **Fotos de la cámara de Santi** para la ópera y, más adelante, las de snorkel de la GoPro de Amed (`fotos/amed`).
+7. **Cerrar el PR #144** (Docs: pendiente subir pandas, Zhangjiajie y surf): quedó viejo, los tres artículos ya están publicados.
+8. **PR #154 y la clase de cocina:** el PR todavía incluye `clase-de-cocina-balinesa-ubud.md` y sus fotos, que ya están publicadas desde el #160. Cuando Lore avance con Ubud y Gili Air, sacar ese archivo del PR para no duplicarlo. La nota en el comentario del PR para su Claude dice que ya las insertó: no hace falta tocar nada más de ese artículo.
+9. **Traducciones que faltan:** ópera de Sichuan, Ubud en 3 días, Dónde quedarse en Ubud y Dónde quedarse en Gili Air (se hacen cuando cada artículo esté listo).
+10. **Modalidad de pedidos de Lore por PR** (fotos que su Claude no ve): ver `docs/como-trabajamos.md`. Al empezar una sesión, `revisá si Lore mandó algo` = mirar PR, comentarios y ramas nuevas, contar qué pide y esperar el OK de Santi.
+11. **Después de publicar cada artículo:** `npm run indice`, commitear el índice y pasarle a Santi las URLs para Search Console.
 
 ## Para retomar el 16/11/2026
 
