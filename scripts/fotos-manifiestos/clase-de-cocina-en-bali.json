@@ -1,0 +1,61 @@
+{
+  "carpeta": "clase-de-cocina-en-bali",
+  "fotos": [
+    {
+      "original": "IMG_6925.jpg",
+      "sha1": "fd72168b627e35ae5a22d3407bd47cdbb1906e4f",
+      "dhash": "5181767c4ce2b39b",
+      "archivo": "clase-cocina-ubud-cosecha-huerta.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_6928.jpg",
+      "sha1": "e9e5fba7bd13318cec634e1f882329f0d69b612f",
+      "dhash": "8e6c039bb92ce5d9",
+      "archivo": "clase-cocina-ubud-huerta-palmeras.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_6937.jpg",
+      "sha1": "d34af23952fe863e960e6740445d00a88924502f",
+      "dhash": "4c686ac250cc99f1",
+      "archivo": "clase-cocina-ubud-arbol-canela.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_6957.jpg",
+      "sha1": "94d58eda16902f5785af7b8b65beb082f1250256",
+      "dhash": "d16665929a1f3325",
+      "archivo": "clase-cocina-ubud-mortero-bumbu-bali.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_6960.jpg",
+      "sha1": "c8bd98592f2f326e9e8de8e8d18e509f26f357a3",
+      "dhash": "1c1e1996144b1019",
+      "archivo": "clase-cocina-ubud-cortando-verduras.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_6963.jpg",
+      "sha1": "0d0e3fa396536b6f95e88168fd19bc81862d4105",
+      "dhash": "8c3ff39d0f430e78",
+      "archivo": "clase-cocina-ubud-curry-tofu-tempeh.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_6965.jpg",
+      "sha1": "9effaa064bbde58f5fa07ddcce93a7280059a505",
+      "dhash": "74923319251307d6",
+      "archivo": "clase-cocina-ubud-tempeh-friendose.webp",
+      "fecha": "2026-12-11"
+    },
+    {
+      "original": "IMG_6966.jpg",
+      "sha1": "fc118d2ae8c22d9e3a1f58cc131daa909a263b93",
+      "dhash": "4c0e0c043a15ace0",
+      "archivo": "clase-cocina-ubud-mesa-platos.webp",
+      "fecha": "2026-12-11"
+    }
+  ]
+}

@@ -141,7 +141,43 @@ Completado por Lore el 10/12 en el doc de Drive y pasado al archivo.
 - [x] Duración (5 horas), horarios (7:30, 12:30 y 16:00), punto de encuentro (estacionamiento conocido del centro), quién los acompañó (Depi) y cómo reservar. Resuelto el 10/12.
 - [x] Precio: Lore pidió no poner nada, porque hoy figura USD 37 y ella recuerda haber pagado USD 25. Resuelto el 10/12: el artículo no menciona el precio. La guía de Ubud sigue diciendo USD 35: revisar si se actualiza.
 - [x] Qué no gustó: nada, se sacó. Recomendada también para familias con niños.
-- [ ] Fotos: Lore subió unas 40 fotos (HEIF/HEIC) a Drive, `fotos/Clase de cocina en Bali`. Hay que procesarlas con `/fotos Clase de cocina en Bali` en la compu de Santi (rclone) y sumarlas con epígrafes. Hoy usa la foto de la guía de Ubud.
+- [x] Fotos: elegidas y procesadas el 11/12 (8 de las 34 que había en Drive, `fotos/Clase de cocina en Bali`). Ya están en `public/img/diario/`. El resto son repetidas o no suman.
+- [ ] Fotos: insertarlas (con el OK de Lore a epígrafes y ubicación). Todas son verticales, 1440x1920, y van en pares. Propuesta:
+  - **Portada:** `main_image: /img/diario/clase-cocina-ubud-huerta-palmeras.webp` (la huerta con palmeras, sin gente). Reemplaza el collage de hoy. Revisarla en celular y compu.
+  - **Después de "Después nos mostró la huerta orgánica…":** cosecha y árbol de canela (en el cartel se lee el nombre de la granja, Taman Dukuh).
+
+  ```html
+  <div class="post-img-par">
+  <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-cosecha-huerta.webp" alt="Recolectando verdes en la huerta de la granja, en las afueras de Ubud" width="1440" height="1920" loading="lazy"><span class="img-caption">Recolectando verdes en la huerta de la granja, en las afueras de Ubud</span></div>
+  <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-arbol-canela.webp" alt="El árbol de canela (kayu manis) de la granja, cerca de Ubud" width="1440" height="1920" loading="lazy"><span class="img-caption">El árbol de canela (kayu manis) de la granja, cerca de Ubud</span></div>
+  </div>
+  ```
+
+  - **Antes de la lista de platos:** mortero y cortando verduras.
+
+  ```html
+  <div class="post-img-par">
+  <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-mortero-bumbu-bali.webp" alt="Moliendo la pasta de especias en un mortero gigante, en la clase de cocina de Ubud" width="1440" height="1920" loading="lazy"><span class="img-caption">Moliendo la pasta de especias en un mortero gigante, en la clase de cocina de Ubud</span></div>
+  <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-cortando-verduras.webp" alt="Cortando y moliendo ingredientes en la clase de cocina balinesa" width="1440" height="1920" loading="lazy"><span class="img-caption">Cortando y moliendo ingredientes en la clase de cocina balinesa</span></div>
+  </div>
+  ```
+
+  - **Después de la lista de platos:** los dos platos en el fuego.
+
+  ```html
+  <div class="post-img-par">
+  <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-curry-tofu-tempeh.webp" alt="Tempeh y tofu a fuego lento en leche de coco" width="1440" height="1920" loading="lazy"><span class="img-caption">Tempeh y tofu a fuego lento en leche de coco</span></div>
+  <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-tempeh-friendose.webp" alt="Tempeh friéndose para el tempeh asam manis" width="1440" height="1920" loading="lazy"><span class="img-caption">Tempeh friéndose para el tempeh asam manis</span></div>
+  </div>
+  ```
+
+  - **Después de "Cuando llegó el momento de comer…":** la mesa servida, sola. Reemplaza el collage (`clase-de-cocina-balinesa-en-granja-orgánica.webp`), que sigue en la guía de Ubud.
+
+  ```html
+  <div class="post-img-box img-completo img-centro"><img src="/img/diario/clase-cocina-ubud-mesa-platos.webp" alt="La mesa con los platos que cocinamos en la granja, en Ubud" width="1440" height="1920" loading="lazy"><span class="img-caption">La mesa con los platos que cocinamos en la granja, en Ubud</span></div>
+  ```
+
+  - Confirmar con Lore: que lo del mortero sea el bumbu bali y que los platos del fuego sean los que dice el epígrafe.
 - [x] Menú cocinado (10/12): se sumó la lista de platos; el arroz negro no lo cocinaron (se lo explicaron); pisang goreng no está porque Lore no está segura. Se sacó la frase de que el equipo ayuda con el fuego. Precio: unos USD 37 por persona, aproximado.
 
 ### Dónde quedarse en Gili Air (`src/pages/diario/donde-quedarse-gili-air.md`, borrador del 10/12/2026)
