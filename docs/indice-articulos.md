@@ -2,7 +2,7 @@
 
 Generado automáticamente por `scripts/indice-articulos.mjs` antes de cada build (o con `npm run indice`). No se edita a mano. Los artículos completos están en `src/pages/diario/` (español) y `src/pages/en/journal/` (inglés).
 
-Publicados: 24 en español y 24 en inglés.
+Publicados: 25 en español y 25 en inglés.
 
 ## Nueva Zelanda (9)
 
@@ -18,10 +18,11 @@ Publicados: 24 en español y 24 en inglés.
 | ¿Qué es Aotearoa? Significado, Historia y Cultura Maorí en Nueva Zelanda | /diario/aotearoa-historia-cultura-maori-nueva-zelanda/ | contexto y cultura | 2026-04-27 | /en/journal/what-is-aotearoa-maori-culture-new-zealand/ |
 | Itinerario de 12 días por la Costa Oeste de Nueva Zelanda: Roadtrip de Picton a Milford Sound | /diario/ruta-nueva-zelanda-isla-sur-12-dias/ | guia de viaje | 2026-03-06 | /en/journal/roadtrip-new-zealand-west-coast-12-days/ |
 
-## Indonesia (8)
+## Indonesia (9)
 
 | Título | URL | Categoría | Fecha | Inglés |
 |---|---|---|---|---|
+| Clase de cocina balinesa en Ubud: nuestra experiencia en una granja ecológica | /diario/clase-de-cocina-balinesa-ubud/ | guia de viaje | 2026-12-11 | /en/journal/balinese-cooking-class-ubud/ |
 | Surf en Bali y Lombok para principiantes e intermedios: Dreamland, Padang Padang y Gerupuk | /diario/surf-bali-lombok-principiantes/ | guia de viaje | 2026-12-10 | /en/journal/surf-bali-lombok-beginners/ |
 | Guía de viaje a Bali 2026: Consejos, zonas, transporte y gastronomía | /diario/viajar-a-bali/ | guia de viaje | 2026-09-05 | /en/journal/travel-to-bali/ |
 | ¿Vale la pena viajar a Bali? Lo que nos gustó y lo que no | /diario/viajar-a-bali-opinion-experiencia-real/ | guia de viaje | 2026-08-26 | /en/journal/is-bali-worth-visiting/ |
