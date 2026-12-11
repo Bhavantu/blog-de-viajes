@@ -124,6 +124,19 @@ Pasado al repo el 11/12 desde el borrador de Lore en Claude Docs (Lore ya hizo t
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
 - [ ] Al publicar: sumarlo a "Más guías de China" de Kunming, Furongzhen, Zhangjiajie y pandas (ES y EN), `npm run indice`, indexación en Search Console y traducción al inglés.
 
+### Ópera de Sichuan (`src/pages/diario/opera-de-sichuan-chengdu.md`, rama `borrador-opera-de-sichuan-chengdu`)
+
+- [x] **Publicado en español el 12/12 (PR #159) como estaba,** por pedido de Santi, para que empiece a posicionar.
+- [ ] **Mejorar la ópera, ya publicada (pedido de Santi, 11/12):** Santi va a pasar fotos de su cámara (mejor calidad que las del celular y capturas de video que hay hoy) para reemplazar las actuales, y la portada se rehace con una de ellas. Lore: si querés que se mejore algo del texto, anotalo acá.
+- [x] Fotos y portada (11/12): elegidas por Santi/Claude de las 14 de Drive (`fotos/Opera de sichuan`) y puestas en su lugar: escenario (cantante), tetera de pico largo + té en gaiwan (par), sombras con las manos, plumas de faisán, títere con cintas, cambio de máscaras y carteles de la escalera. Portada: recorte de la foto del cambio de máscaras (máscara de panda). Lore: confirmar que la foto de los carteles es la entrada del teatro y que el títere con cintas es del número de títeres de varilla. No se usó la foto de los músicos (parece el escenario de la calle peatonal, no la función) ni las de Lore en la mesa.
+- [x] Corregido: la primera frase decía "la ópera china" y el artículo habla de la ópera de Sichuan; el link de Shu Feng Ya Yun llevaba a un tour en bicicleta por Pekín (se sacó el link y queda el nombre).
+- [x] Epígrafes confirmados por Lore (10/12): la foto de los carteles es la entrada del teatro y el títere con cintas es del número de títeres de varilla. También le parece bien el resto de los cambios de Santi.
+- [ ] Link de Shu Feng Ya Yun: el link de GetYourGuide que se sacó (`/chengdu-l1697/tour-en-bicicleta-de-3-horas-por-pekin-despues-del-anochecer-t14788/`) sí es la entrada a Shu Feng Ya Yun: el slug dice "bicicleta por Pekín", pero la página es la de la ópera (visto el 10/12). Lore lo charla con Santi y cree que lo deja.
+- [ ] Fuente de las 454 casas de té de 1909 y las "más de 20.000" de hoy: las dos cifras salen de una nota de Xinhua publicada en People's Daily Online (10/6/2024): https://en.people.cn/n3/2024/0610/c90000-20179675.html. Falta que Lore decida si se cita.
+- [ ] Link a "Qué ver en Chengdu" cuando se publique (en "Cómo llegar" y en "Más guías de China").
+- [ ] Sumar este artículo a "Más guías de China" de los demás artículos de China.
+- [ ] Versión en inglés.
+
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 
 1. **Voseo con tilde.** "Podés", "tenés", "te quedás", "llegás". "Podes" sin tilde y "te quedas" son errores. El subjuntivo con forma de tú ("acuerdes", "debas") está bien y no se corrige.

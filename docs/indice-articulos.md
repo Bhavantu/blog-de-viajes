@@ -2,7 +2,7 @@
 
 Generado automáticamente por `scripts/indice-articulos.mjs` antes de cada build (o con `npm run indice`). No se edita a mano. Los artículos completos están en `src/pages/diario/` (español) y `src/pages/en/journal/` (inglés).
 
-Publicados: 25 en español y 25 en inglés.
+Publicados: 26 en español y 25 en inglés.
 
 ## Nueva Zelanda (9)
 
@@ -32,10 +32,11 @@ Publicados: 25 en español y 25 en inglés.
 | Qué hacer en Ubud, Bali: qué ver, zonas y consejos. Guía 2026 | /diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/ | guia de viaje | 2026-07-22 | /en/journal/what-to-do-ubud-bali-tips-and-guide/ |
 | Qué hacer en Amed, Bali: snorkel, qué ver y presupuesto (15 días) 2026 | /diario/que-hacer-amed-que-ver-guia-presupuesto/ | guia de viaje | 2026-07-21 | /en/journal/what-to-do-amed-bali-real-guide-budget/ |
 
-## China (4)
+## China (5)
 
 | Título | URL | Categoría | Fecha | Inglés |
 |---|---|---|---|---|
+| Ópera de Sichuan en Chengdu: qué ves en una función en una casa de té | /diario/opera-de-sichuan-chengdu/ | contexto y cultura | 2026-12-11 | falta |
 | Pandas en Chengdu: entradas, horarios y consejos para la visita | /diario/pandas-chengdu/ | guia de viaje | 2026-12-09 | /en/journal/chengdu-panda-base/ |
 | Qué ver en Zhangjiajie: cuántos días, entradas y rutas | /diario/zhangjiajie-que-ver/ | guia de viaje | 2026-12-08 | /en/journal/what-to-see-zhangjiajie/ |
 | Furongzhen: qué ver, cómo llegar y shows 2026 | /diario/furongzhen-que-ver/ | guia de viaje | 2026-11-11 | /en/journal/what-to-see-furongzhen/ |
