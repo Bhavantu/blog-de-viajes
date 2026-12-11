@@ -100,6 +100,8 @@ Sin duda, una de las experiencias que más disfrutamos durante nuestro viaje por
 
 Nos acompañó una chica local súper amable a lo largo de toda la clase. Elegimos la opción de la tarde y tuvimos la suerte de ser los únicos del grupo en esa sesión, lo que convirtió el taller en una cena romántica privada dentro de una construcción tradicional balinesa. Durante la actividad, cosechamos vegetales del huerto, aprendimos a preparar y degustamos 6 platos vegetarianos de la gastronomía balinesa (pueden ser con carne) que ciertamente dejaron la vara culinaria muy alta. Además, en la mañana incluye una visita al mercado local. Es una actividad muy auténtica y divertida fuera de las rutas masivas de Ubud, que recomendamos al 100%. Podés reservar con antelación [acá.](https://www.getyourguide.com/es-es/bali-l347/clase-de-cocina-balinesa-en-una-granja-ecologica-t101019/)
 
+Contamos el día completo, con los platos y los datos para reservar, en [nuestra clase de cocina balinesa en una granja ecológica](/diario/clase-de-cocina-balinesa-ubud/).
+
 - - -
 
 ## 4. La experiencia del café y el polémico Kopi Luwak: el café más caro del mundo
@@ -344,3 +346,4 @@ Desde ya ¡gracias por leer y buenos viajes!
 * [Dónde quedarse en Nusa Penida](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)
 * [El alma de Bali: cultura, tradiciones y secretos](/diario/bali-rituales-cultura-tradiciones-secretos/)
 * [Surf en Bali y Lombok para principiantes e intermedios: Dreamland, Padang Padang y Gerupuk](/diario/surf-bali-lombok-principiantes/)
+* [Clase de cocina balinesa en Ubud: nuestra experiencia en una granja ecológica](/diario/clase-de-cocina-balinesa-ubud/)

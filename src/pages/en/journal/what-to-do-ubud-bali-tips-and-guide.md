@@ -99,6 +99,8 @@ Without a doubt, one of the experiences we enjoyed most during our trip through 
 
 A super friendly local girl accompanied us throughout the class. We chose the afternoon option and were lucky to be the only ones in the group for that session, which turned the class into a private romantic dinner inside a traditional Balinese building. During the activity, we harvested vegetables from the garden, learned to prepare and tasted 6 vegetarian dishes of Balinese cuisine (they can be made with meat) that certainly set the culinary bar very high. In addition, the morning option includes a visit to the local market. It's a very authentic and fun activity away from Ubud's mass-tourism routes, which we recommend 100%. You can book in advance [here.](https://www.getyourguide.com/es-es/bali-l347/clase-de-cocina-balinesa-en-una-granja-ecologica-t101019/)
 
+We tell the whole day, with the dishes and the booking details, in [our Balinese cooking class at an organic farm](/en/journal/balinese-cooking-class-ubud/).
+
 - - -
 
 ## 4. The coffee experience and the controversial Kopi Luwak: the world's most expensive coffee
@@ -342,3 +344,4 @@ Thanks for reading, and happy travels!
 * [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
 * [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)
 * [Surfing in Bali and Lombok for Beginners and Intermediates: Dreamland, Padang Padang and Gerupuk](/en/journal/surf-bali-lombok-beginners/)
+* [Balinese Cooking Class in Ubud: Our Experience at an Organic Farm](/en/journal/balinese-cooking-class-ubud/)

@@ -338,3 +338,4 @@ Usar algunas palabras locales es un gesto de cortesía y respeto apreciado por l
 * [Dónde quedarse en Nusa Penida](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)
 * [El alma de Bali: cultura, tradiciones y secretos](/diario/bali-rituales-cultura-tradiciones-secretos/)
 * [Surf en Bali y Lombok para principiantes e intermedios: Dreamland, Padang Padang y Gerupuk](/diario/surf-bali-lombok-principiantes/)
+* [Clase de cocina balinesa en Ubud: nuestra experiencia en una granja ecológica](/diario/clase-de-cocina-balinesa-ubud/)
