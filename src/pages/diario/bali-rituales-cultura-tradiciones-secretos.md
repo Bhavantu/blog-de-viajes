@@ -167,13 +167,11 @@ A diferencia del resto de Indonesia (predominantemente musulmana), más del 86% 
 
 - - -
 
-## ¿Planeando tu ruta por Bali? Podría interesarte también:
+## Más guías de Bali
 
-Si querés seguir organizando tu viaje por la isla y combinar la experiencia cultural con destinos costeros y prácticos, no te pierdas nuestras guías recomendadas:
-
-* 🌿 **[Qué hacer en Ubud: Guía completa de cultura, templos y costos](/diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/)**\
-  *Descubrí la capital cultural de Bali, sus arrozales en terrazas, cascadas y espectáculos de danza tradicional.*
-* 🌊 **[Amed, Bali: Guía real de slow travel, esnórquel y presupuesto 2026](/diario/que-hacer-amed-que-ver-guia-presupuesto/)**\
-  *Conocé el pueblo pesquero de la costa este, sus playas de arena negra y el mejor esnórquel de la isla.*
-* 🛵 **[Viajar a Bali en 2026: Requisitos, transporte y zonas para quedarse](/diario/viajar-a-bali/)**\
-  *La guía práctica con todo lo que necesitás saber sobre visados, cómo moverte y consejos para antes de aterrizar.*
+* [Guía de viaje a Bali: consejos, zonas, transporte y gastronomía](/diario/viajar-a-bali/)
+* [¿Vale la pena viajar a Bali? Lo que nos gustó y lo que no](/diario/viajar-a-bali-opinion-experiencia-real/)
+* [Qué hacer en Ubud, Bali: qué ver, zonas y consejos](/diario/que-hacer-ubud-bali-que-ver-zonas-consejos-guia/)
+* [Qué hacer en Amed, Bali: snorkel, qué ver y presupuesto](/diario/que-hacer-amed-que-ver-guia-presupuesto/)
+* [Qué ver en Nusa Penida](/diario/que-ver-en-nusa-penida-guia/)
+* [Dónde quedarse en Nusa Penida](/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/)

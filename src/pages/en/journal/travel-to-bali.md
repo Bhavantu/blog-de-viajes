@@ -325,3 +325,12 @@ Using a few local greetings goes a long way and is always appreciated by residen
 * ⏱️ **Build in schedule buffers:** Island life moves at its own pace; day trips and transfers routinely take longer than estimated.
 * 🚗 **Leave early:** Traffic can bottleneck unexpectedly due to roadworks, religious processions, or congestion—especially when heading to the airport.
 * 😊 **Keep interactions warm and light:** In busy tourist areas, you'll encounter nonstop offers for tours, taxis, or souvenirs. A polite *"No, thank you"* (*Suksma*) paired with a smile is all you need to keep moving comfortably.
+
+## More Bali guides
+
+* [Is Bali worth visiting? What we loved and what we didn't](/en/journal/is-bali-worth-visiting/)
+* [What to do in Ubud, Bali: what to see, areas and tips](/en/journal/what-to-do-ubud-bali-tips-and-guide/)
+* [What to do in Amed, Bali: snorkeling, what to see and budget](/en/journal/what-to-do-amed-bali-real-guide-budget/)
+* [What to see in Nusa Penida](/en/journal/what-to-see-nusa-penida/)
+* [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
+* [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)
