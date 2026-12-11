@@ -335,3 +335,4 @@ Using a few local greetings goes a long way and is always appreciated by residen
 * [Where to stay in Nusa Penida](/en/journal/where-to-stay-nusa-penida-what-to-do/)
 * [The soul of Bali: culture, traditions and secrets](/en/journal/bali-culture-traditions-and-secrets/)
 * [Surfing in Bali and Lombok for Beginners and Intermediates: Dreamland, Padang Padang and Gerupuk](/en/journal/surf-bali-lombok-beginners/)
+* [Balinese Cooking Class in Ubud: Our Experience at an Organic Farm](/en/journal/balinese-cooking-class-ubud/)
