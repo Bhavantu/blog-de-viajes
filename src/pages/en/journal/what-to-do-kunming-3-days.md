@@ -19,9 +19,9 @@ This guide is part of our 20-day route through China, from south to center. Kunm
 | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Budget ⭐⭐⭐ | [Yunyiduo Hotel (we stayed here)](https://www.agoda.com/accom/property?propertyId=92432978) |
 | Mid-range ⭐⭐⭐     | [Kunming Pillowstone Woyun Boutique Hotel](https://www.trip.com/t/Ij7WGC6IzW2) (we did not stay) |
-| Comfort ⭐⭐⭐⭐  | [Kunming Green Lake](https://www.trip.com/t/fub4oa6M0X2) (we did not stay) |
+| Comfort ⭐⭐⭐⭐  | [Orange Hotel (Kunming Green Lake)](https://www.trip.com/t/fub4oa6M0X2) (we did not stay) |
 
-The activity we liked the most: the Yunnan Ethnic Village, to understand the province's diversity in a single afternoon. [Book the experience here, transfer included.](https://www.trip.com/travel-guide/attraction/kunming/yunnan-nationalities-village-75906?poiType=3&curr=USD&locale=en-XX&scene=ticket)
+The activity we liked the most: the Yunnan Ethnic Village, to understand the province's diversity in a single afternoon. [Book the experience here, transfer included.](https://www.trip.com/travel-guide/attraction/kunming/yunnan-nationalities-village-75906?poiType=3&curr=USD&locale=en-XX&scene=ticket&Allianceid=10608683&SID=331480759)
 🧡 Some links in this article are affiliate links: if you book through them, we receive a small commission at no extra cost to you. Where possible, we also leave you the free or local alternative.
 
 ## Our Experience in Kunming
@@ -59,7 +59,7 @@ Still, to be honest: it is a site designed for visitors and not the real life of
 A side anecdote: there were many little stalls, both inside and outside the Ethnic Village, offering to dress you up in the costumes of the different ethnic groups. I, Lore, wanted to try one on and asked around in several places, but in the end I did not do it. Later, in Furongzhen, I did get up the courage to wear traditional Miao clothing: I tell the story in the [Furongzhen guide](/en/journal/what-to-see-furongzhen/).
 
 * Location: 1310 Dianchi Road, Xishan District, Kunming.
-* Admission: 90 CNY (about USD 13.41 or EUR 12.06) at the gate. [Book the experience with transfer included from the city center here.](https://www.trip.com/travel-guide/attraction/kunming/yunnan-nationalities-village-75906?poiType=3&curr=USD&locale=en-XX&scene=ticket) The night show is paid separately.
+* Admission: 90 CNY (about USD 13.41 or EUR 12.06) at the gate. [Book the experience with transfer included from the city center here.](https://www.trip.com/travel-guide/attraction/kunming/yunnan-nationalities-village-75906?poiType=3&curr=USD&locale=en-XX&scene=ticket&Allianceid=10608683&SID=331480759) The night show is paid separately.
 * Hours: from 9:00 to 18:00, with last entry around 16:30. It is quite large, so ideally you should dedicate a whole day to it.
 * How to get there: there is no metro station at the entrance. We left from the hotel, next to Dashuying station (lines 3 and 4), took the metro and walked the last stretch: it did not feel heavy. On the way back, already tired, we took a DiDi. If you do not want to walk, you can combine the metro with one of the buses that stop at the Yunnan Ethnic Village station (for example the 24, the 44 or the 73), or go straight by DiDi. Plan the route on Amap or Baidu Maps, which work better than Google Maps in China.
 * Best time: in the morning, to enjoy it without the heat, or in the afternoon, after noon, to see the shows.
@@ -123,7 +123,7 @@ We did not experience it, but it is a must-see in Kunming, so here is the inform
 ### Shilin Stone Forest
 
 One of the most popular excursions from Kunming, a UNESCO World Heritage Site and home of the Sani people (a Yi group). Admission is around 130 to 175 CNY depending on the season (about USD 19.37 to 26.08 or EUR 17.42 to 23.45) and the train from Kunming South station to Shilin West takes about 30 minutes.
-We are leaving this recommended option, which includes park admission in a 15-person tour with transfers included from central Kunming. [Book your tour here](https://www.trip.com/things-to-do/detail/86414174?locale=en-XX&curr=USD)
+We are leaving this recommended option, which includes park admission in a 15-person tour with transfers included from central Kunming. [Book your tour here](https://www.trip.com/things-to-do/detail/86414174?locale=en-XX&curr=USD&Allianceid=10608683&SID=331480759)
 In our case we chose not to do it because we traveled during Golden Week: domestic tourism was massive and we decided to leave it for the next trip.
 
 ## Beyond Kunming: Deep Yunnan, Dali, Lijiang and Shangri-La
@@ -141,7 +141,7 @@ The classic Yunnan route goes from south to north, from Kunming to Dali, Lijiang
 
 | Item                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | CNY        | USD   | EUR   | Notes                                                                                                                          |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ----- | ----- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| [Yunnan Ethnic Village admission](https://www.trip.com/travel-guide/attraction/kunming/yunnan-nationalities-village-75906?poiType=3&curr=USD&locale=en-XX&scene=ticket) | 90         | 13.41 | 12.06 | General daytime admission (night admission costs 50 CNY); the "Call of the Plateau" show is paid separately (150 CNY regular, 220 CNY VIP) |
+| [Yunnan Ethnic Village admission](https://www.trip.com/travel-guide/attraction/kunming/yunnan-nationalities-village-75906?poiType=3&curr=USD&locale=en-XX&scene=ticket&Allianceid=10608683&SID=331480759) | 90         | 13.41 | 12.06 | General daytime admission (night admission costs 50 CNY); the "Call of the Plateau" show is paid separately (150 CNY regular, 220 CNY VIP) |
 | Yuantong Temple admission | 6          | 0.89  | 0.80  | Per person, incense included; open from 8:00 to 17:00 |
 | Plate of noodles or local food | 25         | 3.73  | 3.35  | Average |
 | [Train Nanning to Kunming](https://www.trip.com/t/ol3P9OfH0X2) | 313 approx. | 46.64 | 41.94 | Costs vary by duration and station |

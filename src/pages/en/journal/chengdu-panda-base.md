@@ -22,35 +22,35 @@ We went in October 2026, arrived at 8:00 in the morning and went in through the 
 - **What we recommend most:** arrive at opening time and go in through the west gate. Early in the morning the pandas are more active and there are fewer people.
 - **How long:** between 3 and 4 hours for the main areas; we stayed about 6 and saw almost everything.
 - **Shuttle bus:** the grounds are big and it's worth making the most of the hours when the pandas are active, so we added the electric cart that goes around the park. It costs 30 CNY (USD 4.47 / EUR 3.90) and you can ride it as many times as you like during the day.
-- **Ticket:** 55 CNY; we paid USD 8.21 per person [online](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342).
+- **Ticket:** 55 CNY; we paid USD 8.21 per person [online](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342?Allianceid=10608683&SID=331480759).
 
 <div style="background: #fbf9f4; border: 2px solid #006d77; border-radius: 14px; padding: 1.1rem 1.2rem 0.8rem; margin: 2rem 0; font-family: var(--font-main, sans-serif);">
 <h3 style="margin: 0 0 0.4rem 0; font-family: var(--font-display, Georgia, serif); font-size: 1.2rem; color: #1c2d37; font-weight: 600;">Where to stay in Chengdu</h3>
 <div style="padding: 0.55rem 0;">
 <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem 0.75rem; flex-wrap: wrap;">
 <div style="flex: 1 1 15rem; min-width: 0;">
-<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/chengdu-hotel-detail-2337988/poshpacker-chengdu-flipflop-hostel/" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">POSHPACKER Flipflop Hostel</a><span style="background: #fef3c7; color: #92400e; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Near Chunxi Road</span></div>
+<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/chengdu-hotel-detail-2337988/poshpacker-chengdu-flipflop-hostel/?Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">POSHPACKER Flipflop Hostel</a><span style="background: #fef3c7; color: #92400e; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Near Chunxi Road</span></div>
 <p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">Budget.</strong> Hostel with private rooms, steps from Chunxi Road metro station. From about 107 CNY (USD 16 / EUR 14) a night.</p>
 </div>
-<a href="https://www.trip.com/hotels/chengdu-hotel-detail-2337988/poshpacker-chengdu-flipflop-hostel/" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">See accommodation &rarr;</a>
+<a href="https://www.trip.com/hotels/chengdu-hotel-detail-2337988/poshpacker-chengdu-flipflop-hostel/?Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">See accommodation &rarr;</a>
 </div>
 </div>
 <div style="padding: 0.55rem 0; border-top: 1px solid #e7e2d8;">
 <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem 0.75rem; flex-wrap: wrap;">
 <div style="flex: 1 1 15rem; min-width: 0;">
-<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/detail/?cityEnName=Chengdu&amp;cityId=28&amp;hotelId=123088162" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Xiyue · Guanyu High-Rise Hotel</a><span style="background: #e0f2fe; color: #075985; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Near Wenshu Temple</span></div>
+<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/detail/?cityEnName=Chengdu&amp;cityId=28&amp;hotelId=123088162&amp;Allianceid=10608683&amp;SID=331480759" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Xiyue · Guanyu High-Rise Hotel</a><span style="background: #e0f2fe; color: #075985; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Near Wenshu Temple</span></div>
 <p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">Mid-range.</strong> On the 26th floor, with city views and a projector, fridge and washing machine in every room; Luomashi metro station (lines 1 and 4) is about 500 metres away. From about 134 CNY (USD 20 / EUR 17) a night.</p>
 </div>
-<a href="https://www.trip.com/hotels/detail/?cityEnName=Chengdu&amp;cityId=28&amp;hotelId=123088162" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">See accommodation &rarr;</a>
+<a href="https://www.trip.com/hotels/detail/?cityEnName=Chengdu&amp;cityId=28&amp;hotelId=123088162&amp;Allianceid=10608683&amp;SID=331480759" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">See accommodation &rarr;</a>
 </div>
 </div>
 <div style="padding: 0.55rem 0; border-top: 1px solid #e7e2d8;">
 <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem 0.75rem; flex-wrap: wrap;">
 <div style="flex: 1 1 15rem; min-width: 0;">
-<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/chengdu-hotel-detail-63353645/yaduo-hotel-kuanzhaixiangzi-chengdu/" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Atour Hotel Kuanzhai Alley</a><span style="background: #ede9fe; color: #5b21b6; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Kuanzhai Alley</span></div>
+<div style="display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; min-width: 0;"><a href="https://www.trip.com/hotels/chengdu-hotel-detail-63353645/yaduo-hotel-kuanzhaixiangzi-chengdu/?Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="color: #222; font-size: 0.95rem; font-weight: bold; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">Atour Hotel Kuanzhai Alley</a><span style="background: #ede9fe; color: #5b21b6; font-size: 0.68rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; white-space: nowrap;">Kuanzhai Alley</span></div>
 <p style="margin: 0.15rem 0 0 0; font-size: 0.82rem; line-height: 1.4; color: #666;"><strong style="color: #006d77;">High-end.</strong> Four-star hotel about 500 metres from the Kuanzhai alleys and People's Park, with a metro station at People's Park (line 2). From about 443 CNY (USD 66 / EUR 58) a night.</p>
 </div>
-<a href="https://www.trip.com/hotels/chengdu-hotel-detail-63353645/yaduo-hotel-kuanzhaixiangzi-chengdu/" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">See accommodation &rarr;</a>
+<a href="https://www.trip.com/hotels/chengdu-hotel-detail-63353645/yaduo-hotel-kuanzhaixiangzi-chengdu/?Allianceid=10608683&SID=331480759" target="_blank" rel="noopener" style="flex-shrink: 0; white-space: nowrap; color: #006d77 !important; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 0.65rem; border-radius: 6px; border: 1px solid #006d77; text-decoration: none !important; box-shadow: none !important; background-image: none !important;">See accommodation &rarr;</a>
 </div>
 </div>
 <p style="margin: 0.5rem 0 0 0; padding-top: 0.6rem; border-top: 1px dashed #d6cec0; text-align: center; font-size: 0.78rem; color: #736b63;">Prices from December 2026. Booking through these links helps us keep the blog independent and free of intrusive ads. 🧡</p>
@@ -110,7 +110,7 @@ The base has two gates, the west gate and the south gate, several kilometres apa
 
 ## Tickets and opening hours
 
-- **Price:** 55 CNY. We bought ours on [Trip.com](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342) two days in advance, for the morning slot, and paid USD 16.42 for the two of us (USD 8.21 per person). The base also sells tickets through its official WeChat account.
+- **Price:** 55 CNY. We bought ours on [Trip.com](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342?Allianceid=10608683&SID=331480759) two days in advance, for the morning slot, and paid USD 16.42 for the two of us (USD 8.21 per person). The base also sells tickets through its official WeChat account.
 - **Time slots:** tickets are for the morning (from opening until 12:00) or the afternoon (from 12:00 until last entry), and are valid for a single entry.
 - **Shuttle bus:** paid separately, at the entrance or online; it costs 30 CNY (USD 4.47 / EUR 3.90) and can be used as much as you like during the day. It connects the west gate with the south gate, with stops at the main enclosures.
 - **Opening hours:** 7:30 to 18:00 from March to October and 8:00 to 17:30 from November to February.
@@ -119,7 +119,7 @@ The base has two gates, the west gate and the south gate, several kilometres apa
 
 | Item | CNY | USD | EUR |
 | --- | --- | --- | --- |
-| [Ticket](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342) | 55 | 8.21 | 7.14 |
+| [Ticket](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342?Allianceid=10608683&SID=331480759) | 55 | 8.21 | 7.14 |
 | Shuttle bus | 30 | 4.47 | 3.90 |
 | DiDi from the centre | 33.40 | 4.98 | 4.34 |
 | **Total per person (ticket and bus; DiDi not included)** | **85** | **12.68** | **11.04** |

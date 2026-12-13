@@ -201,7 +201,8 @@ const urlOriginal = currentLang === 'en' && frontmatter?.archivo_original ? `/di
     <script is:inline>
       (function (s, t, a, y, twenty, two) {
         s.Stay22 = s.Stay22 || {};
-        s.Stay22.params = { lmaID: '6a4493ddc151746f75b251a1' };
+        // Trip.com queda afuera: Stay22 le cambia el ID de afiliado y los trenes, entradas y tours no nos pagan por ahí.
+        s.Stay22.params = { lmaID: '6a4493ddc151746f75b251a1', excludes: 'trip' };
         twenty = t.createElement(a);
         two = t.getElementsByTagName(a)[0];
         twenty.async = 1;
