@@ -120,7 +120,18 @@ A good route is to visit **Du Fu Thatched Cottage** and then **Wuhou Shrine** wi
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-templo-wuhou-entrada.webp" alt="The entrance to Wuhou Shrine, in Chengdu" width="1920" height="1080" loading="lazy"><span class="img-caption">The entrance to Wuhou Shrine, in Chengdu</span></div>
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-jinli-faroles.webp" alt="Red lanterns on Jinli Ancient Street, next to Wuhou Shrine" width="1920" height="1280" loading="lazy"><span class="img-caption">Red lanterns on Jinli Ancient Street, next to Wuhou Shrine</span></div>
+
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-jinli-cintas-deseos.webp" alt="Red wishing ribbons in the park between Jinli and Wuhou Shrine" width="1285" height="1920" loading="lazy"><span class="img-caption">Red wishing ribbons in the park between Jinli and Wuhou Shrine</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-lore-flores-jinli.webp" alt="Lore among flowers and wishing ribbons, near Wuhou Shrine" width="1280" height="1920" loading="lazy"><span class="img-caption">Lore among flowers and wishing ribbons, near Wuhou Shrine</span></div>
+</div>
+
 Walking around the park next to Jinli, something happened that we didn't expect: a boy of about 4 and his mum came over to talk to us. It was a "3-question challenge" about China, so he could practise his English. It was really fun and adorable; at the end, the boy gave me a keyring shaped like a persimmon, a typical fruit in China and in the region. It was one of the loveliest moments of the trip and one of many encounters with people that made us love China.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-nino-regalo-jinli.webp" alt="The boy from the "3-question challenge" gives Lore the persimmon keyring, in the park next to Jinli" width="1920" height="1280" loading="lazy"><span class="img-caption">The boy from the "3-question challenge" gives Lore the persimmon keyring, in the park next to Jinli</span></div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-lore-llavero-caqui.webp" alt="Lore with the persimmon keyring, by the lake in the park next to Jinli" width="1920" height="1280" loading="lazy"><span class="img-caption">Lore with the persimmon keyring, by the lake in the park next to Jinli</span></div>
 
 ### 6. Sichuan opera, Wenshu Monastery and Wenshufang (day 3)
 
@@ -131,20 +142,21 @@ We spent the afternoon around **Wenshu Monastery**, a Buddhist monastery that da
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-wenshufang-atardecer.webp" alt="Wenshufang at dusk, in Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Wenshufang at dusk, in Chengdu</span></div>
 </div>
 
-On one of those streets, in the afternoon, we came across a free open-air show: three young women dressed in hanfu, traditional Chinese clothing, played classical instruments on a small stage with tiled roofs and red lanterns. One played the pipa (a lute), another the erhu (the two-string Chinese "violin") and the third the guzheng (a zither).
+On one of those streets, in the afternoon, we came across a free open-air show: four young women dressed in hanfu, traditional Chinese clothing, played classical instruments on a small stage with tiled roofs and red lanterns. One played the bamboo flute (dizi), another the pipa (a lute), another the erhu (the two-string Chinese "violin") and the fourth the guzheng (a zither).
 
-<div class="post-img-par">
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-musicas-hanfu-wenshufang.webp" alt="Three musicians in hanfu on an open-air stage in Wenshufang, Chengdu" width="1082" height="1920" loading="lazy"><span class="img-caption">Three musicians in hanfu on an open-air stage in Wenshufang, Chengdu</span></div>
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-su-shan-miansushi.webp" alt="The entrance to Su Shan Miansushi, our favourite vegetarian restaurant, near Wenshu Monastery" width="1080" height="1920" loading="lazy"><span class="img-caption">The entrance to Su Shan Miansushi, our favourite vegetarian restaurant, near Wenshu Monastery</span></div>
-</div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-musicas-plaza-wenshufang.webp" alt="Musicians in hanfu on the open-air stage in Wenshufang, opposite the opera" width="1920" height="1280" loading="lazy"><span class="img-caption">Musicians in hanfu on the open-air stage in Wenshufang, opposite the opera</span></div>
 
 Right there is our favourite vegetarian restaurant of the whole trip: **Su Shan Miansushi** (素山面素食), on Lengjia'an street, a few steps from Wenshu Monastery metro station. It's open from 8:00 to 21:00 and a meal costs about 14 CNY (USD 2.09 / EUR 1.82) per person.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-su-shan-miansushi.webp" alt="The entrance to Su Shan Miansushi, our favourite vegetarian restaurant, near Wenshu Monastery" width="1080" height="1920" loading="lazy"><span class="img-caption">The entrance to Su Shan Miansushi, our favourite vegetarian restaurant, near Wenshu Monastery</span></div>
 
 And at night, in the same area, there's the opera.
 
 Something we discovered on the trip is that this city has lots of theatres recreating the old teahouses, where cultural shows were put on, such as shadow play, face-changing, singing, rod puppets, fire shows and a few more; some even do ear cleaning live.
 
 The show lasted 70 minutes and we saw lots of acts. They even served us tea with the classic Sichuan teapot: a teapot with a 1 m long spout, poured from a distance, into the classic lidded bowl.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-opera-tetera-pico-largo.webp" alt="The long-spout teapot act at the Sichuan opera show" width="1920" height="1083" loading="lazy"><span class="img-caption">The long-spout teapot act at the Sichuan opera show</span></div>
 
 <div class="post-img-par">
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-cambio-mascaras.webp" alt="Face-changing at the Sichuan opera, in Chengdu" width="1079" height="1920" loading="lazy"><span class="img-caption">Face-changing at the Sichuan opera, in Chengdu</span></div>
@@ -165,6 +177,8 @@ It's a mountain on the outskirts of Chengdu where temples were built following t
 
 Inside many Taoist temples you'll see three seated statues side by side: they are the Three Pure Ones (Sanqing), the highest deities of Taoism. Qingcheng is said to be the cradle of the religion because in the Cave of the Celestial Master (Tianshi Dong) Zhang Daoling preached and formed the first organised Taoist community. At the temple entrances, people light incense sticks, hold them with both hands at forehead height, bow and place them in the burner.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-velas.webp" alt="Red offering candles at a temple on Mount Qingcheng" width="1920" height="1280" loading="lazy"><span class="img-caption">Red offering candles at a temple on Mount Qingcheng</span></div>
+
 <div class="post-img-par">
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-entrada.webp" alt="The main entrance to Mount Qingcheng" width="1080" height="1920" loading="lazy"><span class="img-caption">The main entrance to Mount Qingcheng</span></div>
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-sendero.webp" alt="A stepped path through the forest on Mount Qingcheng" width="1080" height="1920" loading="lazy"><span class="img-caption">A stepped path through the forest on Mount Qingcheng</span></div>
@@ -178,7 +192,9 @@ It's a **full-day** trip because it's big:
 4. We started the climb up long flights of steps through lush vegetation. There's a cable car, but it only covers the first part: it saves you some steps, but it doesn't reach the top. We kept climbing, discovering temples, until we reached the top, at the Laojun Pavilion.
 5. We came down in the afternoon along trails with incredible views. It took us much longer than we thought and we even changed our train in the app.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-templo-bosque.webp" alt="A temple among the trees on Mount Qingcheng" width="1920" height="1080" loading="lazy"><span class="img-caption">A temple among the trees on Mount Qingcheng</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-portal-bosque.webp" alt="A gateway among the trees on the way up Mount Qingcheng, with the sign "The first mountain of western Shu" (西蜀第一山)" width="1920" height="1280" loading="lazy"><span class="img-caption">A gateway among the trees on the way up Mount Qingcheng, with the sign "The first mountain of western Shu" (西蜀第一山)</span></div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-shangqing-gong.webp" alt="The stairway to Shangqing Gong temple (上清宫), on Mount Qingcheng" width="1920" height="1280" loading="lazy"><span class="img-caption">The stairway to Shangqing Gong temple (上清宫), on Mount Qingcheng</span></div>
 
 <div class="post-img-par">
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-pabellon-laojun-nosotros.webp" alt="Lore and Santi in front of the Laojun Pavilion, at the top of Mount Qingcheng" width="1080" height="1920" loading="lazy"><span class="img-caption">Lore and Santi in front of the Laojun Pavilion, at the top of Mount Qingcheng</span></div>
