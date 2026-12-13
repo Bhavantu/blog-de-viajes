@@ -48,11 +48,11 @@ export const ui = {
 
     // --- RUTAS DE LAS PÁGINAS ---
     'route.inicio': '/',
-    'route.diario': '/diario',
-    'route.nosotros': '/nosotros',
-    'route.contacto': '/contacto',
-    'route.colab': '/colab',
-    'route.privacidad': '/politica-de-privacidad',
+    'route.diario': '/diario/',
+    'route.nosotros': '/nosotros/',
+    'route.contacto': '/contacto/',
+    'route.colab': '/colab/',
+    'route.privacidad': '/politica-de-privacidad/',
   },
   en: {
     // Navigation
@@ -106,12 +106,12 @@ export const ui = {
 
     // --- PAGE ROUTES ---
     'route.inicio': '/en/',
-    'route.diario': '/en/journal',
-    'route.nosotros': '/en/about',
-    'route.contacto': '/en/contact',
-    'route.colab': '/en/colab',
-    'route.privacidad': '/en/privacy-policy',
-    'route.destinos': '/en/destinations',
-    'route.categorias': '/en/categories',
+    'route.diario': '/en/journal/',
+    'route.nosotros': '/en/about/',
+    'route.contacto': '/en/contact/',
+    'route.colab': '/en/colab/',
+    'route.privacidad': '/en/privacy-policy/',
+    'route.destinos': '/en/destinations/',
+    'route.categorias': '/en/categories/',
   }
 };

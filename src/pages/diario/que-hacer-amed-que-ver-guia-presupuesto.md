@@ -270,7 +270,7 @@ A continuación te dejamos dos tablas con los costos de entradas, tours, estadí
 <div style="background: linear-gradient(135deg, #1c1917, #0c0a09); border: 1px solid #292524; padding: 2rem; border-radius: 1rem; text-align: center; margin-top: 3rem; box-shadow: 0 10px 30px -10px rgba(0,0,0,0.5);">
     <h3 style="color: #ffffff; margin-top: 0; margin-bottom: 0.5rem; font-size: 1.5rem;">Calculá tu Presupuesto Exacto</h3>
     <p style="color: #a8a29e; font-size: 0.95rem; margin-bottom: 1.5rem;">Armamos una herramienta interactiva para que calcules cuánto te va a salir tu estadía, alquileres y tours en Amed con los precios actualizados.</p>
-    <a href="/calculadoras/amed" style="display: inline-block; background: #006d77; color: #ffffff !important; text-decoration: none !important; border-bottom: none !important; box-shadow: none !important; padding: 0.75rem 1.5rem; border-radius: 0.5rem; font-weight: bold; transition: all 0.2s;">
+    <a href="/calculadoras/amed/" style="display: inline-block; background: #006d77; color: #ffffff !important; text-decoration: none !important; border-bottom: none !important; box-shadow: none !important; padding: 0.75rem 1.5rem; border-radius: 0.5rem; font-weight: bold; transition: all 0.2s;">
         Ir a la Calculadora Gratis
     </a>
 </div>
