@@ -121,7 +121,8 @@ Pasado al repo el 11/12 desde el borrador de Lore en Claude Docs (Lore ya hizo t
 - [x] Fotos (12/12): la carpeta `fotos/Chengdu` de Drive está vacía, así que se usaron fotos de las carpetas de la ópera y de los pandas: 5 en el cuerpo y la portada (Lore en las flores violetas de la base de pandas).
 - [x] Fotos de Lore (13/12): de las 50 de `fotos/Chengdu` entraron 15, ubicadas por el GPS de cada foto: Chunxi Road (panda del IFS, tienda de robots, pantalla 3D), Parque de la Gente (portal y anuncios del mercado de novios, sin caras), templo Wuhou, templo Wenshu, Wenshufang al atardecer, Su Shan Miansushi, Monte Qingcheng (entrada, sendero, templo en el bosque, Lore y Santi en el Pabellón de Laojun, vista desde la cima) y el mapa del metro. Sale la calle al atardecer sin ubicar (IMG_1802). No hay fotos de Kuanzhai ni de las cintas de Jinli.
 - [x] Apertura de los pandas (13/12): el itinerario decía 7:00 y el artículo de pandas, 7:30 u 8:00 según la época. Quedó "a la apertura".
-- [ ] Lore: confirmar la portada (ella en las flores violetas de la base de pandas). Se publicó así el 13/12; si prefiere otra, se cambia.
+- [x] Portada (13/12): a pedido de Santi sale la de Lore en las flores; va la pantalla 3D con pandas de Chunxi Road (IMG_1832), que sale del cuerpo para no repetirla. Santi va a sumar fotos de su cámara: si hay una mejor, se cambia.
+- [x] Traducción al inglés (13/12): `/en/journal/what-to-see-chengdu/`, con el mapa en inglés (`/mapas/chengdu.html?lang=en`).
 - [x] Link al artículo de la ópera (12/12): en la sección de la ópera y en "Más guías de China".
 - [ ] Seguro de viaje en "Antes de ir": todavía no tenemos programa.
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
@@ -138,7 +139,7 @@ Pasado al repo el 11/12 desde el borrador de Lore en Claude Docs (Lore ya hizo t
 - [ ] Fuente de las 454 casas de té de 1909 y las "más de 20.000" de hoy: las dos cifras salen de una nota de Xinhua publicada en People's Daily Online (10/6/2024): https://en.people.cn/n3/2024/0610/c90000-20179675.html. Falta que Lore decida si se cita.
 - [x] Link a "Qué ver en Chengdu" (13/12): en el recuadro 🎒 del principio y en "Más guías de China".
 - [x] Sumado a "Más guías de China" de los demás artículos de China (13/12, con Qué ver en Chengdu).
-- [ ] Versión en inglés.
+- [x] Versión en inglés (13/12): `/en/journal/sichuan-opera-chengdu/`.
 
 ## Parte 2. Errores que encontramos (revisar en cada borrador)
 

@@ -5,8 +5,8 @@ slug_url: que-ver-chengdu
 date: 2026-12-13T12:00:00.000+08:00
 tag: guia de viaje
 pais: China
-main_image: /img/diario/que-ver-chengdu-portada.webp
-portada_posicion: "72% 25%"
+main_image: /img/diario/que-ver-chengdu-portada-pandas-3d.webp
+portada_posicion: "62% 45%"
 portada_texto_movil: abajo
 description: "Qué ver en Chengdu: pandas, ópera de Sichuan con cambio de máscaras, zona histórica, Monte Qingcheng, precios e itinerario de 4 días."
 ---
@@ -89,8 +89,6 @@ Es la calle principal y la zona más moderna de Chengdu. Tiene una zona peatonal
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-panda-ifs.webp" alt="El panda gigante de la escultura I Am Here, trepando el edificio del IFS, en Chunxi Road" width="1080" height="1920" loading="lazy"><span class="img-caption">El panda gigante de la escultura I Am Here, trepando el edificio del IFS, en Chunxi Road</span></div>
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-tienda-robots.webp" alt="Una tienda de robots en la zona de Chunxi Road, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Una tienda de robots en la zona de Chunxi Road, en Chengdu</span></div>
 </div>
-
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-pantalla-pandas-3d.webp" alt="La pantalla 3D con pandas, en la zona de Chunxi Road, en Chengdu" width="1920" height="1080" loading="lazy"><span class="img-caption">La pantalla 3D con pandas, en la zona de Chunxi Road, en Chengdu</span></div>
 
 ### 3. Centro de conservación de pandas en Chengdu (día 2)
 
