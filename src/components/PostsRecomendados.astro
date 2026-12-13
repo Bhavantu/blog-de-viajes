@@ -39,11 +39,11 @@ if (hayMasPosts && currentPais) {
     
     if (destinoMatch) {
         if (lang === 'es') {
-            linkDestino = `/destinos/${destinoMatch.id}`;
+            linkDestino = `/destinos/${destinoMatch.id}/`;
         } else {
             // Usa el id_en si existe, sino el id normal
             const slugEn = destinoMatch.id_en || destinoMatch.id;
-            linkDestino = `/en/destinations/${slugEn}`;
+            linkDestino = `/en/destinations/${slugEn}/`;
         }
     }
 }

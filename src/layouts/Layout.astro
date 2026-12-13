@@ -16,7 +16,6 @@ const { title, description, isTransparentHeader = false, frontmatter } = Astro.p
 
 const paisToUse = frontmatter?.pais;
 const metaDescription = description || "BLOGCITO - Bitácora de viaje, información útil y vida local alrededor del mundo.";
-const isGaleria = Astro.url.pathname.includes('/galeria');
 const currentLang = Astro.currentLocale || 'es';
 const t = ui[currentLang as keyof typeof ui] || ui['es'];
 
@@ -97,13 +96,9 @@ const esInicio = ['/', '/en/'].includes(withSlash(Astro.url.pathname));
         {imagenOg && <meta property="og:image" content={imagenOg} />}
         <meta name="twitter:card" content={imagenOg ? 'summary_large_image' : 'summary'} />
         <meta name="google-adsense-account" content="ca-pub-3901046224634106">
-       
-        {isGaleria && <meta name="robots" content="noindex, nofollow" />}
         
         <!-- Google AdSense -->
-        {!isGaleria && (
-            <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3901046224634106" crossorigin="anonymous"></script>
-        )}
+        <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3901046224634106" crossorigin="anonymous"></script>
 
         <!-- Netlify Identity (solo en el inicio, ver esInicio arriba) -->
         {esInicio && <script is:inline src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>}
