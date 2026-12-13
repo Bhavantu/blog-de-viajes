@@ -8,7 +8,7 @@ main_image: /img/diario/furongzhen-portada-cascada-de-dia.webp
 description: "Is Furongzhen worth it? A guide with the train from Zhangjiajie, the 98 CNY ticket, Tujia shows and the lit-up waterfall. See how to plan it."
 archivo_original: furongzhen-que-ver.md
 ---
-**A town with a waterfall right in its center? It exists, it's called Furongzhen and it's well worth it, especially if you stay the night.** We spent 2 nights and 3 days in this town hanging over a waterfall, in Hunan, during our 20-day route through China in October 2026, and we stayed at Jianghu, a guesthouse inside the old town's grounds (the area that requires a ticket). By day it's a town of cobbled streets and Tujia houses on stilts; at night, when the waterfall lights up, it feels like a different place. We also ate the famous mi doufu at the very spot where the town's film was shot. In this guide we tell you how to get there from Zhangjiajie or Fenghuang, how much the ticket costs, what to see and when, and which shows you can't miss. One tip before we start: no cars are allowed inside the town, so travel light.
+**A town with a waterfall right in its center? It exists, it's called Furongzhen and it's well worth it, especially if you stay the night.** Furongzhen (芙蓉镇) means "Furong town": on Trip.com and in many guides you'll find it as Furong, Furong Town or Furong Ancient Town. We spent 2 nights and 3 days in this town hanging over a waterfall, in Hunan, during our 20-day route through China in October 2026, and we stayed at Jianghu, a guesthouse inside the old town's grounds (the area that requires a ticket). By day it's a town of cobbled streets and Tujia houses on stilts; at night, when the waterfall lights up, it feels like a different place. We also ate the famous mi doufu at the very spot where the town's film was shot. In this guide we tell you how to get there from Zhangjiajie or Fenghuang, how much the ticket costs, what to see and when, and which shows you can't miss. One tip before we start: no cars are allowed inside the town, so travel light.
 
 
 > 🎒 This guide is part of our 20-day route through China.
@@ -243,7 +243,7 @@ Our tip: get there early. When the open-air dance and drum show at Baishou Hall 
 ## How to Get to Furongzhen from Zhangjiajie or Fenghuang
 
 
-The simplest option is the high-speed train. From Zhangjiajie it takes about 23 minutes and from Fenghuang, about 33.
+To get to Furong (Furongzhen), the simplest option is the high-speed train. From Zhangjiajie it takes about 23 minutes and from Fenghuang, about 33. We arrived by train from Zhangjiajie and our guesthouse picked us up at the station.
 
 
 * **[From Zhangjiajie.](https://www.trip.com/t/kajPzscm5X2)** You leave from Zhangjiajie West station (张家界西, the high-speed one). The trip to Furongzhen (芙蓉镇) takes about 23 minutes and costs 54 CNY (about USD 8, EUR 7) on Trip.com. There are more than ten departures a day, but check availability for your date.
@@ -454,7 +454,13 @@ Are you vegetarian? In some of the town's shops we found fried rice with vegetab
 ### How much is the ticket to Furongzhen?
 
 
-The ticket costs 98 CNY (USD 14.98) per person on Trip.com and is valid for three days with re-entry. Teenagers and seniors pay less.
+The ticket costs 98 CNY (USD 14.98) per person on Trip.com and is valid for three days with re-entry. We paid USD 29.88 for the two of us in October 2026. Teenagers and seniors pay less.
+
+
+### Are Furong and Furongzhen the same place?
+
+
+Yes. Furongzhen (芙蓉镇) means "Furong town", and on Trip.com and in many guides it appears as Furong, Furong Town or Furong Ancient Town. Be careful when you look for accommodation or trains: there are other places called Furong, such as a district of Changsha or Furong Cave in Chongqing. The one you want is in western Hunan, between Zhangjiajie and Fenghuang, and its train station is called Furongzhen.
 
 
 ### How do you get to Furongzhen from Zhangjiajie?

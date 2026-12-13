@@ -8,7 +8,7 @@ pais: China
 main_image: /img/diario/furongzhen-portada-cascada-de-dia.webp
 description: "¿Vale la pena Furongzhen? Guía con tren desde Zhangjiajie, entrada de 98 CNY, shows Tujia y cascada iluminada. Mirá cómo organizarlo."
 ---
-**¿Un pueblo con una cascada en pleno centro? Existe, se llama Furongzhen y vale mucho la pena, sobre todo si te quedás a dormir.** Pasamos 2 noches y 3 días en este pueblo colgado de una cascada, en Hunan, durante nuestra ruta de 20 días por China en octubre de 2026, y nos quedamos en Jianghu, un alojamiento dentro del recinto del pueblo antiguo (la zona que requiere entrada). De día es un pueblo de calles empedradas y casas tujia sobre pilotes; de noche, cuando se enciende la cascada, parece otro lugar. Además, comimos el famoso mi doufu en el mismo local donde se filmó la película del pueblo. En esta guía te contamos cómo llegar desde Zhangjiajie o Fenghuang, cuánto cuesta la entrada, qué ver y a qué hora, y qué shows no te podés perder. Un consejo antes de empezar: dentro del pueblo no entran autos, así que viajá liviano.
+**¿Un pueblo con una cascada en pleno centro? Existe, se llama Furongzhen y vale mucho la pena, sobre todo si te quedás a dormir.** Furongzhen (芙蓉镇) quiere decir "pueblo de Furong": en Trip.com y en muchas guías lo vas a encontrar como Furong, Furong Town o Furong Ancient Town. Pasamos 2 noches y 3 días en este pueblo colgado de una cascada, en Hunan, durante nuestra ruta de 20 días por China en octubre de 2026, y nos quedamos en Jianghu, un alojamiento dentro del recinto del pueblo antiguo (la zona que requiere entrada). De día es un pueblo de calles empedradas y casas tujia sobre pilotes; de noche, cuando se enciende la cascada, parece otro lugar. Además, comimos el famoso mi doufu en el mismo local donde se filmó la película del pueblo. En esta guía te contamos cómo llegar desde Zhangjiajie o Fenghuang, cuánto cuesta la entrada, qué ver y a qué hora, y qué shows no te podés perder. Un consejo antes de empezar: dentro del pueblo no entran autos, así que viajá liviano.
 
 
 > 🎒 Esta guía forma parte de nuestra ruta de 20 días por China.
@@ -243,7 +243,7 @@ Nuestro consejo: llegar temprano. Al terminar el show de danzas y tambores al ai
 ## ¿Cómo llegar a Furongzhen desde Zhangjiajie o Fenghuang?
 
 
-Lo más simple es el tren de alta velocidad. Desde Zhangjiajie son unos 23 minutos y desde Fenghuang, unos 33.
+Para llegar a Furong (Furongzhen), lo más simple es el tren de alta velocidad. Desde Zhangjiajie son unos 23 minutos y desde Fenghuang, unos 33. Nosotros llegamos en tren desde Zhangjiajie y nuestro alojamiento nos pasó a buscar por la estación.
 
 
 * **[Desde Zhangjiajie.](https://www.trip.com/t/kajPzscm5X2)** Salís de la estación Zhangjiajie West (张家界西, la de alta velocidad). El trayecto a Furongzhen (芙蓉镇) dura unos 23 minutos y en Trip.com sale 54 CNY (unos USD 8, EUR 7). Hay más de diez salidas por día, pero chequeá la disponibilidad según la fecha.
@@ -454,7 +454,13 @@ Comimos en el lugar donde se filmó *Hibiscus Town*. Es la tienda de mi doufu de
 ### ¿Cuánto cuesta la entrada a Furongzhen?
 
 
-La entrada cuesta 98 CNY (USD 14,98) por persona en Trip.com y vale tres días con reingreso. Adolescentes y personas mayores pagan menos.
+La entrada cuesta 98 CNY (USD 14,98) por persona en Trip.com y vale tres días con reingreso. Nosotros pagamos USD 29,88 entre los dos, en octubre de 2026. Adolescentes y personas mayores pagan menos.
+
+
+### ¿Furong y Furongzhen son el mismo lugar?
+
+
+Sí. Furongzhen (芙蓉镇) significa "pueblo de Furong", y en Trip.com y en muchas guías aparece como Furong, Furong Town o Furong Ancient Town. Ojo al buscar alojamiento o tren: hay otros lugares que se llaman Furong, como un distrito de Changsha o la cueva Furong de Chongqing. El que buscás queda en el oeste de Hunan, entre Zhangjiajie y Fenghuang, y su estación de tren se llama Furongzhen.
 
 
 ### ¿Cómo llegar a Furongzhen desde Zhangjiajie?
