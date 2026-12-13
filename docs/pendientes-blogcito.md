@@ -2,6 +2,28 @@
 
 Lista de problemas detectados en la revisión del sitio y del repo (octubre 2026). Ir tachando a medida que se resuelven y agregar los nuevos al final de cada sección. Lo ya resuelto se mueve a `archivo/pendientes-hechos.md` (movido por primera vez el 15/11/2026), para que este archivo pese poco en los proyectos de Lore.
 
+## Para Santi (13/12/2026)
+
+Lista que pidió Lore con lo que le toca a Santi. Fuentes: el informe de Analítica del 13/12 ("Search Console trimestre, países e inglés") y el cierre de Redacción del 10/12, en Drive, cruzados con el repo. Lo que no se puede comprobar desde el repo dice "(a verificar)".
+
+Ya hecho, no hace falta tocarlo: PR #162 (barra final) y #164 (Furongzhen) mergeados el 13/12; las traducciones al inglés de cocina balinesa, ópera de Sichuan, surf y Chengdu ya están publicadas (hoy todos los artículos en español tienen su versión en inglés).
+
+- [ ] **Search Console, pedir indexación** (a verificar cuáles ya se pidieron):
+  - Reindexar Furongzhen, que cambió con el #164: `https://blogcito.com/diario/furongzhen-que-ver/` y `https://blogcito.com/en/journal/what-to-see-furongzhen/`.
+  - Chengdu: `https://blogcito.com/diario/que-ver-chengdu/` y `https://blogcito.com/en/journal/what-to-see-chengdu/`.
+  - Ópera: `https://blogcito.com/diario/opera-de-sichuan-chengdu/` y `https://blogcito.com/en/journal/sichuan-opera-chengdu/`.
+  - Surf: `https://blogcito.com/diario/surf-bali-lombok-principiantes/` y `https://blogcito.com/en/journal/surf-bali-lombok-beginners/`.
+  - Cocina balinesa: `https://blogcito.com/diario/clase-de-cocina-balinesa-ubud/` y `https://blogcito.com/en/journal/balinese-cooking-class-ubud/`.
+- [ ] **PR #167 (fotos de la cámara en la ópera):** está en borrador; revisarlo y publicarlo.
+- [ ] **Amed:** subir las fotos de snorkel de la GoPro (Jemeluk, Lipah, el naufragio japonés) a Drive, en `fotos/amed`, y procesarlas con `/fotos`.
+- [ ] **Surf, derechos de dos fotos:** revisar la captura de Google Maps de Uluwatu (`surf-mapa-uluwatu-bali.webp`) y la de Mawi desde la colina (`surf-mawi-desde-la-colina.webp`). Si no son propias o no se pueden usar, sacarlas.
+- [ ] **Surf, 4 videos de Juan** (Dreamland, llegada a Gerupuk, Gerupuk surfeando, Hoza enseñando): crear el canal de YouTube de Blogcito, subirlos como no listados e insertarlos en el post (ES y EN) en un PR nuevo.
+- [ ] **Títulos en inglés, cambios chicos** (propuesta de Analítica del 13/12, con las búsquedas de Search Console):
+  - Where to Live on New Zealand's South Island (`where-to-live-south-island-new-zealand.md`): sumar "Best Places to Live" al título ("best place to live in south island new zealand", posición 8,1) y una sección "Moving to the South Island" con lo que vivió Lore (el texto lo da Lore).
+  - Linh Ung (`sacred-triangle-da-nang-linh-ung-pagodas.md`): "Linh Ung Pagoda" al principio del título ("linh ung pagoda history", 7,1; "linh ung pagoda", 18,7) y preguntas frecuentes (horarios, cómo llegar, vestimenta), con datos verificados.
+  - Kunming (`what-to-do-kunming-3-days.md`): sumar "Itinerary" al título, por ejemplo "Kunming Itinerary: What to Do in 3 Days…" ("kunming itinerary", 6,5).
+- [ ] **Cerrar el PR #144**, que quedó viejo (ver el punto 7 de abajo).
+
 ## Para retomar (cierre del 11/12/2026)
 
 Publicados hoy: surf en Bali y Lombok (PR #158) y clase de cocina balinesa en Ubud (PR #160), ES y EN. `main` al día.
