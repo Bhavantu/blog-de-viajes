@@ -119,13 +119,13 @@ Pasado al repo el 11/12 desde el borrador de Lore en Claude Docs (Lore ya hizo t
 - [x] Sin promesas sin link (11/12): sale la frase del link al artículo de la ópera y "que viene en la próxima guía" de Chongqing.
 - [x] Mapa (12/12): propio, en `public/mapas/chengdu.html`, con 21 lugares y filtro por día. Los mismos puntos quedan en `docs/mapas/chengdu.kml`, por si se quiere importar a Google My Maps. Faltan en el mapa Su Shan Miansushi y los tres hoteles (no encontramos la ubicación exacta).
 - [x] Fotos (12/12): la carpeta `fotos/Chengdu` de Drive está vacía, así que se usaron fotos de las carpetas de la ópera y de los pandas: 5 en el cuerpo y la portada (Lore en las flores violetas de la base de pandas).
-- [ ] Fotos que faltan (Lore las sube a Drive, en `fotos/Chengdu`): Kuanzhai, Chunxi Road, Parque de la Gente y mercado de novios (sin caras), cintas rojas de Jinli, Monte Qingcheng.
-- [ ] Lore: confirmar si la calle al atardecer (IMG_1802) es Wenshufang y si está bien publicar su foto con el té y la portada.
-- [ ] Lore: la apertura de la puerta oeste de los pandas dice 7:00 acá y 7:30 (marzo a octubre) u 8:00 (noviembre a febrero) en el artículo de pandas.
+- [x] Fotos de Lore (13/12): de las 50 de `fotos/Chengdu` entraron 15, ubicadas por el GPS de cada foto: Chunxi Road (panda del IFS, tienda de robots, pantalla 3D), Parque de la Gente (portal y anuncios del mercado de novios, sin caras), templo Wuhou, templo Wenshu, Wenshufang al atardecer, Su Shan Miansushi, Monte Qingcheng (entrada, sendero, templo en el bosque, Lore y Santi en el Pabellón de Laojun, vista desde la cima) y el mapa del metro. Sale la calle al atardecer sin ubicar (IMG_1802). No hay fotos de Kuanzhai ni de las cintas de Jinli.
+- [x] Apertura de los pandas (13/12): el itinerario decía 7:00 y el artículo de pandas, 7:30 u 8:00 según la época. Quedó "a la apertura".
+- [ ] Lore: confirmar la portada (ella en las flores violetas de la base de pandas). Se publicó así el 13/12; si prefiere otra, se cambia.
 - [x] Link al artículo de la ópera (12/12): en la sección de la ópera y en "Más guías de China".
 - [ ] Seguro de viaje en "Antes de ir": todavía no tenemos programa.
 - [ ] Recuadro hacia la guía pilar de China cuando exista.
-- [ ] Al publicar: sumarlo a "Más guías de China" de Kunming, Furongzhen, Zhangjiajie y pandas (ES y EN), `npm run indice`, indexación en Search Console y traducción al inglés.
+- [x] Publicado el 13/12 (PR #161), con Chengdu y la ópera en "Más guías de China" de Kunming, Furongzhen, Zhangjiajie y pandas (ES y EN; en inglés, al original en español). Falta: indexación en Search Console y traducción al inglés.
 
 ### Ópera de Sichuan (`src/pages/diario/opera-de-sichuan-chengdu.md`, rama `borrador-opera-de-sichuan-chengdu`)
 
@@ -136,8 +136,8 @@ Pasado al repo el 11/12 desde el borrador de Lore en Claude Docs (Lore ya hizo t
 - [x] Epígrafes confirmados por Lore (10/12): la foto de los carteles es la entrada del teatro y el títere con cintas es del número de títeres de varilla. También le parece bien el resto de los cambios de Santi.
 - [ ] Link de Shu Feng Ya Yun: el link de GetYourGuide que se sacó (`/chengdu-l1697/tour-en-bicicleta-de-3-horas-por-pekin-despues-del-anochecer-t14788/`) sí es la entrada a Shu Feng Ya Yun: el slug dice "bicicleta por Pekín", pero la página es la de la ópera (visto el 10/12). Lore lo charla con Santi y cree que lo deja.
 - [ ] Fuente de las 454 casas de té de 1909 y las "más de 20.000" de hoy: las dos cifras salen de una nota de Xinhua publicada en People's Daily Online (10/6/2024): https://en.people.cn/n3/2024/0610/c90000-20179675.html. Falta que Lore decida si se cita.
-- [ ] Link a "Qué ver en Chengdu" cuando se publique (en "Cómo llegar" y en "Más guías de China").
-- [ ] Sumar este artículo a "Más guías de China" de los demás artículos de China.
+- [x] Link a "Qué ver en Chengdu" (13/12): en el recuadro 🎒 del principio y en "Más guías de China".
+- [x] Sumado a "Más guías de China" de los demás artículos de China (13/12, con Qué ver en Chengdu).
 - [ ] Versión en inglés.
 
 ## Parte 2. Errores que encontramos (revisar en cada borrador)

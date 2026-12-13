@@ -11,7 +11,7 @@ description: "Qué es la ópera de Sichuan, por qué nació en las casas de té 
 
 ¿Sabías que la ópera de Sichuan no nació en un teatro sino en una casa de té? En Chengdu fuimos a ver una función de ópera de Sichuan en octubre de 2026, con el té servido en taza con tapa, que un artista nos rellenó con una tetera de pico largo. Fuimos sin expectativas y nos sorprendió. Acá te contamos de dónde viene, qué vas a ver y cómo ir.
 
-> 🎒 Si estás armando tu paso por Chengdu, mirá también nuestra guía de [los pandas de Chengdu: entradas, horarios y consejos](/diario/pandas-chengdu/).
+> 🎒 Si estás armando tu paso por Chengdu, mirá también nuestra guía de [qué ver en Chengdu](/diario/que-ver-chengdu/) y la de [los pandas de Chengdu: entradas, horarios y consejos](/diario/pandas-chengdu/).
 
 ## Las casas de té: el teatro de la gente común
 
@@ -89,5 +89,6 @@ Es otra función de ópera de Sichuan en una casa de té de Chengdu. No fuimos, 
 - [Qué hacer en Kunming en 3 días](/diario/que-hacer-kunming-3-dias/)
 - [Qué ver en Zhangjiajie: cuántos días, entradas y rutas](/diario/zhangjiajie-que-ver/)
 - [Furongzhen: qué ver, cómo llegar y shows 2026](/diario/furongzhen-que-ver/)
+- [Qué ver en Chengdu: pandas, ópera de Sichuan, parques y la montaña del taoísmo](/diario/que-ver-chengdu/)
 
 ¿Vas a pasar por Chengdu y tenés dudas? [Escribinos](/contacto/).

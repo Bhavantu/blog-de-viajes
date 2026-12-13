@@ -2,7 +2,7 @@
 layout: ../../layouts/BlogPostLayout.astro
 title: "Qué ver en Chengdu: pandas, ópera de Sichuan, parques y la montaña del taoísmo"
 slug_url: que-ver-chengdu
-date: 2026-12-11T12:00:00.000+08:00
+date: 2026-12-13T12:00:00.000+08:00
 tag: guia de viaje
 pais: China
 main_image: /img/diario/que-ver-chengdu-portada.webp
@@ -60,7 +60,7 @@ Es una propuesta para 4 días, en condiciones ideales; no es exactamente lo que 
 | Día | Plan |
 | --- | --- |
 | 1 | Llegada y paseo por la zona histórica de Kuanzhai; a la noche, caminata por Chunxi Road, la calle principal, y cena |
-| 2 | Pandas a primera hora (puerta oeste, abre a las 7:00); a la tarde, el famoso parque de la gente para visitar una casa clásica de té y pasear por el parque, luces al atardecer, y el famoso "mercado de novios". |
+| 2 | Pandas a primera hora (puerta oeste, a la apertura); a la tarde, el famoso parque de la gente para visitar una casa clásica de té y pasear por el parque, luces al atardecer, y el famoso "mercado de novios". |
 | 3 | A la mañana, la Cabaña de Du Fu; después, el templo Wuhou y la calle antigua de Jinli; a la tarde, el templo Wenshu y las calles antiguas de Wenshufang; a la noche, ópera de Sichuan en la misma zona |
 | 4 | Monte Qingcheng, día completo: tren desde la estación Xipu, paseo por el día en la montaña y vuelta en la tarde. |
 | 5 (opcional) | Museos gratuitos con pasaporte (reservá antes) o excursión al Buda Gigante de Leshan |
@@ -85,6 +85,13 @@ Es la calle principal y la zona más moderna de Chengdu. Tiene una zona peatonal
 - **Cómo llegar:** en metro (se paga con QR de Alipay o con tarjeta directamente en el molinete).
 - **Mejor hora:** en la noche.
 
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-panda-ifs.webp" alt="El panda gigante de la escultura I Am Here, trepando el edificio del IFS, en Chunxi Road" width="1080" height="1920" loading="lazy"><span class="img-caption">El panda gigante de la escultura I Am Here, trepando el edificio del IFS, en Chunxi Road</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-tienda-robots.webp" alt="Una tienda de robots en la zona de Chunxi Road, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Una tienda de robots en la zona de Chunxi Road, en Chengdu</span></div>
+</div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-pantalla-pandas-3d.webp" alt="La pantalla 3D con pandas, en la zona de Chunxi Road, en Chengdu" width="1920" height="1080" loading="lazy"><span class="img-caption">La pantalla 3D con pandas, en la zona de Chunxi Road, en Chengdu</span></div>
+
 ### 3. Centro de conservación de pandas en Chengdu (día 2)
 
 Son la razón por la que la mayoría llega a Chengdu, y con razón: son absolutamente adorables. Ahora, para visitar el centro conviene ir a primera hora, cuando están activos y hay menos gente. Nosotros fuimos por la puerta oeste, a las 8:00 de la mañana, y los vimos desde las plataformas más altas comiendo. [La entrada cuesta 55 CNY (USD 8,21 / EUR 7,14) y podés sacarla acá](https://www.trip.com/travel-guide/attraction/chengdu/chengdu-research-base-of-giant-panda-breeding-76342?Allianceid=10608683&SID=331480759). Dentro del parque hay un bus interno de uso ilimitado por 30 CNY (USD 4,47 / EUR 3,90) por día, que vale la pena, ya que el parque es grande y hay bastante para caminar en cada recinto. Todo el detalle de la visita (horarios, cómo llegar y qué errores evitar) lo dejamos en nuestra guía: [Pandas en Chengdu](/diario/pandas-chengdu/).
@@ -101,6 +108,11 @@ Dentro del mismo se encuentran muchas casas de té históricas, en donde la gent
 
 **El mercado de novios.** Está en una zona dentro del Parque de la Gente. El Tinder pasó de la app al mundo real. ¿Cómo funciona? Mucha gente que busca pareja, o incluso sus padres, cuelga en el parque anuncios con sus características, como edad, trabajo, aspiraciones y lo que buscan en una pareja, como si fueran un CV. En la tarde concurren diferentes jóvenes, o los interesados se comunican por teléfono y concretan salidas. Nosotros fuimos a última hora de la tarde y había mucha gente, pero principalmente sacando fotos y riéndose de lo llamativo de la experiencia.
 
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-parque-de-la-gente-portal.webp" alt="Un portal iluminado al atardecer en el Parque de la Gente, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Un portal iluminado al atardecer en el Parque de la Gente, en Chengdu</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-mercado-de-novios-anuncios.webp" alt="Anuncios colgados en el mercado de novios del Parque de la Gente, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Anuncios colgados en el mercado de novios del Parque de la Gente, en Chengdu</span></div>
+</div>
+
 ### 5. Cabaña de Du Fu, templo Wuhou y la calle antigua de Jinli (día 3)
 
 Un buen recorrido es visitar la **Cabaña de Du Fu** y, después, el **templo Wuhou** con la calle antigua de **Jinli**, que quedan a pocos kilómetros, en metro o DiDi. Nosotros no pagamos entradas: recorrimos la zona del parque y lo que se podía ver sin entrar.
@@ -108,17 +120,24 @@ Un buen recorrido es visitar la **Cabaña de Du Fu** y, después, el **templo Wu
 - **Cabaña de Du Fu:** es un parque y museo dedicado a Du Fu, uno de los grandes poetas de la dinastía Tang, que vivió acá desde el año 759, durante unos cuatro años, y escribió unos 240 poemas. Está junto al arroyo Huanhua y al parque Huanhuaxi, y al lado está el Museo de Sichuan.
 - **Templo Wuhou y Jinli:** el templo está dedicado a Zhuge Liang, un estratega de la época de los Tres Reinos. Pegada a él está Jinli, una calle antigua llena de negocios, puestos de comida y rincones con cintas rojas de deseos.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-templo-wuhou-entrada.webp" alt="La entrada del templo Wuhou, en Chengdu" width="1920" height="1080" loading="lazy"><span class="img-caption">La entrada del templo Wuhou, en Chengdu</span></div>
+
 Recorriendo el parque junto a Jinli nos pasó algo que no esperábamos: un niño de unos 4 años y su mamá se acercaron a conversar. Se trataba de un "desafío de 3 preguntas" sobre China, con el objetivo de practicar su inglés. Fue muy divertido y adorable; al final, el niño me regaló un llavero con forma de caqui, una fruta típica de China e incluso de la región. Fue de lo más lindo del viaje y uno de los tantos encuentros con la gente que nos hicieron amar China.
 
 ### 6. Ópera de Sichuan, templo Wenshu y Wenshufang (día 3)
 
 La tarde la pasamos en la zona del **templo Wenshu**, un monasterio budista que nació en la dinastía Tang y tomó su nombre actual en 1681. La entrada es gratis y adentro tiene su propia casa de té. A su alrededor está **Wenshufang**, otra zona de calles antiguas llenas de negocios.
 
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-templo-wenshu.webp" alt="El templo Wenshu, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">El templo Wenshu, en Chengdu</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-wenshufang-atardecer.webp" alt="Wenshufang al atardecer, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Wenshufang al atardecer, en Chengdu</span></div>
+</div>
+
 En una de esas calles, a la tarde, nos encontramos con un espectáculo gratuito al aire libre: tres chicas vestidas con hanfu, la ropa tradicional china, tocaban instrumentos clásicos sobre un pequeño escenario con techos de tejas y faroles rojos. Una tocaba la pipa (un laúd), otra el erhu (el "violín" chino de dos cuerdas) y la tercera, el guzheng (una cítara).
 
 <div class="post-img-par">
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-musicas-hanfu-wenshufang.webp" alt="Tres músicas con hanfu en un escenario al aire libre, en Wenshufang, Chengdu" width="1082" height="1920" loading="lazy"><span class="img-caption">Tres músicas con hanfu en un escenario al aire libre, en Wenshufang, Chengdu</span></div>
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-calle-tejas-atardecer.webp" alt="Una calle de casas bajas con techos de tejas, al atardecer, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Una calle de casas bajas con techos de tejas, al atardecer, en Chengdu</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-su-shan-miansushi.webp" alt="La entrada de Su Shan Miansushi, nuestro restaurante vegetariano favorito, cerca del templo Wenshu" width="1080" height="1920" loading="lazy"><span class="img-caption">La entrada de Su Shan Miansushi, nuestro restaurante vegetariano favorito, cerca del templo Wenshu</span></div>
 </div>
 
 Ahí mismo está nuestro restaurante vegetariano favorito de todo el viaje: **Su Shan Miansushi** (素山面素食), sobre la calle Lengjia'an, a pasos de la estación de metro Wenshu Monastery. Abre de 8 a 21 y se come por unos 14 CNY (USD 2,09 / EUR 1,82) por persona.
@@ -148,6 +167,11 @@ Es una montaña en las afueras de Chengdu en la que se construyeron templos sigu
 
 Adentro de muchos templos taoístas vas a ver tres estatuas sentadas una al lado de la otra: son los Tres Puros (Sanqing), las divinidades más altas del taoísmo. Se dice que Qingcheng es la cuna de la religión porque en la Cueva del Maestro Celestial (Tianshi Dong) Zhang Daoling predicó y armó la primera comunidad taoísta organizada. En la entrada de los templos, la gente prende varillas de incienso, las sostiene con las dos manos a la altura de la frente, hace una reverencia y las clava en el quemador.
 
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-entrada.webp" alt="La entrada principal del Monte Qingcheng" width="1080" height="1920" loading="lazy"><span class="img-caption">La entrada principal del Monte Qingcheng</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-sendero.webp" alt="Un sendero de escalones entre el bosque, en el Monte Qingcheng" width="1080" height="1920" loading="lazy"><span class="img-caption">Un sendero de escalones entre el bosque, en el Monte Qingcheng</span></div>
+</div>
+
 Es una excursión de **día completo** porque es grande:
 
 1. Viajamos en [tren rápido desde la estación Xipu](https://es.trip.com/trains/china/list?locale=es-ES&curr=USD&departureStationName=Chengdu&arrivalStationName=Qingchengshan&departureCountryCode=CN&arrivalCountryCode=CN&departureStationCode=CN001CDW&arrivalStationCode=CN001QSW&Allianceid=10608683&SID=331480759) (llegamos en unos 30 a 40 minutos, y el pasaje salió 15 CNY, unos USD 2,24 / EUR 1,95 por persona).
@@ -155,6 +179,13 @@ Es una excursión de **día completo** porque es grande:
 3. Al llegar a la entrada principal presentamos nuestro pasaporte, con el que compramos las [entradas por la web](https://es.trip.com/travel-guide/attraction/dujiangyan/qingcheng-front-mountain-145236465?poiType=3&curr=USD&locale=es-ES&Allianceid=10608683&SID=331480759). La entrada cuesta unos 80 CNY (USD 11,98 / EUR 10,42) por persona. También se puede reservar [un tour completo con guía](https://es.trip.com/travel-guide/attraction/dujiangyan/qingcheng-front-mountain-145236465?poiType=3&curr=USD&locale=es-ES&Allianceid=10608683&SID=331480759) por unos 643 CNY (USD 96 / EUR 84).
 4. Emprendimos la subida entre escalones largos y vegetación abundante. Hay un teleférico, pero solo sirve para la primera parte, es decir, evita algunos escalones, pero no llega a la cima. Seguimos ascendiendo, descubriendo templos, hasta llegar a la cima, al Pabellón de Laojun.
 5. Bajamos en la tarde recorriendo senderos con vistas increíbles. Nos llevó mucho más tiempo del que pensábamos e incluso cambiamos nuestro tren por la app.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-templo-bosque.webp" alt="Un templo entre los árboles, en el Monte Qingcheng" width="1920" height="1080" loading="lazy"><span class="img-caption">Un templo entre los árboles, en el Monte Qingcheng</span></div>
+
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-pabellon-laojun-nosotros.webp" alt="Lore y Santi frente al Pabellón de Laojun, en la cima del Monte Qingcheng" width="1080" height="1920" loading="lazy"><span class="img-caption">Lore y Santi frente al Pabellón de Laojun, en la cima del Monte Qingcheng</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-vista-cima.webp" alt="La vista desde la cima del Monte Qingcheng" width="1080" height="1920" loading="lazy"><span class="img-caption">La vista desde la cima del Monte Qingcheng</span></div>
+</div>
 
 **Tres cosas que nos hubiera gustado saber:** hay poca información en internet, pero el acceso es sencillo porque hay una gran entrada principal, y ahí unas chicas muy amables nos ayudaron. Recomendamos dejar margen para la bajada. Cierran el acceso alrededor de las 17, pero se puede salir del parque más tarde.
 
@@ -165,6 +196,8 @@ Nos quedó pendiente, pero realmente teníamos muchas ganas de conocer el **Muse
 Otro pendiente que te sugerimos si tenés un día más: el [Buda Gigante de Leshan](https://es.trip.com/travel-guide/attraction/leshan/leshan-giant-buddha-76386?poiType=3&curr=USD&locale=es-ES&Allianceid=10608683&SID=331480759), una estatua de 71 m tallada en la roca durante la dinastía Tang, a una hora de tren rápido desde Chengdu.
 
 ## Cómo moverse por Chengdu
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-metro-mapa.webp" alt="El mapa del metro de Chengdu en la estación de la plaza Tianfu" width="1080" height="1920" loading="lazy"><span class="img-caption">El mapa del metro de Chengdu en la estación de la plaza Tianfu</span></div>
 
 - **Metro:** la ciudad tiene una red de metro enorme y muy cómoda, con 17 líneas y más de 700 km, que llega a casi todas las zonas que proponemos en esta guía. Se paga con el QR de Alipay o con tarjeta directamente en el molinete.
 - **DiDi:** lo usamos para los tramos que el metro no cubre (por ejemplo, de la estación Xipu a Qingcheng) o para llegar directo al parque de pandas. Se paga en la app añadiéndole una tarjeta.

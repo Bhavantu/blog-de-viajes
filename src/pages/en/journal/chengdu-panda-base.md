@@ -188,5 +188,7 @@ For animal lovers and families with an interest in conservation.
 - [What to do in Kunming in 3 days](/en/journal/what-to-do-kunming-3-days/)
 - [Furongzhen: What to See, How to Get There and Shows 2026](/en/journal/what-to-see-furongzhen/)
 - [What to see in Zhangjiajie: how many days, tickets and routes](/en/journal/what-to-see-zhangjiajie/)
+- [What to see in Chengdu: pandas, Sichuan opera, parks and the mountain of Taoism (in Spanish)](/diario/que-ver-chengdu/)
+- [Sichuan opera in Chengdu: what you see at a teahouse show (in Spanish)](/diario/opera-de-sichuan-chengdu/)
 
 If you have questions or want to tell us about your visit, [write to us](/en/contact/).

@@ -519,6 +519,8 @@ De marzo a noviembre, con primavera y otoño como favoritos. La cascada baja muc
 * [Qué hacer en Kunming en 3 días](/diario/que-hacer-kunming-3-dias/)
 * [Qué ver en Zhangjiajie: cuántos días, entradas y rutas](/diario/zhangjiajie-que-ver/)
 * [Pandas en Chengdu: entradas, horarios y consejos para la visita](/diario/pandas-chengdu/)
+* [Qué ver en Chengdu: pandas, ópera de Sichuan, parques y la montaña del taoísmo](/diario/que-ver-chengdu/)
+* [Ópera de Sichuan en Chengdu: qué ves en una función en una casa de té](/diario/opera-de-sichuan-chengdu/)
 
 
 ¿Ya fuiste a Furongzhen o estás armando la ruta? [Escribinos](/contacto/) y contanos cuál te gustó más, si Furongzhen o Fenghuang.

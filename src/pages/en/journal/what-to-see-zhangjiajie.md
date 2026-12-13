@@ -332,5 +332,7 @@ We can't say from experience, because we didn't go. We recommend watching some v
 - [Furongzhen: What to See, How to Get There and Shows 2026](/en/journal/what-to-see-furongzhen/)
 - [What to do in Kunming in 3 days](/en/journal/what-to-do-kunming-3-days/)
 - [Pandas in Chengdu: tickets, opening hours and tips for your visit](/en/journal/chengdu-panda-base/)
+- [What to see in Chengdu: pandas, Sichuan opera, parks and the mountain of Taoism (in Spanish)](/diario/que-ver-chengdu/)
+- [Sichuan opera in Chengdu: what you see at a teahouse show (in Spanish)](/diario/opera-de-sichuan-chengdu/)
 
 Have you been to Zhangjiajie or are you planning your trip? [Write to us](/en/contact/) and tell us whether you got sun or fog in the upper part.
