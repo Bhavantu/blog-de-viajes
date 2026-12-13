@@ -2,7 +2,7 @@
 
 Generado automáticamente por `scripts/indice-articulos.mjs` antes de cada build (o con `npm run indice`). No se edita a mano. Los artículos completos están en `src/pages/diario/` (español) y `src/pages/en/journal/` (inglés).
 
-Publicados: 27 en español y 25 en inglés.
+Publicados: 27 en español y 27 en inglés.
 
 ## Nueva Zelanda (9)
 
@@ -36,8 +36,8 @@ Publicados: 27 en español y 25 en inglés.
 
 | Título | URL | Categoría | Fecha | Inglés |
 |---|---|---|---|---|
-| Qué ver en Chengdu: pandas, ópera de Sichuan, parques y la montaña del taoísmo | /diario/que-ver-chengdu/ | guia de viaje | 2026-12-13 | falta |
-| Ópera de Sichuan en Chengdu: qué ves en una función en una casa de té | /diario/opera-de-sichuan-chengdu/ | contexto y cultura | 2026-12-11 | falta |
+| Qué ver en Chengdu: pandas, ópera de Sichuan, parques y la montaña del taoísmo | /diario/que-ver-chengdu/ | guia de viaje | 2026-12-13 | /en/journal/what-to-see-chengdu/ |
+| Ópera de Sichuan en Chengdu: qué ves en una función en una casa de té | /diario/opera-de-sichuan-chengdu/ | contexto y cultura | 2026-12-11 | /en/journal/sichuan-opera-chengdu/ |
 | Pandas en Chengdu: entradas, horarios y consejos para la visita | /diario/pandas-chengdu/ | guia de viaje | 2026-12-09 | /en/journal/chengdu-panda-base/ |
 | Qué ver en Zhangjiajie: cuántos días, entradas y rutas | /diario/zhangjiajie-que-ver/ | guia de viaje | 2026-12-08 | /en/journal/what-to-see-zhangjiajie/ |
 | Furongzhen: qué ver, cómo llegar y shows 2026 | /diario/furongzhen-que-ver/ | guia de viaje | 2026-11-11 | /en/journal/what-to-see-furongzhen/ |
