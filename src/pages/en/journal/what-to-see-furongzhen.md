@@ -454,7 +454,7 @@ Are you vegetarian? In some of the town's shops we found fried rice with vegetab
 ### How much is the ticket to Furongzhen?
 
 
-The ticket costs 98 CNY (USD 14.98) per person on Trip.com and is valid for three days with re-entry. We paid USD 29.88 for the two of us in October 2026. Teenagers and seniors pay less.
+The ticket costs 98 CNY (USD 14.98) per person on Trip.com and is valid for three days with re-entry. We bought ours there, at that price, in October 2026. Teenagers and seniors pay less.
 
 
 ### Are Furong and Furongzhen the same place?

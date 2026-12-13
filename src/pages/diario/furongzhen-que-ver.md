@@ -454,7 +454,7 @@ Comimos en el lugar donde se filmó *Hibiscus Town*. Es la tienda de mi doufu de
 ### ¿Cuánto cuesta la entrada a Furongzhen?
 
 
-La entrada cuesta 98 CNY (USD 14,98) por persona en Trip.com y vale tres días con reingreso. Nosotros pagamos USD 29,88 entre los dos, en octubre de 2026. Adolescentes y personas mayores pagan menos.
+La entrada cuesta 98 CNY (USD 14,98) por persona en Trip.com y vale tres días con reingreso. Nosotros la compramos ahí, a ese precio, en octubre de 2026. Adolescentes y personas mayores pagan menos.
 
 
 ### ¿Furong y Furongzhen son el mismo lugar?
