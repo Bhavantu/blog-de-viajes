@@ -104,6 +104,12 @@ else if (cleanPath.startsWith('/diario/')) {
     urlEn = rawPath;
 }
 
+// Las páginas se sirven con barra final: los links del selector de idioma también la llevan,
+// para que Google no vea dos URLs por página (con y sin barra)
+const conBarra = (url: string) => (url.endsWith('/') ? url : `${url}/`);
+urlEs = conBarra(urlEs);
+urlEn = conBarra(urlEn);
+
 const isPost = !!frontmatter;
 ---
 

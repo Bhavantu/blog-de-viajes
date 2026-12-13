@@ -6,7 +6,7 @@ import rehypeLinksAfiliados from './src/plugins/rehype-links-afiliados.mjs';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://blogcito.com',
-  trailingSlash: 'ignore', 
+  trailingSlash: 'always',
   build: {
     format: 'directory',
   },

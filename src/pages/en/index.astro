@@ -89,7 +89,7 @@ if (featuredPosts.length < 6) {
                                         <p class="car-desc">{dest.description_en}</p>
                                         
                                         <div class="car-action">
-                                            <a href={`/en/destinations/${dest.id_en || dest.id}`} class="bc-link" style={`--c-accent: ${dest.accent};`}>
+                                            <a href={`/en/destinations/${dest.id_en || dest.id}/`} class="bc-link" style={`--c-accent: ${dest.accent};`}>
                                             View {dest.title_en} guides &rarr;
                                             </a>
                                         </div>
@@ -142,7 +142,7 @@ if (featuredPosts.length < 6) {
                         <p class="bc-subtitle-main">A selection of our best chronicles and guides.</p>
                     </div>
                     <div class="bc-header-right">
-                        <a href="/en/journal" class="bc-link">View all entries &rarr;</a>
+                        <a href="/en/journal/" class="bc-link">View all entries &rarr;</a>
                     </div>
                 </div>
 
@@ -193,7 +193,7 @@ if (featuredPosts.length < 6) {
                 <div class="bc-hover-menu-container">
                     <div class="bc-hover-menu-list">
                         {categories.map((cat, index) => (
-                            <a href={`/en/categories/${categoryMapEsToEn[cat.id] || cat.id}`} class="bc-hover-item" data-index={index}>
+                            <a href={`/en/categories/${categoryMapEsToEn[cat.id] || cat.id}/`} class="bc-hover-item" data-index={index}>
                                 <span class="bc-hm-number">0{index + 1}</span>
                                 <h3 class="bc-hm-title">{cat.title_en}</h3>
                                 <p class="bc-hm-desc">{cat.desc_en}</p>
