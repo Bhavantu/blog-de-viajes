@@ -66,8 +66,3 @@
 
 # REGLA COMODÍN FINAL: Si queda algún enlace perdido a /journal, forzar el /en/
 /journal/:splat                                              /en/journal/:splat  301!
-
-# -------------------------------------------------------------
-# Página de prueba borrada (copia vieja de la home, 13/12/2026)
-# -------------------------------------------------------------
-/awward    /    301!
