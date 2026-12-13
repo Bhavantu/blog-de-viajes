@@ -10,7 +10,8 @@ export default defineConfig({
   build: {
     format: 'directory',
   },
-  integrations: [sitemap()],
+  // La galería tiene noindex: no va al sitemap
+  integrations: [sitemap({ filter: (page) => !page.includes('/galeria/') })],
   markdown: {
     // rel="sponsored" en los links a comercios (afiliados de Stay22, Airalo y Amazon)
     rehypePlugins: [rehypeLinksAfiliados],
