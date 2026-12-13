@@ -192,5 +192,7 @@ Yes, there is a high-speed train. We did not go on this trip, so we cannot tell 
 * [Furongzhen: what to see, how to get there and shows](/en/journal/what-to-see-furongzhen/)
 * [What to see in Zhangjiajie: how many days, tickets and routes](/en/journal/what-to-see-zhangjiajie/)
 * [Pandas in Chengdu: tickets, opening hours and tips for your visit](/en/journal/chengdu-panda-base/)
+* [What to see in Chengdu: pandas, Sichuan opera, parks and the mountain of Taoism (in Spanish)](/diario/que-ver-chengdu/)
+* [Sichuan opera in Chengdu: what you see at a teahouse show (in Spanish)](/diario/opera-de-sichuan-chengdu/)
 
 If you have questions about Kunming or want to tell us about your experience, [write to us](/en/contact/).

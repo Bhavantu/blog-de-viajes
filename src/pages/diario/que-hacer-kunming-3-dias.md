@@ -193,5 +193,7 @@ Sí, hay tren de alta velocidad. Nosotros no fuimos en este viaje, así que no p
 * [Furongzhen: qué ver, cómo llegar y shows](/diario/furongzhen-que-ver/)
 * [Qué ver en Zhangjiajie: cuántos días, entradas y rutas](/diario/zhangjiajie-que-ver/)
 * [Pandas en Chengdu: entradas, horarios y consejos para la visita](/diario/pandas-chengdu/)
+* [Qué ver en Chengdu: pandas, ópera de Sichuan, parques y la montaña del taoísmo](/diario/que-ver-chengdu/)
+* [Ópera de Sichuan en Chengdu: qué ves en una función en una casa de té](/diario/opera-de-sichuan-chengdu/)
 
 Si tenés dudas sobre Kunming o querés contarnos tu experiencia, [escribinos](/contacto/).

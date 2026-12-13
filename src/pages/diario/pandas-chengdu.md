@@ -188,5 +188,7 @@ Para amantes de los animales y familias con mirada de conservación.
 - [Qué hacer en Kunming en 3 días](/diario/que-hacer-kunming-3-dias/)
 - [Furongzhen: qué ver, cómo llegar y shows 2026](/diario/furongzhen-que-ver/)
 - [Qué ver en Zhangjiajie: cuántos días, entradas y rutas](/diario/zhangjiajie-que-ver/)
+- [Qué ver en Chengdu: pandas, ópera de Sichuan, parques y la montaña del taoísmo](/diario/que-ver-chengdu/)
+- [Ópera de Sichuan en Chengdu: qué ves en una función en una casa de té](/diario/opera-de-sichuan-chengdu/)
 
 Si tenés dudas o querés contarnos tu visita, [escribinos](/contacto/).
