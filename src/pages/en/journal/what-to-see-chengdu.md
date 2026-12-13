@@ -85,10 +85,9 @@ This is the main street and the most modern part of Chengdu. It has a pedestrian
 - **How to get there:** by metro (you pay with the Alipay QR code or by card right at the turnstile).
 - **Best time:** at night.
 
-<div class="post-img-par">
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-panda-ifs.webp" alt="The giant panda of the I Am Here sculpture, climbing the IFS building on Chunxi Road" width="1080" height="1920" loading="lazy"><span class="img-caption">The giant panda of the I Am Here sculpture, climbing the IFS building on Chunxi Road</span></div>
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-tienda-robots.webp" alt="A robot shop in the Chunxi Road area, in Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">A robot shop in the Chunxi Road area, in Chengdu</span></div>
-</div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-tienda-robots.webp" alt="A robot shop in the Chunxi Road area, in Chengdu" width="1920" height="1080" loading="lazy"><span class="img-caption">A robot shop in the Chunxi Road area, in Chengdu</span></div>
 
 ### 3. Chengdu panda conservation centre (day 2)
 

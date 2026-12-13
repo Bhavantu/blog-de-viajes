@@ -85,10 +85,9 @@ Es la calle principal y la zona más moderna de Chengdu. Tiene una zona peatonal
 - **Cómo llegar:** en metro (se paga con QR de Alipay o con tarjeta directamente en el molinete).
 - **Mejor hora:** en la noche.
 
-<div class="post-img-par">
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-panda-ifs.webp" alt="El panda gigante de la escultura I Am Here, trepando el edificio del IFS, en Chunxi Road" width="1080" height="1920" loading="lazy"><span class="img-caption">El panda gigante de la escultura I Am Here, trepando el edificio del IFS, en Chunxi Road</span></div>
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-tienda-robots.webp" alt="Una tienda de robots en la zona de Chunxi Road, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Una tienda de robots en la zona de Chunxi Road, en Chengdu</span></div>
-</div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-chunxi-tienda-robots.webp" alt="Una tienda de robots en la zona de Chunxi Road, en Chengdu" width="1920" height="1080" loading="lazy"><span class="img-caption">Una tienda de robots en la zona de Chunxi Road, en Chengdu</span></div>
 
 ### 3. Centro de conservación de pandas en Chengdu (día 2)
 
