@@ -5,8 +5,8 @@ slug_url: opera-de-sichuan-chengdu
 date: 2026-12-11T12:00:00.000+08:00
 tag: contexto y cultura
 pais: China
-main_image: /img/diario/opera-sichuan-portada-tetera.webp
-portada_posicion: "58% 35%"
+main_image: /img/diario/opera-sichuan-portada-te.webp
+portada_posicion: "20% 50%"
 portada_texto_movil: abajo
 description: "Qué es la ópera de Sichuan, por qué nació en las casas de té de Chengdu y qué ves en una función, del cambio de máscaras a la tetera de pico largo."
 ---
@@ -37,6 +37,8 @@ Nos recibieron con té de jazmín o de crisantemo, a elegir, que después fue pa
 ### El té en gaiwan y la tetera de pico largo
 
 El té llega en gaiwan, una taza con plato y tapa que viene de la dinastía Ming (1368 a 1644). La tapa sirve para correr las hojas antes de tomar. La tetera de pico largo, con la que te sirven como parte del show desde casi un metro de distancia, en realidad empezó como algo práctico: en las casas de té llenas, el mozo servía desde lejos sin molestar a la gente.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-tetera-camara.webp" alt="El té servido con la tetera de pico largo, en la función de ópera de Sichuan" width="1920" height="1083" loading="lazy"><span class="img-caption">El té servido con la tetera de pico largo, en la función de ópera de Sichuan</span></div>
 
 <div class="post-img-par">
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-tetera-pico-largo.webp" alt="Una artista con la tetera de pico largo en la función de ópera de Sichuan" width="1080" height="1920" loading="lazy"><span class="img-caption">Una artista con la tetera de pico largo en la función de ópera de Sichuan</span></div>
