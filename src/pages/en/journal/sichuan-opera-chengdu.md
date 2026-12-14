@@ -4,7 +4,9 @@ title: "Sichuan Opera in Chengdu: What You See at a Teahouse Show"
 date: 2026-12-11T12:00:00.000+08:00
 tag: contexto y cultura
 pais: China
-main_image: /img/diario/opera-sichuan-portada.webp
+main_image: /img/diario/opera-sichuan-portada-te.webp
+portada_posicion: "20% 50%"
+portada_texto_movil: abajo
 description: "What Sichuan opera is, why it was born in Chengdu's teahouses and what you see at a show, from face-changing to the long-spouted teapot."
 archivo_original: opera-de-sichuan-chengdu.md
 ---
@@ -21,7 +23,7 @@ There, people drank tea while watching opera and shadow play. That's why Sichuan
 
 Today it's an accessible show to get closer to the traditions of Chinese culture. The theatres have traditional wooden chairs and the decor recreates an old teahouse. One thing to know: the show is presented in Chinese. In some of Chengdu's teahouses you can also try another local custom, ear cleaning, which is done as a moment to relax.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-cantante-escenario.webp" alt="The stage at the Sichuan opera show, with a singer in a red costume" width="1101" height="1920" loading="lazy"><span class="img-caption">The stage at the Sichuan opera show, with a singer in a red costume</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-cantante-lampara.webp" alt="A singer in a red costume and an actor with a dish holding a lit flame on his head, at the Sichuan opera show" width="1920" height="1280" loading="lazy"><span class="img-caption">A singer in a red costume and an actor with a dish holding a lit flame on his head, at the Sichuan opera show</span></div>
 
 ## Where Sichuan opera comes from
 
@@ -35,6 +37,8 @@ They welcomed us with jasmine or chrysanthemum tea, our choice, which later beca
 ### Tea in a gaiwan and the long-spouted teapot
 
 The tea comes in a gaiwan, a cup with a saucer and lid that dates back to the Ming dynasty (1368 to 1644). The lid is used to push the leaves aside before drinking. The long-spouted teapot, which they use to serve you from almost a metre away as part of the show, actually started as something practical: in crowded teahouses, the waiter poured from a distance without disturbing people.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-tetera-camara.webp" alt="Tea poured with the long-spout teapot at the Sichuan opera show" width="1920" height="1083" loading="lazy"><span class="img-caption">Tea poured with the long-spout teapot at the Sichuan opera show</span></div>
 
 <div class="post-img-par">
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-tetera-pico-largo.webp" alt="A performer with the long-spouted teapot at the Sichuan opera show" width="1080" height="1920" loading="lazy"><span class="img-caption">A performer with the long-spouted teapot at the Sichuan opera show</span></div>
@@ -56,6 +60,8 @@ The feathers (lingzi) are almost 2 metres long and mark a warrior. They were par
 ### Fire, rod puppets and diabolo
 
 There was a short fire act, several rod puppet performances and a juggler with a Chinese diabolo.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-diabolo.webp" alt="A performer with a Chinese diabolo on the tea house stage" width="1920" height="1280" loading="lazy"><span class="img-caption">A performer with a Chinese diabolo on the tea house stage</span></div>
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-titere-cintas.webp" alt="A puppet with colourful ribbons, handled by a performer, in the rod puppet act" width="1079" height="1920" loading="lazy"><span class="img-caption">A puppet with colourful ribbons, handled by a performer, in the rod puppet act</span></div>
 

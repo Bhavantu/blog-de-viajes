@@ -101,12 +101,14 @@ Chengdu es una ciudad con mucho verde, y los parques son parte de la vida local 
 
 Las casas de té históricamente son una parte importante del paisaje. Uno de los parques más populares es el Parque de la Gente (People's Park). Está en pleno centro, cerca de Kuanzhai Alley y de la plaza Tianfu (estación People's Park de la línea 2 del metro). Es un paseo agradable en la tarde, que es cuando se encuentra más activo y además, al caer la luz, tiene una iluminación preciosa.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-parque-de-la-gente-portal.webp" alt="Un portal iluminado al atardecer en el Parque de la Gente, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Un portal iluminado al atardecer en el Parque de la Gente, en Chengdu</span></div>
+
 Dentro del mismo se encuentran muchas casas de té históricas, en donde la gente va a charlar y a presenciar la tradición cultural de Chengdu: "el té servido con tetera larga". Es una tradición que nació por necesidad, para que los mozos pudieran servir sin molestar, y que hoy en día es parte de la historia y la cultura del lugar. Una de las casas de té más clásicas y conocidas es la **Casa de Té Heming** (1923), que abre de 11 a 22 y sirve té desde unos 10 a 30 CNY. No la llegamos a visitar porque nos dedicamos a caminar por el parque y buscar el siguiente punto, muy curioso y famoso en Chengdu.
 
 **El mercado de novios.** Está en una zona dentro del Parque de la Gente. El Tinder pasó de la app al mundo real. ¿Cómo funciona? Mucha gente que busca pareja, o incluso sus padres, cuelga en el parque anuncios con sus características, como edad, trabajo, aspiraciones y lo que buscan en una pareja, como si fueran un CV. En la tarde concurren diferentes jóvenes, o los interesados se comunican por teléfono y concretan salidas. Nosotros fuimos a última hora de la tarde y había mucha gente, pero principalmente sacando fotos y riéndose de lo llamativo de la experiencia.
 
 <div class="post-img-par">
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-parque-de-la-gente-portal.webp" alt="Un portal iluminado al atardecer en el Parque de la Gente, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Un portal iluminado al atardecer en el Parque de la Gente, en Chengdu</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-parque-de-la-gente-ajedrez-chino.webp" alt="Hombres jugando al ajedrez chino (xiangqi) en el Parque de la Gente, delante de los anuncios del mercado de novios" width="1179" height="2096" loading="lazy"><span class="img-caption">Hombres jugando al ajedrez chino (xiangqi) en el Parque de la Gente, delante de los anuncios del mercado de novios</span></div>
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-mercado-de-novios-anuncios.webp" alt="Anuncios colgados en el mercado de novios del Parque de la Gente, en Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Anuncios colgados en el mercado de novios del Parque de la Gente, en Chengdu</span></div>
 </div>
 
@@ -191,7 +193,12 @@ Es una excursión de **día completo** porque es grande:
 4. Emprendimos la subida entre escalones largos y vegetación abundante. Hay un teleférico, pero solo sirve para la primera parte, es decir, evita algunos escalones, pero no llega a la cima. Seguimos ascendiendo, descubriendo templos, hasta llegar a la cima, al Pabellón de Laojun.
 5. Bajamos en la tarde recorriendo senderos con vistas increíbles. Nos llevó mucho más tiempo del que pensábamos e incluso cambiamos nuestro tren por la app.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-portal-bosque.webp" alt="Un portal entre los árboles en la subida al Monte Qingcheng, con el cartel "La primera montaña del oeste de Shu" (西蜀第一山)" width="1920" height="1280" loading="lazy"><span class="img-caption">Un portal entre los árboles en la subida al Monte Qingcheng, con el cartel "La primera montaña del oeste de Shu" (西蜀第一山)</span></div>
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-santuario-tudi.webp" alt="El santuario del dios de la tierra (土地祠), en el Monte Qingcheng" width="1285" height="1920" loading="lazy"><span class="img-caption">El santuario del dios de la tierra (土地祠), en el Monte Qingcheng</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-estela-tortuga.webp" alt="Una estela sobre una tortuga de piedra, con la inscripción 大道無極, en el Monte Qingcheng" width="1285" height="1920" loading="lazy"><span class="img-caption">Una estela sobre una tortuga de piedra, con la inscripción 大道無極, en el Monte Qingcheng</span></div>
+</div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-techos-templo.webp" alt="Los techos de un templo entre el bosque, en el Monte Qingcheng" width="1920" height="1280" loading="lazy"><span class="img-caption">Los techos de un templo entre el bosque, en el Monte Qingcheng</span></div>
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-shangqing-gong.webp" alt="La escalinata del templo Shangqing Gong (上清宫), en el Monte Qingcheng" width="1920" height="1280" loading="lazy"><span class="img-caption">La escalinata del templo Shangqing Gong (上清宫), en el Monte Qingcheng</span></div>
 

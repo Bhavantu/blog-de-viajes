@@ -5,7 +5,9 @@ slug_url: opera-de-sichuan-chengdu
 date: 2026-12-11T12:00:00.000+08:00
 tag: contexto y cultura
 pais: China
-main_image: /img/diario/opera-sichuan-portada.webp
+main_image: /img/diario/opera-sichuan-portada-te.webp
+portada_posicion: "20% 50%"
+portada_texto_movil: abajo
 description: "Qué es la ópera de Sichuan, por qué nació en las casas de té de Chengdu y qué ves en una función, del cambio de máscaras a la tetera de pico largo."
 ---
 
@@ -21,7 +23,7 @@ Ahí la gente tomaba té mientras miraba ópera y teatro de sombras. Por eso la 
 
 Hoy es un espectáculo accesible para acercarse a las tradiciones de la cultura china. Los teatros tienen sillas de madera tradicionales y la decoración recrea una casa de té antigua. Eso sí: la presentación del espectáculo es en chino. En algunas casas de té de Chengdu también podés probar otra costumbre local, la limpieza de oídos, que se hace como un momento para relajarse.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-cantante-escenario.webp" alt="El escenario de la función de ópera de Sichuan, con una cantante de traje rojo" width="1101" height="1920" loading="lazy"><span class="img-caption">El escenario de la función de ópera de Sichuan, con una cantante de traje rojo</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-cantante-lampara.webp" alt="Una cantante de traje rojo y un actor con un plato con una llama encendida sobre la cabeza, en la función de ópera de Sichuan" width="1920" height="1280" loading="lazy"><span class="img-caption">Una cantante de traje rojo y un actor con un plato con una llama encendida sobre la cabeza, en la función de ópera de Sichuan</span></div>
 
 ## De dónde viene la ópera de Sichuan
 
@@ -35,6 +37,8 @@ Nos recibieron con té de jazmín o de crisantemo, a elegir, que después fue pa
 ### El té en gaiwan y la tetera de pico largo
 
 El té llega en gaiwan, una taza con plato y tapa que viene de la dinastía Ming (1368 a 1644). La tapa sirve para correr las hojas antes de tomar. La tetera de pico largo, con la que te sirven como parte del show desde casi un metro de distancia, en realidad empezó como algo práctico: en las casas de té llenas, el mozo servía desde lejos sin molestar a la gente.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-tetera-camara.webp" alt="El té servido con la tetera de pico largo, en la función de ópera de Sichuan" width="1920" height="1083" loading="lazy"><span class="img-caption">El té servido con la tetera de pico largo, en la función de ópera de Sichuan</span></div>
 
 <div class="post-img-par">
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-tetera-pico-largo.webp" alt="Una artista con la tetera de pico largo en la función de ópera de Sichuan" width="1080" height="1920" loading="lazy"><span class="img-caption">Una artista con la tetera de pico largo en la función de ópera de Sichuan</span></div>
@@ -56,6 +60,8 @@ Las plumas (lingzi) miden casi 2 metros y marcan a un guerrero. Eran parte de la
 ### Fuego, títeres de varilla y diábolo
 
 Hubo un número breve de fuego, varias presentaciones con títeres de varilla y un malabarista con diábolo chino.
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-diabolo.webp" alt="Una artista con el diábolo chino en el escenario de la casa de té" width="1920" height="1280" loading="lazy"><span class="img-caption">Una artista con el diábolo chino en el escenario de la casa de té</span></div>
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/opera-sichuan-titere-cintas.webp" alt="Un títere con cintas de colores, manejado por un artista, en el número de títeres de varilla" width="1079" height="1920" loading="lazy"><span class="img-caption">Un títere con cintas de colores, manejado por un artista, en el número de títeres de varilla</span></div>
 

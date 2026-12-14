@@ -101,12 +101,14 @@ Chengdu is a very green city, and parks are part of local life: walking through 
 
 Teahouses have historically been an important part of the landscape. One of the most popular parks is People's Park. It is right in the centre, near Kuanzhai Alley and Tianfu Square (People's Park station on metro line 2). It's a nice walk in the afternoon, which is when it is liveliest, and when the light fades it is beautifully lit.
 
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-parque-de-la-gente-portal.webp" alt="A gateway lit up at dusk in People's Park, Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">A gateway lit up at dusk in People's Park, Chengdu</span></div>
+
 Inside there are many historic teahouses, where people go to chat and to see a cultural tradition of Chengdu: "tea served with a long-spouted teapot". It is a tradition that was born out of necessity, so waiters could serve without disturbing anyone, and today it is part of the history and culture of the place. One of the most classic and best-known teahouses is **Heming Teahouse** (1923), open from 11:00 to 22:00, with tea from about 10 to 30 CNY. We didn't get to go in because we spent our time walking around the park and looking for the next spot, a very curious and famous one in Chengdu.
 
 **The marriage market.** It's in an area inside People's Park. Tinder went from the app to the real world. How does it work? Many people looking for a partner, or even their parents, hang ads in the park with their details, such as age, job, aspirations and what they are looking for in a partner, as if they were a CV. In the afternoon different young people come by, or those interested get in touch by phone and arrange dates. We went late in the afternoon and there were lots of people, but mostly taking photos and laughing at how striking the whole thing is.
 
 <div class="post-img-par">
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-parque-de-la-gente-portal.webp" alt="A gateway lit up at dusk in People's Park, Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">A gateway lit up at dusk in People's Park, Chengdu</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-parque-de-la-gente-ajedrez-chino.webp" alt="Men playing Chinese chess (xiangqi) in People's Park, in front of the marriage market notices" width="1179" height="2096" loading="lazy"><span class="img-caption">Men playing Chinese chess (xiangqi) in People's Park, in front of the marriage market notices</span></div>
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-mercado-de-novios-anuncios.webp" alt="Ads hanging at the marriage market in People's Park, Chengdu" width="1080" height="1920" loading="lazy"><span class="img-caption">Ads hanging at the marriage market in People's Park, Chengdu</span></div>
 </div>
 
@@ -191,7 +193,12 @@ It's a **full-day** trip because it's big:
 4. We started the climb up long flights of steps through lush vegetation. There's a cable car, but it only covers the first part: it saves you some steps, but it doesn't reach the top. We kept climbing, discovering temples, until we reached the top, at the Laojun Pavilion.
 5. We came down in the afternoon along trails with incredible views. It took us much longer than we thought and we even changed our train in the app.
 
-<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-portal-bosque.webp" alt="A gateway among the trees on the way up Mount Qingcheng, with the sign "The first mountain of western Shu" (西蜀第一山)" width="1920" height="1280" loading="lazy"><span class="img-caption">A gateway among the trees on the way up Mount Qingcheng, with the sign "The first mountain of western Shu" (西蜀第一山)</span></div>
+<div class="post-img-par">
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-santuario-tudi.webp" alt="The shrine of the earth god (土地祠), on Mount Qingcheng" width="1285" height="1920" loading="lazy"><span class="img-caption">The shrine of the earth god (土地祠), on Mount Qingcheng</span></div>
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-estela-tortuga.webp" alt="A stele on a stone tortoise, with the inscription 大道無極, on Mount Qingcheng" width="1285" height="1920" loading="lazy"><span class="img-caption">A stele on a stone tortoise, with the inscription 大道無極, on Mount Qingcheng</span></div>
+</div>
+
+<div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-techos-templo.webp" alt="Temple roofs among the forest, on Mount Qingcheng" width="1920" height="1280" loading="lazy"><span class="img-caption">Temple roofs among the forest, on Mount Qingcheng</span></div>
 
 <div class="post-img-box img-completo img-centro"><img src="/img/diario/chengdu-qingcheng-shangqing-gong.webp" alt="The stairway to Shangqing Gong temple (上清宫), on Mount Qingcheng" width="1920" height="1280" loading="lazy"><span class="img-caption">The stairway to Shangqing Gong temple (上清宫), on Mount Qingcheng</span></div>
 
