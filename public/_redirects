@@ -26,6 +26,11 @@
 
 # Solución al bucle infinito de Nusa Penida (regla exacta, sin asterisco)
 /diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-p       /diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/  301!
+# Slug viejo con tilde en "pénida" (Search Console, error de redirección, 15/12)
+/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-pénida  /diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/  301!
+/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-pénida/  /diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/  301!
+/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-p%C3%A9nida  /diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/  301!
+/diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-p%C3%A9nida/  /diario/donde-quedarse-nusa-penida-que-hacer-en-nusa-penida/  301!
 /diario/2026-11-02-qu*                                         /diario/que-hacer-kunming-3-dias/  301!
 
 # -------------------------------------------------------------
